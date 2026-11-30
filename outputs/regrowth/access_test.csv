@@ -1,0 +1,7 @@
+population,outcome,n,base_rate,AUC dist_perim,AUC dist_to_line (proxy),AUC access stratum
+all at-risk,veg_return,2588,0.596,0.393,0.382,0.418
+all at-risk,summer_return,2174,0.155,0.377,0.377,0.428
+all at-risk,sumgreen,2594,0.179,0.469,0.479,0.496
+accessible only,veg_return,642,0.467,0.466,0.438,
+accessible only,summer_return,571,0.093,0.435,0.474,
+accessible only,sumgreen,644,0.185,0.441,0.54,

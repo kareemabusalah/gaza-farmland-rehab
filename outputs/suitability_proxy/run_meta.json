@@ -1,0 +1,73 @@
+{
+ "anchors": {
+  "dvv_p95": 4.42,
+  "prod_p05": 0.20256823673844337,
+  "prod_p95": 0.6371611058712006,
+  "peak_p05": 0.3102560266852379,
+  "peak_p95": 0.7975894510746002
+ },
+ "weights": {
+  "condition": 0.35,
+  "productivity": 0.25,
+  "veg_remaining": 0.2,
+  "road": 0.2
+ },
+ "imputed_blocks": {
+  "condition": 0,
+  "productivity": 0,
+  "productivity_peak": 0,
+  "veg_remaining": 124,
+  "road": 0,
+  "water_osm": 0
+ },
+ "access_thresholds_m": {
+  "North Gaza": 3114.1611328125,
+  "Gaza": 3181.98046875,
+  "Deir Al-Balah": 2456.012939453125,
+  "Khan Younis": 4750.4208984375,
+  "Rafah": 4022.43701171875
+ },
+ "condition_source": "proxy (dVV + UNOSAT building points)",
+ "fao_layer": "Cropland_Damage_NDVI_Gaza_DA_2017_2025_20250728",
+ "n_blocks_ranked": 19195,
+ "ranked_ha": 11998.97,
+ "strata_ha": {
+  "outside footprint / too small": 1165.41,
+  "ranked": 11998.97,
+  "clearance first": 717.15,
+  "greenhouse (rebuild)": 40.84,
+  "excluded: OCHA 300 m band": 739.62,
+  "not damaged": 413.47
+ },
+ "strata_blocks": {
+  "outside footprint / too small": 123016,
+  "ranked": 19195,
+  "clearance first": 1668,
+  "greenhouse (rebuild)": 95,
+  "excluded: OCHA 300 m band": 1032,
+  "not damaged": 719
+ },
+ "footprint_ha": 15075.46,
+ "damaged_px_ha": 13951.9,
+ "access_check_share_beyond_line": {
+  "North Gaza": 0.1219379857332078,
+  "Gaza": 0.3506069315727733,
+  "Deir Al-Balah": 0.5716534218038731,
+  "Khan Younis": 0.2515292239854312,
+  "Rafah": 0.02797811426390126
+ },
+ "accessible_share_of_ranked_area": 0.2720541846508492,
+ "valid_px_share": {
+  "condition": 1.0,
+  "productivity": 1.0,
+  "productivity_peak": 1.0,
+  "veg_remaining": 0.8790637234286715,
+  "road": 1.0,
+  "water_osm": 1.0
+ },
+ "n_points": {
+  "destroyed_severe_buildings_on_grid_px": 139270,
+  "greenhouse_px": 8864,
+  "osm_water_points": 63
+ }
+}

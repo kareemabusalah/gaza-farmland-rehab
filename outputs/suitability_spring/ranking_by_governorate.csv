@@ -1,0 +1,7 @@
+governorate,footprint_ha_in_blocks,ha_ranked,ha_clearance first,ha_greenhouse (rebuild),ha_excluded: OCHA 300 m band,ha_not damaged,mean_score,median_score,top_decile_ha,robust_top_ha_all9,top_decile_ha_accessible_proxy,top_decile_ha_in_1km_band,share_of_ranked_in_top_decile,rank_by_mean_score
+Deir Al-Balah,2421.74,1479.34,838.74,0.0,69.37,34.29,0.652,0.645,289.49,196.61,209.27,0.0,0.196,1.0
+North Gaza,2973.49,1890.03,820.1,0.0,246.45,16.91,0.637,0.64,220.47,71.57,4.59,108.07,0.117,2.0
+Gaza,2962.6,1753.58,952.82,0.0,211.06,45.14,0.63,0.637,203.73,83.99,54.3,40.02,0.116,3.0
+Khan Younis,3861.2,2114.24,1387.19,0.31,148.26,211.2,0.566,0.567,105.64,43.46,63.26,7.19,0.05,4.0
+Rafah,1691.02,1155.83,364.78,0.0,64.48,105.93,0.529,0.535,19.59,5.57,0.0,0.0,0.017,5.0
+Strip,13910.05,8393.02,4363.63,0.31,739.62,413.47,0.601,0.606,838.92,401.2,331.42,155.28,0.1,

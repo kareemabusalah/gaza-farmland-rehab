@@ -1,0 +1,43 @@
+model,feature,mean,std,min,max
+logistic,amp1,0.0009,0.0017,-0.0002,0.004
+logistic,d_bsi,0.0044,0.0126,-0.0031,0.0268
+logistic,d_ndbi,0.0105,0.0145,-0.0009,0.0303
+logistic,d_vh,0.0002,0.0018,-0.0024,0.0025
+logistic,d_vv,0.0075,0.0062,0.0014,0.0171
+logistic,dist_perim,0.0228,0.0125,0.0034,0.0384
+logistic,dist_road,0.0088,0.0063,0.0002,0.0178
+logistic,exp_mean,0.0059,0.0045,-0.0003,0.0112
+logistic,exp_summer,0.0287,0.0145,0.0051,0.044
+logistic,fao_dmg,0.0039,0.0022,0.0011,0.0065
+logistic,fit_rmse,0.0191,0.0042,0.0136,0.0253
+logistic,gov_Gaza,0.0084,0.0064,-0.0013,0.0158
+logistic,gov_Khan Younis,0.037,0.0139,0.0132,0.0463
+logistic,gov_North Gaza,-0.0008,0.0037,-0.0048,0.0023
+logistic,gov_Rafah,0.0014,0.0039,-0.0053,0.0037
+logistic,log_dist_bldg,0.0168,0.0071,0.0086,0.0252
+logistic,n_bldg200,-0.001,0.0016,-0.0027,0.0015
+logistic,tree,0.0137,0.0047,0.0088,0.0184
+logistic,z_autumn2024,0.0013,0.0009,0.0002,0.0022
+logistic,z_spring2025,0.1852,0.0188,0.1649,0.2135
+logistic,z_summer2025,0.0068,0.0032,0.0016,0.0096
+random forest,amp1,0.0002,0.0013,-0.0013,0.0022
+random forest,d_bsi,0.0004,0.0021,-0.003,0.0025
+random forest,d_ndbi,0.0003,0.0022,-0.0021,0.0037
+random forest,d_vh,0.0016,0.0018,-0.0008,0.0037
+random forest,d_vv,-0.0004,0.0026,-0.0038,0.0028
+random forest,dist_perim,0.0102,0.0082,-0.0023,0.0203
+random forest,dist_road,0.0127,0.0055,0.0059,0.0183
+random forest,exp_mean,0.0028,0.0044,-0.005,0.006
+random forest,exp_summer,0.0032,0.0032,-0.0018,0.0062
+random forest,fao_dmg,-0.0001,0.0007,-0.0011,0.0006
+random forest,fit_rmse,0.0032,0.0022,0.0004,0.0055
+random forest,gov_Gaza,-0.0001,0.0007,-0.0009,0.0011
+random forest,gov_Khan Younis,0.0065,0.0012,0.0052,0.0082
+random forest,gov_North Gaza,-0.0,0.0006,-0.0007,0.0005
+random forest,gov_Rafah,0.0001,0.0004,-0.0003,0.0006
+random forest,log_dist_bldg,0.0046,0.0023,0.0025,0.0081
+random forest,n_bldg200,0.0044,0.0018,0.0023,0.0066
+random forest,tree,0.0027,0.0011,0.0018,0.0043
+random forest,z_autumn2024,0.0046,0.0031,0.0022,0.0101
+random forest,z_spring2025,0.1096,0.0139,0.1019,0.1343
+random forest,z_summer2025,0.006,0.0057,-0.0013,0.0146

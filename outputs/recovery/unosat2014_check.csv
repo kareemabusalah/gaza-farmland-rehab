@@ -1,0 +1,8 @@
+case,unosat_in_mask,unosat_px,veg14,veg14_in_mask,kind,window,flag_pct_in_unosat,flag_pct_outside,lift,px_in_unosat,flagged_px_in_unosat
+mask,3285.9,4664.9,7148.7,5587.9,,,,,,,
+C2014,,,,,conflict,SepNov2014,6.78,0.7,9.72,36514.0,2474.0
+C2014,,,,,conflict,FebApr2015,4.91,1.94,2.53,36508.0,1792.0
+P2019jul,,,,,placebo,SepNov2019,0.42,0.54,0.77,36514.0,152.0
+P2019jul,,,,,placebo,FebApr2020,3.01,2.78,1.08,36502.0,1099.0
+P2020jul,,,,,placebo,SepNov2020,0.72,0.91,0.79,36514.0,263.0
+P2020jul,,,,,placebo,FebApr2021,1.72,1.44,1.2,36514.0,629.0

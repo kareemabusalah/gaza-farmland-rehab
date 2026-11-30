@@ -1,0 +1,16 @@
+stratum,class,pixels,patches_60m,blocks_1km,share_of_stratum
+accessible,no return,342,325,100,0.531
+accessible,not observable,2,2,2,0.003
+accessible,summer return,53,53,41,0.082
+accessible,winter-only return,247,232,76,0.384
+lost access 2026,no return,17,16,12,0.425
+lost access 2026,summer return,2,2,2,0.05
+lost access 2026,winter-only return,21,21,14,0.525
+not accessible,no return,455,438,150,0.325
+not accessible,summer return,222,215,97,0.159
+not accessible,winter-only return,721,676,166,0.516
+uncertain,no return,232,225,97,0.453
+uncertain,not observable,4,4,4,0.008
+uncertain,summer return,61,60,39,0.119
+uncertain,winter-only return,215,210,82,0.42
+unknown,winter-only return,1,1,1,1.0

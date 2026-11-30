@@ -1,0 +1,7 @@
+outcome,n_accessible,share_accessible,n_lost access 2026,share_lost access 2026,n_not accessible,share_not accessible,contrast_acc_minus_not
+R>=0.8 winter 2025-26,640,0.447,40,0.575,1398,0.656,-0.209
+R>=0.8 summer 2026,571,0.093,38,0.053,1133,0.196,-0.103
+summer NDVI >= non-crop p95,644,0.185,40,0.075,1398,0.195,-0.01
+any season R>=0.8 (veg_return),644,0.466,40,0.575,1398,0.675,-0.209
+persistent (winter + later),644,0.127,40,0.125,1398,0.228,-0.101
+event in time-to-event variant,644,0.624,40,0.8,1398,0.838,-0.214

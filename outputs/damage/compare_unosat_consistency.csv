@@ -1,0 +1,17 @@
+window,quantity,rasters_ha,ee_csv_ha,diff_pct
+spring2024,ha z<-1.31,5788.3,5788.5,-0.0
+spring2024,ha z<-2.00,3582.98,3594.6,-0.32
+spring2024,mask ha,16548.33,16537.5,0.07
+spring2024,observed ha,16548.33,16537.5,0.07
+autumn2024,ha z<-1.31,9665.02,9664.6,0.0
+autumn2024,ha z<-2.00,7030.93,7048.0,-0.24
+autumn2024,mask ha,16548.33,16537.5,0.07
+autumn2024,observed ha,16548.33,16537.5,0.07
+spring2025,ha z<-1.31,6647.51,6647.5,0.0
+spring2025,ha z<-2.00,4412.47,4425.6,-0.3
+spring2025,mask ha,16548.33,16537.5,0.07
+spring2025,observed ha,16548.33,16537.5,0.07
+autumn2025,ha z<-1.31,10411.21,10410.9,0.0
+autumn2025,ha z<-2.00,7979.06,7994.6,-0.19
+autumn2025,mask ha,16548.33,16537.5,0.07
+autumn2025,observed ha,16548.33,16537.5,0.07

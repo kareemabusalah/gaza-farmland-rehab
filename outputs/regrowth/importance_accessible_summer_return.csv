@@ -1,0 +1,211 @@
+model,fold,feature,importance,population
+logistic,0,exp_mean,0.03171428571428579,accessible_summer_return
+logistic,0,exp_summer,-0.023238095238095148,accessible_summer_return
+logistic,0,amp1,-0.005333333333333312,accessible_summer_return
+logistic,0,fit_rmse,0.03323809523809531,accessible_summer_return
+logistic,0,tree,0.0016190476190476866,accessible_summer_return
+logistic,0,z_autumn2024,-0.00019047619047611873,accessible_summer_return
+logistic,0,z_spring2025,0.03952380952380964,accessible_summer_return
+logistic,0,z_summer2025,0.1380000000000001,accessible_summer_return
+logistic,0,d_ndbi,-0.003904761904761822,accessible_summer_return
+logistic,0,d_bsi,0.01266666666666677,accessible_summer_return
+logistic,0,d_vv,-0.005333333333333201,accessible_summer_return
+logistic,0,d_vh,0.010285714285714398,accessible_summer_return
+logistic,0,log_dist_bldg,0.004666666666666741,accessible_summer_return
+logistic,0,n_bldg200,-0.0020952380952379947,accessible_summer_return
+logistic,0,dist_road,0.0033333333333334103,accessible_summer_return
+logistic,0,fao_dmg,9.523809523817039e-05,accessible_summer_return
+logistic,0,dist_to_line,0.0010476190476191305,accessible_summer_return
+logistic,0,gov_Gaza,-0.002285714285714202,accessible_summer_return
+logistic,0,gov_Khan Younis,-0.014095238095237984,accessible_summer_return
+logistic,0,gov_North Gaza,0.025428571428571543,accessible_summer_return
+logistic,0,gov_Rafah,0.0,accessible_summer_return
+random forest,0,exp_mean,0.0014285714285713457,accessible_summer_return
+random forest,0,exp_summer,-0.006000000000000094,accessible_summer_return
+random forest,0,amp1,0.000666666666666571,accessible_summer_return
+random forest,0,fit_rmse,-0.006857142857142962,accessible_summer_return
+random forest,0,tree,-0.0033333333333334545,accessible_summer_return
+random forest,0,z_autumn2024,9.523809523802607e-05,accessible_summer_return
+random forest,0,z_spring2025,0.03285714285714277,accessible_summer_return
+random forest,0,z_summer2025,0.029333333333333277,accessible_summer_return
+random forest,0,d_ndbi,-0.03523809523809533,accessible_summer_return
+random forest,0,d_bsi,-0.05095238095238104,accessible_summer_return
+random forest,0,d_vv,-0.005428571428571538,accessible_summer_return
+random forest,0,d_vh,0.0035238095238094625,accessible_summer_return
+random forest,0,log_dist_bldg,0.009904761904761795,accessible_summer_return
+random forest,0,n_bldg200,-0.0011428571428572342,accessible_summer_return
+random forest,0,dist_road,0.00514285714285706,accessible_summer_return
+random forest,0,fao_dmg,-0.0009523809523810489,accessible_summer_return
+random forest,0,dist_to_line,-0.010952380952381047,accessible_summer_return
+random forest,0,gov_Gaza,-0.0008571428571429562,accessible_summer_return
+random forest,0,gov_Khan Younis,-0.00019047619047625198,accessible_summer_return
+random forest,0,gov_North Gaza,-0.0035238095238095514,accessible_summer_return
+random forest,0,gov_Rafah,0.0,accessible_summer_return
+logistic,1,exp_mean,0.01615566037735844,accessible_summer_return
+logistic,1,exp_summer,0.017099056603773553,accessible_summer_return
+logistic,1,amp1,-0.018160377358490586,accessible_summer_return
+logistic,1,fit_rmse,-0.00141509433962268,accessible_summer_return
+logistic,1,tree,-0.003419811320754762,accessible_summer_return
+logistic,1,z_autumn2024,0.0010613207547169544,accessible_summer_return
+logistic,1,z_spring2025,0.02382075471698105,accessible_summer_return
+logistic,1,z_summer2025,0.19386792452830184,accessible_summer_return
+logistic,1,d_ndbi,-0.008136792452830244,accessible_summer_return
+logistic,1,d_bsi,0.00400943396226412,accessible_summer_return
+logistic,1,d_vv,-0.008254716981132105,accessible_summer_return
+logistic,1,d_vh,-0.025000000000000033,accessible_summer_return
+logistic,1,log_dist_bldg,0.0016509433962263675,accessible_summer_return
+logistic,1,n_bldg200,-0.00613207547169814,accessible_summer_return
+logistic,1,dist_road,-0.010495283018867962,accessible_summer_return
+logistic,1,fao_dmg,-0.0015330188679245405,accessible_summer_return
+logistic,1,dist_to_line,-0.004245283018867951,accessible_summer_return
+logistic,1,gov_Gaza,-0.00011792452830192702,accessible_summer_return
+logistic,1,gov_Khan Younis,0.002122641509433909,accessible_summer_return
+logistic,1,gov_North Gaza,-0.02087264150943401,accessible_summer_return
+logistic,1,gov_Rafah,0.0,accessible_summer_return
+random forest,1,exp_mean,-0.008962264150943366,accessible_summer_return
+random forest,1,exp_summer,-0.004363207547169767,accessible_summer_return
+random forest,1,amp1,-0.006721698113207486,accessible_summer_return
+random forest,1,fit_rmse,-0.0038915094339621926,accessible_summer_return
+random forest,1,tree,-0.004599056603773577,accessible_summer_return
+random forest,1,z_autumn2024,-0.009433962264150919,accessible_summer_return
+random forest,1,z_spring2025,0.015094339622641562,accessible_summer_return
+random forest,1,z_summer2025,0.06863207547169815,accessible_summer_return
+random forest,1,d_ndbi,0.01733490566037741,accessible_summer_return
+random forest,1,d_bsi,0.002712264150943422,accessible_summer_return
+random forest,1,d_vv,-0.004363207547169723,accessible_summer_return
+random forest,1,d_vh,-0.008490566037735814,accessible_summer_return
+random forest,1,log_dist_bldg,0.01261792452830196,accessible_summer_return
+random forest,1,n_bldg200,0.0008254716981132782,accessible_summer_return
+random forest,1,dist_road,-0.006839622641509391,accessible_summer_return
+random forest,1,fao_dmg,0.001061320754717121,accessible_summer_return
+random forest,1,dist_to_line,0.006957547169811384,accessible_summer_return
+random forest,1,gov_Gaza,-0.002358490566037719,accessible_summer_return
+random forest,1,gov_Khan Younis,-0.0008254716981131782,accessible_summer_return
+random forest,1,gov_North Gaza,-0.0011792452830188481,accessible_summer_return
+random forest,1,gov_Rafah,0.0,accessible_summer_return
+logistic,2,exp_mean,0.08446601941747571,accessible_summer_return
+logistic,2,exp_summer,0.05931156222418356,accessible_summer_return
+logistic,2,amp1,-0.042188879082082964,accessible_summer_return
+logistic,2,fit_rmse,-0.030185348631950583,accessible_summer_return
+logistic,2,tree,0.03495145631067963,accessible_summer_return
+logistic,2,z_autumn2024,-0.002383053839364535,accessible_summer_return
+logistic,2,z_spring2025,0.05489849955869371,accessible_summer_return
+logistic,2,z_summer2025,0.28543689320388343,accessible_summer_return
+logistic,2,d_ndbi,0.07113857016769634,accessible_summer_return
+logistic,2,d_bsi,0.036187113857016784,accessible_summer_return
+logistic,2,d_vv,0.022683142100617826,accessible_summer_return
+logistic,2,d_vh,0.0032656663724624836,accessible_summer_return
+logistic,2,log_dist_bldg,0.03239187996469549,accessible_summer_return
+logistic,2,n_bldg200,-0.022241835834068836,accessible_summer_return
+logistic,2,dist_road,8.826125330979595e-05,accessible_summer_return
+logistic,2,fao_dmg,0.0002647837599294101,accessible_summer_return
+logistic,2,dist_to_line,0.005560458958517212,accessible_summer_return
+logistic,2,gov_Gaza,-0.0013239187996469503,accessible_summer_return
+logistic,2,gov_Khan Younis,-0.006443071491615215,accessible_summer_return
+logistic,2,gov_North Gaza,-8.826125330979595e-05,accessible_summer_return
+logistic,2,gov_Rafah,-0.0009708737864077665,accessible_summer_return
+random forest,2,exp_mean,0.0015887025595763937,accessible_summer_return
+random forest,2,exp_summer,-0.012003530450132338,accessible_summer_return
+random forest,2,amp1,-8.826125330972934e-05,accessible_summer_return
+random forest,2,fit_rmse,0.0033539276257723016,accessible_summer_return
+random forest,2,tree,0.0012356575463371767,accessible_summer_return
+random forest,2,z_autumn2024,0.008031774051191553,accessible_summer_return
+random forest,2,z_spring2025,0.03609885260370699,accessible_summer_return
+random forest,2,z_summer2025,0.07881729920564877,accessible_summer_return
+random forest,2,d_ndbi,0.00044130626654902415,accessible_summer_return
+random forest,2,d_bsi,-0.01200353045013235,accessible_summer_return
+random forest,2,d_vv,-0.004766107678729026,accessible_summer_return
+random forest,2,d_vh,0.0018534863195057815,accessible_summer_return
+random forest,2,log_dist_bldg,0.007855251544571973,accessible_summer_return
+random forest,2,n_bldg200,0.002647837599293956,accessible_summer_return
+random forest,2,dist_road,-0.00529567519858779,accessible_summer_return
+random forest,2,fao_dmg,0.0018534863195057926,accessible_summer_return
+random forest,2,dist_to_line,0.010414827890556056,accessible_summer_return
+random forest,2,gov_Gaza,0.0009708737864078332,accessible_summer_return
+random forest,2,gov_Khan Younis,0.0022065313327449764,accessible_summer_return
+random forest,2,gov_North Gaza,-0.0001765225066195808,accessible_summer_return
+random forest,2,gov_Rafah,0.0,accessible_summer_return
+logistic,3,exp_mean,-0.04112718964204104,accessible_summer_return
+logistic,3,exp_summer,0.09771515613099778,accessible_summer_return
+logistic,3,amp1,0.004645849200304708,accessible_summer_return
+logistic,3,fit_rmse,0.022239146991622327,accessible_summer_return
+logistic,3,tree,0.007996953541508079,accessible_summer_return
+logistic,3,z_autumn2024,-0.01614623000761607,accessible_summer_return
+logistic,3,z_spring2025,0.09078446306169088,accessible_summer_return
+logistic,3,z_summer2025,0.2516374714394517,accessible_summer_return
+logistic,3,d_ndbi,-7.6161462299984e-05,accessible_summer_return
+logistic,3,d_bsi,-0.028408225437928324,accessible_summer_return
+logistic,3,d_vv,-0.001370906321401255,accessible_summer_return
+logistic,3,d_vh,-0.0004569687738004369,accessible_summer_return
+logistic,3,log_dist_bldg,-0.004341203351104284,accessible_summer_return
+logistic,3,n_bldg200,-0.0022086824067021117,accessible_summer_return
+logistic,3,dist_road,-0.008301599390708191,accessible_summer_return
+logistic,3,fao_dmg,-0.012490479817212397,accessible_summer_return
+logistic,3,dist_to_line,-0.010814927646610729,accessible_summer_return
+logistic,3,gov_Gaza,7.616146230016163e-05,accessible_summer_return
+logistic,3,gov_Khan Younis,-0.0009139375476008959,accessible_summer_return
+logistic,3,gov_North Gaza,-0.012642802741812554,accessible_summer_return
+logistic,3,gov_Rafah,0.0,accessible_summer_return
+random forest,3,exp_mean,0.0030464584920029793,accessible_summer_return
+random forest,3,exp_summer,0.003198781416603158,accessible_summer_return
+random forest,3,amp1,-0.009520182787509568,accessible_summer_return
+random forest,3,fit_rmse,-0.0024371667936024964,accessible_summer_return
+random forest,3,tree,-0.0014470677837015056,accessible_summer_return
+random forest,3,z_autumn2024,-0.014623000761614702,accessible_summer_return
+random forest,3,z_spring2025,0.012642802741812597,accessible_summer_return
+random forest,3,z_summer2025,0.09299314546839293,accessible_summer_return
+random forest,3,d_ndbi,0.0020563594821020104,accessible_summer_return
+random forest,3,d_bsi,0.016070068545316007,accessible_summer_return
+random forest,3,d_vv,-0.01858339680121863,accessible_summer_return
+random forest,3,d_vh,0.0023610053313023126,accessible_summer_return
+random forest,3,log_dist_bldg,0.007387661843107285,accessible_summer_return
+random forest,3,n_bldg200,0.002665651180502626,accessible_summer_return
+random forest,3,dist_road,0.004265041888804189,accessible_summer_return
+random forest,3,fao_dmg,-4.4408920985006264e-17,accessible_summer_return
+random forest,3,dist_to_line,-5.551115123125783e-17,accessible_summer_return
+random forest,3,gov_Gaza,-0.000685453160700722,accessible_summer_return
+random forest,3,gov_Khan Younis,0.00022848438690015183,accessible_summer_return
+random forest,3,gov_North Gaza,0.0011424219345010922,accessible_summer_return
+random forest,3,gov_Rafah,0.0,accessible_summer_return
+logistic,4,exp_mean,-0.01712268314210056,accessible_summer_return
+logistic,4,exp_summer,0.12206531332744927,accessible_summer_return
+logistic,4,amp1,-0.03468667255075021,accessible_summer_return
+logistic,4,fit_rmse,-0.017299205648720194,accessible_summer_return
+logistic,4,tree,0.013768755516328368,accessible_summer_return
+logistic,4,z_autumn2024,-0.00264783759929389,accessible_summer_return
+logistic,4,z_spring2025,0.09267431597528689,accessible_summer_return
+logistic,4,z_summer2025,0.18340688437775818,accessible_summer_return
+logistic,4,d_ndbi,0.17149161518093559,accessible_summer_return
+logistic,4,d_bsi,-0.019682259488084698,accessible_summer_return
+logistic,4,d_vv,-0.011297440423653982,accessible_summer_return
+logistic,4,d_vh,-0.0038834951456310552,accessible_summer_return
+logistic,4,log_dist_bldg,-0.021006178287731693,accessible_summer_return
+logistic,4,n_bldg200,0.007502206531332789,accessible_summer_return
+logistic,4,dist_road,-0.004589585172109434,accessible_summer_return
+logistic,4,fao_dmg,-0.011297440423653982,accessible_summer_return
+logistic,4,dist_to_line,0.02074139452780229,accessible_summer_return
+logistic,4,gov_Gaza,-0.009090909090909061,accessible_summer_return
+logistic,4,gov_Khan Younis,-0.0008826125330979484,accessible_summer_return
+logistic,4,gov_North Gaza,-0.006972639011473913,accessible_summer_return
+logistic,4,gov_Rafah,-0.05851721094439537,accessible_summer_return
+random forest,4,exp_mean,-0.011297440423654015,accessible_summer_return
+random forest,4,exp_summer,-0.005295675198587801,accessible_summer_return
+random forest,4,amp1,-0.020917917034421852,accessible_summer_return
+random forest,4,fit_rmse,-0.0004413062665489575,accessible_summer_return
+random forest,4,tree,-0.0032656663724624723,accessible_summer_return
+random forest,4,z_autumn2024,-0.015798764342453663,accessible_summer_return
+random forest,4,z_spring2025,0.009532215357458084,accessible_summer_return
+random forest,4,z_summer2025,0.07157987643424535,accessible_summer_return
+random forest,4,d_ndbi,0.012444836716681373,accessible_summer_return
+random forest,4,d_bsi,0.010679611650485454,accessible_summer_return
+random forest,4,d_vv,0.0012356575463371654,accessible_summer_return
+random forest,4,d_vh,-0.000441306266549002,accessible_summer_return
+random forest,4,log_dist_bldg,0.005207413945278017,accessible_summer_return
+random forest,4,n_bldg200,-0.010767872903795227,accessible_summer_return
+random forest,4,dist_road,-0.0003530450132391616,accessible_summer_return
+random forest,4,fao_dmg,0.0016769638128861452,accessible_summer_return
+random forest,4,dist_to_line,-0.00026478375992938785,accessible_summer_return
+random forest,4,gov_Gaza,-0.012356575463371522,accessible_summer_return
+random forest,4,gov_Khan Younis,-0.0026478375992938785,accessible_summer_return
+random forest,4,gov_North Gaza,-0.005472197705207416,accessible_summer_return
+random forest,4,gov_Rafah,0.0,accessible_summer_return

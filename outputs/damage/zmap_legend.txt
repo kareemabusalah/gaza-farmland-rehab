@@ -1,0 +1,1 @@
+z colour scale -6 (dark red) .. 0 (white) .. +4 (blue); grey = Strip outside cropland mask or < 3 clear obs. Threshold for 'damaged' = -1.31.

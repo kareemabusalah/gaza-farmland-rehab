@@ -1,0 +1,13 @@
+scenario,kind,w_condition,w_productivity,w_veg_remaining,w_road,spearman_vs_baseline,top_decile_retained,w_productivity_peak,w_water_osm
+condition x0.5,weight +-50%,0.212,0.303,0.242,0.242,0.9597,0.883,,
+condition x1.5,weight +-50%,0.447,0.213,0.17,0.17,0.9773,0.9253,,
+productivity x0.5,weight +-50%,0.4,0.143,0.229,0.229,0.9601,0.71,,
+productivity x1.5,weight +-50%,0.311,0.333,0.178,0.178,0.9778,0.8382,,
+veg_remaining x0.5,weight +-50%,0.389,0.278,0.111,0.222,0.9776,0.7936,,
+veg_remaining x1.5,weight +-50%,0.318,0.227,0.273,0.182,0.9863,0.7885,,
+road x0.5,weight +-50%,0.389,0.278,0.222,0.111,0.979,0.8954,,
+road x1.5,weight +-50%,0.318,0.227,0.182,0.273,0.9857,0.9326,,
+equal weights,alternative,0.25,0.25,0.25,0.25,0.976,0.8595,,
+productivity = pre-war peak,alternative,0.35,,0.2,0.2,0.9592,0.7498,0.25,
+add OSM water (w 0.15),alternative,0.297,0.212,0.17,0.17,0.9121,0.5517,,0.15
+exclude whole OCHA 1 km band,alternative,,,,,1.0,0.7174,,

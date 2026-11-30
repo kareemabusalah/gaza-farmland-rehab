@@ -1,0 +1,193 @@
+ncls,ref,region,cls,n_sample,n_ref,n_map,map_ha,adj_ha,ci95_ha,ua,pa,oa,oa_ci95,unsampled_map_share,flag
+4,resolved,Strip,intact,300,19,26,1288.47,943.282,298.777,0.615,0.841,0.827,0.042,0.0,
+4,resolved,Strip,cleared/bare,300,166,163,7946.42,8170.929,603.079,0.877,0.853,0.827,0.042,0.0,
+4,resolved,Strip,rubble/structures,300,113,109,5763.36,5858.818,597.763,0.817,0.803,0.827,0.042,0.0,
+4,resolved,Strip,greenhouse,300,2,2,77.21,102.431,142.037,0.0,0.0,0.827,0.042,0.0,n too small
+4,resolved,North Gaza,intact,56,1,2,103.51,51.755,101.44,0.5,1.0,0.829,0.098,0.002,n too small
+4,resolved,North Gaza,cleared/bare,56,41,36,1909.76,2227.144,306.179,0.944,0.81,0.829,0.098,0.002,
+4,resolved,North Gaza,rubble/structures,56,14,18,1115.18,849.551,288.886,0.667,0.875,0.829,0.098,0.002,
+4,resolved,North Gaza,greenhouse,56,0,0,4.7,0.0,0.0,,,0.829,0.098,0.002,n too small
+4,resolved,Gaza,intact,55,1,2,80.26,40.13,78.655,0.5,1.0,0.735,0.121,0.001,n too small
+4,resolved,Gaza,cleared/bare,55,28,26,1821.77,1773.628,373.043,0.769,0.79,0.735,0.121,0.001,
+4,resolved,Gaza,rubble/structures,55,26,27,1256.4,1344.672,381.245,0.704,0.658,0.735,0.121,0.001,
+4,resolved,Gaza,greenhouse,55,0,0,4.2,0.0,0.0,,,0.735,0.121,0.001,n too small
+4,resolved,Deir Al-Balah,intact,62,13,18,687.42,501.67,175.961,0.667,0.914,0.804,0.096,0.0,
+4,resolved,Deir Al-Balah,cleared/bare,62,18,19,824.41,771.498,205.386,0.789,0.844,0.804,0.096,0.0,
+4,resolved,Deir Al-Balah,rubble/structures,62,29,24,1062.43,1236.574,220.272,0.917,0.788,0.804,0.096,0.0,
+4,resolved,Deir Al-Balah,greenhouse,62,2,1,17.94,82.458,114.591,0.0,0.0,0.804,0.096,0.0,n too small
+4,resolved,Khan Younis,intact,77,3,2,367.31,288.68,388.519,0.5,0.636,0.839,0.109,0.0,n too small
+4,resolved,Khan Younis,cleared/bare,77,41,44,2093.98,2106.961,447.413,0.864,0.858,0.839,0.109,0.0,
+4,resolved,Khan Younis,rubble/structures,77,33,30,1723.03,1827.089,273.59,0.9,0.849,0.839,0.109,0.0,
+4,resolved,Khan Younis,greenhouse,77,0,1,38.41,0.0,0.0,0.0,,0.839,0.109,0.0,n too small
+4,resolved,Rafah,intact,50,1,2,49.97,24.985,48.971,0.5,1.0,0.916,0.081,0.006,n too small
+4,resolved,Rafah,cleared/bare,50,38,38,1296.5,1313.88,158.817,0.947,0.935,0.916,0.081,0.006,
+4,resolved,Rafah,rubble/structures,50,11,10,606.32,613.925,151.078,0.9,0.889,0.916,0.081,0.006,
+4,resolved,Rafah,greenhouse,50,0,0,11.96,0.0,0.0,,,0.916,0.081,0.006,n too small
+4,A,Strip,intact,300,20,26,1288.47,996.156,315.926,0.615,0.796,0.815,0.043,0.0,
+4,A,Strip,cleared/bare,300,159,163,7946.42,7821.424,618.093,0.847,0.86,0.815,0.043,0.0,
+4,A,Strip,rubble/structures,300,119,109,5763.36,6155.448,620.273,0.826,0.773,0.815,0.043,0.0,
+4,A,Strip,greenhouse,300,2,2,77.21,102.431,142.037,0.0,0.0,0.815,0.043,0.0,n too small
+4,A,North Gaza,intact,56,1,2,103.51,51.755,101.44,0.5,1.0,0.829,0.098,0.002,n too small
+4,A,North Gaza,cleared/bare,56,41,36,1909.76,2227.144,306.179,0.944,0.81,0.829,0.098,0.002,
+4,A,North Gaza,rubble/structures,56,14,18,1115.18,849.551,288.886,0.667,0.875,0.829,0.098,0.002,
+4,A,North Gaza,greenhouse,56,0,0,4.7,0.0,0.0,,,0.829,0.098,0.002,n too small
+4,A,Gaza,intact,55,1,2,80.26,40.13,78.655,0.5,1.0,0.706,0.126,0.001,n too small
+4,A,Gaza,cleared/bare,55,25,26,1821.77,1586.959,391.699,0.692,0.795,0.706,0.126,0.001,
+4,A,Gaza,rubble/structures,55,29,27,1256.4,1531.341,399.518,0.741,0.608,0.706,0.126,0.001,
+4,A,Gaza,greenhouse,55,0,0,4.2,0.0,0.0,,,0.706,0.126,0.001,n too small
+4,A,Deir Al-Balah,intact,62,14,18,687.42,545.938,196.19,0.667,0.839,0.804,0.096,0.0,
+4,A,Deir Al-Balah,cleared/bare,62,17,19,824.41,727.23,186.159,0.789,0.895,0.804,0.096,0.0,
+4,A,Deir Al-Balah,rubble/structures,62,29,24,1062.43,1236.574,220.272,0.917,0.788,0.804,0.096,0.0,
+4,A,Deir Al-Balah,greenhouse,62,2,1,17.94,82.458,114.591,0.0,0.0,0.804,0.096,0.0,n too small
+4,A,Khan Younis,intact,77,3,2,367.31,288.68,388.519,0.5,0.636,0.839,0.109,0.0,n too small
+4,A,Khan Younis,cleared/bare,77,41,44,2093.98,2106.961,447.413,0.864,0.858,0.839,0.109,0.0,
+4,A,Khan Younis,rubble/structures,77,33,30,1723.03,1827.089,273.59,0.9,0.849,0.839,0.109,0.0,
+4,A,Khan Younis,greenhouse,77,0,1,38.41,0.0,0.0,0.0,,0.839,0.109,0.0,n too small
+4,A,Rafah,intact,50,1,2,49.97,24.985,48.971,0.5,1.0,0.864,0.097,0.006,n too small
+4,A,Rafah,cleared/bare,50,35,38,1296.5,1211.525,190.953,0.868,0.929,0.864,0.097,0.006,
+4,A,Rafah,rubble/structures,50,14,10,606.32,716.28,184.567,0.9,0.762,0.864,0.097,0.006,
+4,A,Rafah,greenhouse,50,0,0,11.96,0.0,0.0,,,0.864,0.097,0.006,n too small
+4,B,Strip,intact,300,18,26,1288.47,889.601,298.864,0.577,0.836,0.807,0.044,0.0,
+4,B,Strip,cleared/bare,300,168,163,7946.42,8284.927,636.231,0.865,0.83,0.807,0.044,0.0,
+4,B,Strip,rubble/structures,300,112,109,5763.36,5798.501,624.922,0.789,0.784,0.807,0.044,0.0,
+4,B,Strip,greenhouse,300,2,2,77.21,102.431,142.037,0.0,0.0,0.807,0.044,0.0,n too small
+4,B,North Gaza,intact,56,1,2,103.51,51.755,101.44,0.5,1.0,0.849,0.095,0.002,n too small
+4,B,North Gaza,cleared/bare,56,40,36,1909.76,2165.189,296.098,0.944,0.833,0.849,0.095,0.002,
+4,B,North Gaza,rubble/structures,56,15,18,1115.18,911.506,278.179,0.722,0.884,0.849,0.095,0.002,
+4,B,North Gaza,greenhouse,56,0,0,4.7,0.0,0.0,,,0.849,0.095,0.002,n too small
+4,B,Gaza,intact,55,1,2,80.26,40.13,78.655,0.5,1.0,0.691,0.124,0.001,n too small
+4,B,Gaza,cleared/bare,55,31,26,1821.77,1913.228,383.196,0.769,0.732,0.691,0.124,0.001,
+4,B,Gaza,rubble/structures,55,23,27,1256.4,1205.072,391.186,0.593,0.618,0.691,0.124,0.001,
+4,B,Gaza,greenhouse,55,0,0,4.2,0.0,0.0,,,0.691,0.124,0.001,n too small
+4,B,Deir Al-Balah,intact,62,12,18,687.42,463.48,180.583,0.611,0.906,0.772,0.102,0.0,
+4,B,Deir Al-Balah,cleared/bare,62,19,19,824.41,815.766,221.488,0.789,0.798,0.772,0.102,0.0,
+4,B,Deir Al-Balah,rubble/structures,62,29,24,1062.43,1230.496,241.586,0.875,0.755,0.772,0.102,0.0,
+4,B,Deir Al-Balah,greenhouse,62,2,1,17.94,82.458,114.591,0.0,0.0,0.772,0.102,0.0,n too small
+4,B,Khan Younis,intact,77,2,2,367.31,231.245,371.853,0.5,0.794,0.841,0.108,0.0,n too small
+4,B,Khan Younis,cleared/bare,77,40,44,2093.98,2059.37,454.369,0.841,0.855,0.841,0.108,0.0,
+4,B,Khan Younis,rubble/structures,77,35,30,1723.03,1932.114,265.715,0.933,0.832,0.841,0.108,0.0,
+4,B,Khan Younis,greenhouse,77,0,1,38.41,0.0,0.0,0.0,,0.841,0.108,0.0,n too small
+4,B,Rafah,intact,50,2,2,49.97,59.103,82.885,0.5,0.423,0.867,0.102,0.006,n too small
+4,B,Rafah,cleared/bare,50,38,38,1296.5,1340.394,200.488,0.921,0.891,0.867,0.102,0.006,
+4,B,Rafah,rubble/structures,50,10,10,606.32,553.293,183.872,0.8,0.877,0.867,0.102,0.006,
+4,B,Rafah,greenhouse,50,0,0,11.96,0.0,0.0,,,0.867,0.102,0.006,n too small
+4,student,Strip,intact,99,6,8,1288.47,932.974,680.182,0.375,0.518,0.652,0.091,0.0,
+4,student,Strip,cleared/bare,99,59,53,7946.42,9018.75,1294.566,0.792,0.698,0.652,0.091,0.0,
+4,student,Strip,rubble/structures,99,34,36,5763.36,5123.737,1311.505,0.528,0.594,0.652,0.091,0.0,
+4,student,Strip,greenhouse,99,0,2,77.21,0.0,0.0,0.0,,0.652,0.091,0.0,n too small
+4,student,North Gaza,intact,21,0,1,103.51,0.0,0.0,0.0,,0.749,0.215,0.002,n too small
+4,student,North Gaza,cleared/bare,21,17,16,1909.76,2347.99,672.946,0.938,0.763,0.749,0.215,0.002,
+4,student,North Gaza,rubble/structures,21,4,4,1115.18,780.46,672.946,0.5,0.714,0.749,0.215,0.002,n too small
+4,student,North Gaza,greenhouse,21,0,0,4.7,0.0,0.0,,,0.749,0.215,0.002,n too small
+4,student,Gaza,intact,19,0,0,80.26,0.0,0.0,,,0.598,0.263,0.027,n too small
+4,student,Gaza,cleared/bare,19,10,6,1821.77,1794.39,832.01,0.667,0.677,0.598,0.263,0.027,
+4,student,Gaza,rubble/structures,19,9,13,1256.4,1283.78,832.01,0.538,0.527,0.598,0.263,0.027,
+4,student,Gaza,greenhouse,19,0,0,4.2,0.0,0.0,,,0.598,0.263,0.027,n too small
+4,student,Deir Al-Balah,intact,20,3,6,687.42,332.191,348.536,0.333,0.69,0.369,0.225,0.0,n too small
+4,student,Deir Al-Balah,cleared/bare,20,9,8,824.41,1365.2,510.754,0.625,0.377,0.369,0.225,0.0,
+4,student,Deir Al-Balah,rubble/structures,20,8,5,1062.43,894.809,569.269,0.2,0.237,0.369,0.225,0.0,
+4,student,Deir Al-Balah,greenhouse,20,0,1,17.94,0.0,0.0,0.0,,0.369,0.225,0.0,n too small
+4,student,Khan Younis,intact,18,1,0,367.31,209.398,410.42,,0.0,0.746,0.173,0.087,n too small
+4,student,Khan Younis,cleared/bare,18,9,10,2093.98,1921.331,729.53,0.8,0.872,0.746,0.173,0.087,
+4,student,Khan Younis,rubble/structures,18,8,7,1723.03,1724.691,633.404,0.857,0.856,0.746,0.173,0.087,
+4,student,Khan Younis,greenhouse,18,0,1,38.41,0.0,0.0,0.0,,0.746,0.173,0.087,n too small
+4,student,Rafah,intact,21,2,1,49.97,149.701,195.472,1.0,0.334,0.665,0.199,0.006,n too small
+4,student,Rafah,cleared/bare,21,14,13,1296.5,1343.776,391.366,0.769,0.742,0.665,0.199,0.006,
+4,student,Rafah,rubble/structures,21,5,7,606.32,459.313,357.343,0.429,0.566,0.665,0.199,0.006,
+4,student,Rafah,greenhouse,21,0,0,11.96,0.0,0.0,,,0.665,0.199,0.006,n too small
+3,resolved,Strip,intact,300,19,24,1252.61,984.971,294.821,0.667,0.848,0.846,0.04,0.0,
+3,resolved,Strip,cleared/bare,300,166,166,8136.25,8172.033,564.486,0.886,0.882,0.846,0.04,0.0,
+3,resolved,Strip,rubble/structures,300,113,109,5653.87,5814.394,584.518,0.835,0.812,0.846,0.04,0.0,
+3,resolved,Strip,greenhouse,300,2,1,32.73,104.062,144.224,0.0,0.0,0.846,0.04,0.0,n too small
+3,resolved,North Gaza,intact,56,1,1,98.46,98.46,0.0,1.0,1.0,0.883,0.086,0.001,n too small
+3,resolved,North Gaza,cleared/bare,56,41,39,1982.38,2143.354,268.934,0.949,0.877,0.883,0.086,0.001,
+3,resolved,North Gaza,rubble/structures,56,14,16,1050.54,889.566,268.934,0.75,0.886,0.883,0.086,0.001,
+3,resolved,North Gaza,greenhouse,56,0,0,1.77,0.0,0.0,,,0.883,0.086,0.001,n too small
+3,resolved,Gaza,intact,55,1,2,73.75,36.875,72.275,0.5,1.0,0.723,0.124,0.0,n too small
+3,resolved,Gaza,cleared/bare,55,28,25,1873.99,1814.733,385.144,0.76,0.785,0.723,0.124,0.0,
+3,resolved,Gaza,rubble/structures,55,26,28,1214.89,1311.022,391.867,0.679,0.629,0.723,0.124,0.0,
+3,resolved,Gaza,greenhouse,55,0,0,0.0,0.0,0.0,,,0.723,0.124,0.0,n too small
+3,resolved,Deir Al-Balah,intact,62,13,18,673.63,492.189,172.986,0.667,0.912,0.792,0.099,0.0,
+3,resolved,Deir Al-Balah,cleared/bare,62,18,20,862.04,738.307,203.774,0.75,0.876,0.792,0.099,0.0,
+3,resolved,Deir Al-Balah,rubble/structures,62,29,23,1047.73,1278.727,238.71,0.913,0.748,0.792,0.099,0.0,
+3,resolved,Deir Al-Balah,greenhouse,62,2,1,8.8,82.977,115.551,0.0,0.0,0.792,0.099,0.0,n too small
+3,resolved,Khan Younis,intact,77,3,2,359.04,283.5,380.379,0.5,0.633,0.871,0.102,0.004,n too small
+3,resolved,Khan Younis,cleared/bare,77,41,44,2116.65,2111.516,419.659,0.886,0.889,0.871,0.102,0.004,
+3,resolved,Khan Younis,rubble/structures,77,33,31,1732.11,1812.784,237.205,0.935,0.894,0.871,0.102,0.004,
+3,resolved,Khan Younis,greenhouse,77,0,0,14.93,0.0,0.0,,,0.871,0.102,0.004,n too small
+3,resolved,Rafah,intact,50,1,1,47.73,47.73,0.0,1.0,1.0,0.951,0.065,0.004,n too small
+3,resolved,Rafah,cleared/bare,50,38,38,1301.19,1322.275,127.53,0.974,0.958,0.951,0.065,0.004,
+3,resolved,Rafah,rubble/structures,50,11,11,608.6,587.515,127.53,0.909,0.942,0.951,0.065,0.004,
+3,resolved,Rafah,greenhouse,50,0,0,7.23,0.0,0.0,,,0.951,0.065,0.004,n too small
+3,A,Strip,intact,300,20,24,1252.61,1036.841,311.551,0.667,0.805,0.834,0.042,0.0,
+3,A,Strip,cleared/bare,300,159,166,8136.25,7823.224,581.31,0.855,0.89,0.834,0.042,0.0,
+3,A,Strip,rubble/structures,300,119,109,5653.87,6111.332,608.355,0.844,0.781,0.834,0.042,0.0,
+3,A,Strip,greenhouse,300,2,1,32.73,104.062,144.224,0.0,0.0,0.834,0.042,0.0,n too small
+3,A,North Gaza,intact,56,1,1,98.46,98.46,0.0,1.0,1.0,0.883,0.086,0.001,n too small
+3,A,North Gaza,cleared/bare,56,41,39,1982.38,2143.354,268.934,0.949,0.877,0.883,0.086,0.001,
+3,A,North Gaza,rubble/structures,56,14,16,1050.54,889.566,268.934,0.75,0.886,0.883,0.086,0.001,
+3,A,North Gaza,greenhouse,56,0,0,1.77,0.0,0.0,,,0.883,0.086,0.001,n too small
+3,A,Gaza,intact,55,1,2,73.75,36.875,72.275,0.5,1.0,0.689,0.131,0.0,n too small
+3,A,Gaza,cleared/bare,55,25,25,1873.99,1621.425,406.419,0.68,0.786,0.689,0.131,0.0,
+3,A,Gaza,rubble/structures,55,29,28,1214.89,1504.33,412.796,0.714,0.577,0.689,0.131,0.0,
+3,A,Gaza,greenhouse,55,0,0,0.0,0.0,0.0,,,0.689,0.131,0.0,n too small
+3,A,Deir Al-Balah,intact,62,14,18,673.63,537.742,194.669,0.667,0.835,0.792,0.099,0.0,
+3,A,Deir Al-Balah,cleared/bare,62,17,20,862.04,692.754,183.172,0.75,0.933,0.792,0.099,0.0,
+3,A,Deir Al-Balah,rubble/structures,62,29,23,1047.73,1278.727,238.71,0.913,0.748,0.792,0.099,0.0,
+3,A,Deir Al-Balah,greenhouse,62,2,1,8.8,82.977,115.551,0.0,0.0,0.792,0.099,0.0,n too small
+3,A,Khan Younis,intact,77,3,2,359.04,283.5,380.379,0.5,0.633,0.871,0.102,0.004,n too small
+3,A,Khan Younis,cleared/bare,77,41,44,2116.65,2111.516,419.659,0.886,0.889,0.871,0.102,0.004,
+3,A,Khan Younis,rubble/structures,77,33,31,1732.11,1812.784,237.205,0.935,0.894,0.871,0.102,0.004,
+3,A,Khan Younis,greenhouse,77,0,0,14.93,0.0,0.0,,,0.871,0.102,0.004,n too small
+3,A,Rafah,intact,50,1,1,47.73,47.73,0.0,1.0,1.0,0.898,0.086,0.004,n too small
+3,A,Rafah,cleared/bare,50,35,38,1301.19,1219.55,168.273,0.895,0.955,0.898,0.086,0.004,
+3,A,Rafah,rubble/structures,50,14,11,608.6,690.24,168.273,0.909,0.802,0.898,0.086,0.004,
+3,A,Rafah,greenhouse,50,0,0,7.23,0.0,0.0,,,0.898,0.086,0.004,n too small
+3,B,Strip,intact,300,18,24,1252.61,929.922,297.948,0.625,0.842,0.813,0.044,0.0,
+3,B,Strip,cleared/bare,300,168,166,8136.25,8287.2,622.218,0.861,0.846,0.813,0.044,0.0,
+3,B,Strip,rubble/structures,300,112,109,5653.87,5754.275,633.846,0.789,0.775,0.813,0.044,0.0,
+3,B,Strip,greenhouse,300,2,1,32.73,104.062,144.224,0.0,0.0,0.813,0.044,0.0,n too small
+3,B,North Gaza,intact,56,1,1,98.46,98.46,0.0,1.0,1.0,0.867,0.091,0.001,n too small
+3,B,North Gaza,cleared/bare,56,40,39,1982.38,2092.524,284.967,0.923,0.874,0.867,0.091,0.001,
+3,B,North Gaza,rubble/structures,56,15,16,1050.54,940.396,284.967,0.75,0.838,0.867,0.091,0.001,
+3,B,North Gaza,greenhouse,56,0,0,1.77,0.0,0.0,,,0.867,0.091,0.001,n too small
+3,B,Gaza,intact,55,1,2,73.75,36.875,72.275,0.5,1.0,0.681,0.126,0.0,n too small
+3,B,Gaza,cleared/bare,55,31,25,1873.99,1944.9,392.379,0.76,0.732,0.681,0.126,0.0,
+3,B,Gaza,rubble/structures,55,23,28,1214.89,1180.855,398.98,0.571,0.588,0.681,0.126,0.0,
+3,B,Gaza,greenhouse,55,0,0,0.0,0.0,0.0,,,0.681,0.126,0.0,n too small
+3,B,Deir Al-Balah,intact,62,12,18,673.63,454.765,177.501,0.611,0.905,0.76,0.105,0.0,
+3,B,Deir Al-Balah,cleared/bare,62,19,20,862.04,783.861,220.842,0.75,0.825,0.76,0.105,0.0,
+3,B,Deir Al-Balah,rubble/structures,62,29,23,1047.73,1270.597,257.591,0.87,0.717,0.76,0.105,0.0,
+3,B,Deir Al-Balah,greenhouse,62,2,1,8.8,82.977,115.551,0.0,0.0,0.76,0.105,0.0,n too small
+3,B,Khan Younis,intact,77,2,2,359.04,227.626,364.273,0.5,0.789,0.848,0.106,0.004,n too small
+3,B,Khan Younis,cleared/bare,77,40,44,2116.65,2071.179,447.816,0.841,0.859,0.848,0.106,0.004,
+3,B,Khan Younis,rubble/structures,77,35,31,1732.11,1908.995,265.189,0.935,0.849,0.848,0.106,0.004,
+3,B,Khan Younis,greenhouse,77,0,0,14.93,0.0,0.0,,,0.848,0.106,0.004,n too small
+3,B,Rafah,intact,50,2,1,47.73,81.972,67.114,1.0,0.582,0.905,0.088,0.004,n too small
+3,B,Rafah,cleared/bare,50,38,38,1301.19,1343.361,173.01,0.947,0.918,0.905,0.088,0.004,
+3,B,Rafah,rubble/structures,50,10,11,608.6,532.187,160.223,0.818,0.936,0.905,0.088,0.004,
+3,B,Rafah,greenhouse,50,0,0,7.23,0.0,0.0,,,0.905,0.088,0.004,n too small
+3,student,Strip,intact,99,6,7,1252.61,997.375,712.165,0.429,0.538,0.691,0.089,0.0,
+3,student,Strip,cleared/bare,99,59,53,8136.25,8981.685,1248.077,0.811,0.735,0.691,0.089,0.0,
+3,student,Strip,rubble/structures,99,34,38,5653.87,5096.399,1271.098,0.579,0.642,0.691,0.089,0.0,
+3,student,Strip,greenhouse,99,0,1,32.73,0.0,0.0,0.0,,0.691,0.089,0.0,n too small
+3,student,North Gaza,intact,21,0,0,98.46,0.0,0.0,,,0.847,0.18,0.032,n too small
+3,student,North Gaza,cleared/bare,21,17,17,1982.38,2128.404,563.224,0.941,0.877,0.847,0.18,0.032,
+3,student,North Gaza,rubble/structures,21,4,4,1050.54,904.516,563.224,0.75,0.871,0.847,0.18,0.032,n too small
+3,student,North Gaza,greenhouse,21,0,0,1.77,0.0,0.0,,,0.847,0.18,0.032,n too small
+3,student,Gaza,intact,19,0,0,73.75,0.0,0.0,,,0.548,0.303,0.023,n too small
+3,student,Gaza,cleared/bare,19,10,5,1873.99,1731.839,958.386,0.6,0.649,0.548,0.303,0.023,
+3,student,Gaza,rubble/structures,19,9,14,1214.89,1357.041,958.386,0.5,0.448,0.548,0.303,0.023,
+3,student,Gaza,greenhouse,19,0,0,0.0,0.0,0.0,,,0.548,0.303,0.023,n too small
+3,student,Deir Al-Balah,intact,20,3,6,673.63,332.298,349.403,0.333,0.676,0.498,0.246,0.0,n too small
+3,student,Deir Al-Balah,cleared/bare,20,9,8,862.04,1275.168,574.013,0.75,0.507,0.498,0.246,0.0,
+3,student,Deir Al-Balah,rubble/structures,20,8,5,1047.73,984.734,612.459,0.4,0.426,0.498,0.246,0.0,
+3,student,Deir Al-Balah,greenhouse,20,0,1,8.8,0.0,0.0,0.0,,0.498,0.246,0.0,n too small
+3,student,Khan Younis,intact,18,1,0,359.04,211.665,414.863,,0.0,0.76,0.165,0.089,n too small
+3,student,Khan Younis,cleared/bare,18,9,10,2116.65,1909.834,697.183,0.8,0.887,0.76,0.165,0.089,
+3,student,Khan Younis,rubble/structures,18,8,8,1732.11,1727.261,593.464,0.875,0.877,0.76,0.165,0.089,
+3,student,Khan Younis,greenhouse,18,0,0,14.93,0.0,0.0,,,0.76,0.165,0.089,n too small
+3,student,Rafah,intact,21,2,1,47.73,147.822,196.179,1.0,0.323,0.666,0.2,0.004,n too small
+3,student,Rafah,cleared/bare,21,14,13,1301.19,1348.687,392.802,0.769,0.742,0.666,0.2,0.004,
+3,student,Rafah,rubble/structures,21,5,7,608.6,461.012,358.659,0.429,0.566,0.666,0.2,0.004,
+3,student,Rafah,greenhouse,21,0,0,7.23,0.0,0.0,,,0.666,0.2,0.004,n too small

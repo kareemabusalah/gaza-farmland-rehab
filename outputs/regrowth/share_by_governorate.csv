@@ -1,0 +1,19 @@
+gov,stratum,n,veg_return,summer_return,sumgreen
+Deir Al-Balah,accessible,227,0.373,0.118,0.278
+Deir Al-Balah,lost access 2026,16,0.562,0.133,0.188
+Deir Al-Balah,not accessible,75,0.533,0.148,0.12
+Deir Al-Balah,uncertain,119,0.453,0.096,0.185
+Gaza,accessible,180,0.45,0.051,0.161
+Gaza,lost access 2026,7,0.714,0.0,0.0
+Gaza,not accessible,242,0.723,0.223,0.231
+Gaza,uncertain,124,0.569,0.073,0.081
+Khan Younis,accessible,167,0.743,0.137,0.126
+Khan Younis,not accessible,412,0.709,0.297,0.206
+Khan Younis,uncertain,157,0.603,0.227,0.134
+North Gaza,accessible,65,0.138,0.032,0.092
+North Gaza,not accessible,424,0.644,0.105,0.196
+North Gaza,uncertain,75,0.48,0.149,0.227
+Rafah,accessible,5,0.4,0.25,0.0
+Rafah,lost access 2026,17,0.529,0.0,0.0
+Rafah,not accessible,245,0.665,0.207,0.163
+Rafah,uncertain,37,0.622,0.2,0.0

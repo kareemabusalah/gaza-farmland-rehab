@@ -1,0 +1,9 @@
+at_risk,stratum,n,veg_return,summer_return,tree_share
+FAO Jul 2025,accessible,435,0.46,0.083,0.699
+FAO Jul 2025,not accessible,1059,0.673,0.176,0.349
+Step 1 index,accessible,598,0.44,0.073,0.744
+Step 1 index,not accessible,1109,0.617,0.158,0.436
+union,accessible,644,0.467,0.093,0.703
+union,not accessible,1398,0.675,0.196,0.349
+both,accessible,389,0.416,0.053,0.761
+both,not accessible,770,0.59,0.12,0.474

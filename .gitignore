@@ -1,0 +1,9 @@
+# downloaded data (fetch with 02_download_data.py); Yin et al. data must not be redistributed
+data/*
+!data/README.md
+
+# large rasters
+*.tif
+*.tiff
+
+__pycache__/

@@ -1,0 +1,36 @@
+model,fold,n_test,auc,bal_acc,population
+logistic,0,416,0.7540651948511747,0.682535467718686,all_strata_veg_return
+random forest,0,416,0.7797587436461572,0.7199504337050806,all_strata_veg_return
+baseline: dist_perim only,0,416,0.5575323066029385,0.5262751940925069,all_strata_veg_return
+baseline: pre-war productivity only,0,416,0.6614824368409074,0.6406949396859116,all_strata_veg_return
+baseline: damage severity only,0,416,0.7082416609766583,0.6224995574437954,all_strata_veg_return
+baseline: governorate only,0,416,0.5843891459929696,0.5593783981994285,all_strata_veg_return
+baseline: majority class,0,416,0.5,0.5,all_strata_veg_return
+logistic,1,416,0.8111702127659575,0.7238241881298992,all_strata_veg_return
+random forest,1,416,0.8143896976483762,0.7424412094064949,all_strata_veg_return
+baseline: dist_perim only,1,416,0.6320338745800671,0.5870194102276969,all_strata_veg_return
+baseline: pre-war productivity only,1,416,0.6743654348637551,0.6117954460619635,all_strata_veg_return
+baseline: damage severity only,1,416,0.7132558790593504,0.6738055244494214,all_strata_veg_return
+baseline: governorate only,1,416,0.5888391190742814,0.5688223217618514,all_strata_veg_return
+baseline: majority class,1,416,0.5,0.5,all_strata_veg_return
+logistic,2,416,0.8658960357421458,0.7840696877290028,all_strata_veg_return
+random forest,2,416,0.8438408623501878,0.7818712620854313,all_strata_veg_return
+baseline: dist_perim only,2,416,0.7034843864501336,0.6531924449802615,all_strata_veg_return
+baseline: pre-war productivity only,2,416,0.7071366096967118,0.6475427274661372,all_strata_veg_return
+baseline: damage severity only,2,416,0.7386000992837387,0.6516204524501809,all_strata_veg_return
+baseline: governorate only,2,416,0.6312436470226698,0.5555043377538236,all_strata_veg_return
+baseline: majority class,2,416,0.5,0.5,all_strata_veg_return
+logistic,3,416,0.8224981564737506,0.7292395156878138,all_strata_veg_return
+random forest,3,416,0.8237351031185327,0.7288470230024501,all_strata_veg_return
+baseline: dist_perim only,3,416,0.5888579652227693,0.5546992078783987,all_strata_veg_return
+baseline: pre-war productivity only,3,416,0.6784652346630511,0.6216608387449749,all_strata_veg_return
+baseline: damage severity only,3,416,0.7371964128547301,0.6665358357715454,all_strata_veg_return
+baseline: governorate only,3,416,0.5846594828611528,0.559254501772164,all_strata_veg_return
+baseline: majority class,3,416,0.5,0.5,all_strata_veg_return
+logistic,4,416,0.8002052778002863,0.7194851848850714,all_strata_veg_return
+random forest,4,416,0.8039597007265753,0.7010642033330632,all_strata_veg_return
+baseline: dist_perim only,4,416,0.6320125327499121,0.6193177214164168,all_strata_veg_return
+baseline: pre-war productivity only,4,416,0.6130243362234287,0.5978445830969937,all_strata_veg_return
+baseline: damage severity only,4,416,0.6957296815493073,0.6317289252626745,all_strata_veg_return
+baseline: governorate only,4,416,0.6090538314021013,0.5744132026037868,all_strata_veg_return
+baseline: majority class,4,416,0.5,0.5,all_strata_veg_return

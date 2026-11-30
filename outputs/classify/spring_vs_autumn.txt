@@ -1,0 +1,28 @@
+map                                    autumn-only  with spring 2023
+ha class 0                                1282.000          1253.000
+ha class 1                                8086.000          8136.000
+ha class 2                                5674.000          5654.000
+ha class 3                                  33.000            33.000
+OA student (n=100)                           0.690             0.690
+kappa student (n=100)                        0.429             0.429
+OA Claude consensus (n=267)                  0.861             0.865
+kappa Claude consensus (n=267)               0.746             0.752
+OA Claude pass A (n=300)                     0.830             0.833
+kappa Claude pass A (n=300)                  0.695             0.701
+OA Claude pass B (n=300)                     0.810             0.813
+kappa Claude pass B (n=300)                  0.655             0.660
+student 1 -> map 2 (rubble over-call)       16.000            16.000
+student 2 -> map 1                           7.000             7.000
+map class 2 on student points               38.000            38.000
+student class 2                             34.000            34.000
+
+sample points whose class changes between the maps: 5 of 300 (0 of the student's 100)
+          autumn  spring  student  claude_A
+point_id                                   
+A0127          1       2      NaN         2
+A0130          1       2      NaN         1
+A0234          2       1      NaN         2
+A0292          0       1      NaN         1
+A0293          1       2      NaN         2
+
+against the student's labels the spring map fixes 0 points and breaks 0

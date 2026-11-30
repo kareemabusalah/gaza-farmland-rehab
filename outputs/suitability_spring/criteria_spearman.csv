@@ -1,0 +1,7 @@
+,condition,productivity,productivity_peak,veg_remaining,road,water_osm
+condition,1.0,-0.119,-0.067,0.083,-0.152,-0.154
+productivity,-0.119,1.0,0.875,0.038,0.115,0.386
+productivity_peak,-0.067,0.875,1.0,0.03,0.086,0.269
+veg_remaining,0.083,0.038,0.03,1.0,0.079,0.146
+road,-0.152,0.115,0.086,0.079,1.0,0.107
+water_osm,-0.154,0.386,0.269,0.146,0.107,1.0

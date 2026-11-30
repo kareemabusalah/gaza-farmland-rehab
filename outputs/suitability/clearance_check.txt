@@ -1,0 +1,17 @@
+(1) classifier class vs distance to nearest UNOSAT destroyed/severe building point (footprint pixels)
+            class      ha  within 20 m  within 50 m  within 100 m  beyond 200 m   median m
+           intact 1282.26         0.03         0.18          0.46          0.23 110.449997
+     cleared/bare 8086.39         0.03         0.27          0.60          0.14  80.620003
+rubble/structures 5674.08         0.28         0.69          0.83          0.08  31.620001
+       greenhouse   32.73         0.03         0.25          0.54          0.21  90.550003
+footprint within 20 m of such a point: 1899 ha, of which mapped class 2: 84%
+
+(2) block-majority threshold for 'clearance first' (class 2 share of footprint pixels in the 1 ha block)
+ threshold  clearance first ha  ranked ha  share of those blocks with a UNOSAT building point  share with one within 100 m
+       0.5             4383.04    8373.92                                                0.39                         0.86
+       0.6             3668.79    9088.17                                                0.41                         0.86
+       0.7             3007.28    9749.68                                                0.42                         0.87
+       0.8             2336.18   10420.78                                                0.44                         0.87
+       0.9             1715.16   11041.80                                                0.46                         0.87
+(ranked ha at 0.5 differs slightly from the run because the 1-block greenhouse stratum is ignored here)
+class 2 share inside ranked blocks at 0.5 (mean): 0.16

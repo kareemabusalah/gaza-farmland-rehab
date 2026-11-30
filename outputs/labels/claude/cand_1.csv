@@ -1,0 +1,201 @@
+point_id,label_claude,confidence,note
+C0124,1,2,bare brown ground between ruined buildings NDVI low 2025
+C0008,1,2,green grass Jan 2025 now brown bare in S2 2025
+C0155,2,2,walled compound structure at crosshair bright patch 2025
+C0024,2,2,rubble and bulldozed sand in hi-res grey mixed 2025
+C0502,1,2,orchard in Jan 2025 now smooth tan NDVI low
+C0212,2,1,bulldozed earthworks with tracks near rubble
+C0685,1,2,grass patch Jan 2025 now brown bare among rubble
+C0145,2,2,circular earthwork and ruins grey mixed texture
+C0482,2,1,next to buildings and road junction mixed pixel
+C0489,1,2,bare tan ground with tracks
+C0146,1,2,cleared tan field in hi-res brown bare 2025
+C0797,2,2,military tracks and bulldozed sand earthworks
+C0749,1,2,dark bare ground with tracks pre-war fallow plots
+C0486,1,1,bare ground beside tracks near houses mixed
+C0107,1,1,dark bare ground weak NDVI blob possible weeds
+C0389,1,2,orchard in Jan 2025 gone smooth tan 2025
+C0260,1,2,ploughed field plot now bare tan
+C0078,1,2,dark bare ground among ruins NDVI low
+C0757,2,1,edge of village buildings mixed pixel
+C0119,2,3,dense built-up area
+C0048,2,2,ruined urban blocks grey 2025
+C0073,2,1,debris line in hi-res brown in S2 2025
+C0306,2,2,bulldozed road and sand near building
+C0218,2,2,sand berms and track junction
+C0703,2,1,disturbed ground berms and tracks dark brown 2025
+C0617,0,2,green field in hi-res red in 2025 false colour
+C0652,1,2,dark bare field next to new track
+C0713,1,2,bare ground with tracks no structures
+C0135,1,1,greenhouse in Jan 2025 but dull brown in S2 2025 former greenhouse
+C0335,0,1,orchard near houses some NDVI 2025 retained
+C0363,2,2,urban buildings and ruins
+C0549,1,2,grass in Jan 2025 dark brown bare in S2 2025
+C0373,2,2,road and ruined buildings
+C0400,1,2,sparse grass then bare brown 2025 fallow pre-war
+C0437,1,2,orchard tree dots lost NDVI low 2025
+C0313,1,2,disturbed dark bare ground former fields
+C0280,2,3,ruined urban blocks
+C0485,1,2,field plot now bare tan NDVI low
+C0781,1,3,bare sandy ground fallow not damaged
+C0283,2,2,dense buildings at crosshair
+C0274,2,1,on bulldozed track with small structure fields around
+C0719,1,2,crop rows Jan 2025 now brown bare NDVI low
+C0303,2,3,dense urban buildings
+C0604,0,1,green plot near houses weak red in 2025 false colour mixed
+C0350,1,2,bare ground beside track
+C0594,1,1,disturbed bare soil some debris nearby
+C0581,2,1,berm and debris line grey specks 2025
+C0769,1,2,field now bare brown NDVI low
+C0143,2,2,houses at village edge
+C0567,1,1,dark bare ground near ruins bright speck nearby
+C0005,2,1,on track junction among cleared orchard
+C0217,3,1,greenhouse block in hi-res dull grey-brown in S2 2025
+C0474,2,2,bulldozed sand earthworks
+C0075,3,1,damaged greenhouse frames grey patch persists 2025
+C0316,2,1,rubble mixed with remnant trees
+C0189,3,1,at greenhouse row end mixed with orchard
+C0537,0,1,weak NDVI streak and red tinge 2025 possible weeds
+C0440,1,1,orchard rows Jan 2025 but NDVI low 2025
+C0319,2,2,rubble field in hi-res
+C0700,2,2,new military road and earthworks
+C0150,1,1,grass with debris specks Jan 2025 brown bare 2025
+C0591,0,2,red strip in 2025 false colour green NDVI 2025
+C0164,2,2,bulldozed ground and rubble
+C0766,1,1,green field Jan 2025 near houses NDVI low 2025
+C0299,1,2,dark disturbed bare ground with tracks
+C0276,1,3,bare ground fallow not damaged
+C0552,1,2,green field Jan 2025 brown bare 2025
+C0545,1,2,crop rows Jan 2025 NDVI low 2025
+C0735,1,2,green plot pre-war now bare disturbed soil
+C0334,2,2,sand berms and ruins earthworks
+C0728,0,1,garden trees near houses reddish in 2025 false colour
+C0295,2,2,rubble and building
+C0237,3,1,greenhouse block in Jan 2025 S2 2025 muted
+C0271,2,3,ruined urban blocks
+C0046,2,1,road and ruins with trees mixed
+C0154,3,1,small greenhouse in orchard NDVI low 2025
+C0055,2,2,bulldozed earthworks with debris
+C0467,0,1,sparse olive orchard NDVI similar to pre-war
+C0506,1,2,bare ground near houses
+C0056,1,1,bare tan field in hi-res vegetated pixels nearby
+C0727,0,2,dense orchard NDVI retained red tint 2025
+C0079,2,2,urban rubble
+C0402,1,2,sparse grass field pre-war bare fallow not damaged
+C0483,2,3,on new bright military road 2025
+C0365,2,1,village houses and walls mixed
+C0531,1,2,bulldozed field with tracks bare tan
+C0329,2,1,trees and ruins mix NDVI low
+C0754,0,2,dark orchard NDVI similar to pre-war red tint 2025
+C0312,2,3,dense urban buildings
+C0431,0,1,sparse trees on sand NDVI slightly lower than 2022
+C0355,0,1,tree row strip beside greenhouses red tint 2025 mixed
+C0001,1,2,grass Jan 2025 brown bare 2025
+C0566,1,1,weedy ground between ruins NDVI low 2025
+C0091,1,2,bare field near track
+C0722,2,1,houses with garden trees mixed
+C0081,2,2,urban ruins
+C0469,1,2,bare pale field
+C0250,3,2,greenhouse block in hi-res pale in S2
+C0589,0,1,green strip between houses red tint 2025 tents nearby
+C0039,1,3,dry bare field fallow not damaged
+C0720,1,2,dark bare field with tracks
+C0580,1,1,dark bare ground near earth berm
+C0242,1,2,former greenhouse bright in 2022 now dark bare plot
+C0450,2,2,military compound and berms
+C0020,1,1,weedy ground among ruins grey speckle 2025 NDVI low
+C0097,1,2,dark bare field
+C0726,0,3,orchard canopy NDVI high red in false colour 2025
+C0258,1,1,greenhouse Jan 2025 not bright in S2 2025 former greenhouse
+C0113,1,2,grass Jan 2025 brown 2025 fallow pre-war
+C0356,2,1,tracks and earthworks with debris
+C0162,1,1,remnant dark patch on sand NDVI well below 2022
+C0602,2,1,bulldozed disturbed soil earthworks
+C0397,1,1,bare field beside greenhouse corner mixed
+C0115,2,2,bulldozed sand earthworks
+C0475,1,2,bare soil with tyre tracks
+C0388,2,1,village houses mixed pixel
+C0331,2,1,buildings near greenhouses some vegetation nearby
+C0563,1,1,bare ground beside canal berm
+C0710,1,2,dark bare field
+C0772,0,1,end of vegetated rectangle red in 2025 false colour tents nearby
+C0760,1,2,bare field tan 2025
+C0235,3,2,greenhouse block beside new road grey 2025
+C0120,0,1,trees beside houses dark red in 2025 false colour
+C0599,0,2,garden green NDVI 2025 and red false colour
+C0572,1,2,grass with debris Jan 2025 brown 2025
+C0557,1,2,green field Jan 2025 NDVI low 2025
+C0104,0,2,tree canopy dark red false colour NDVI retained
+C0289,2,1,village houses and trees NDVI low
+C0478,1,2,bare bulldozed ground near ruins
+C0064,2,1,track junction and rubble
+C0252,1,1,garden plot in Jan 2025 NDVI low 2025
+C0793,1,2,field plot now bare brown
+C0268,2,2,bulldozed area within ruins
+C0378,1,1,pale sand former green plot round shapes nearby
+C0227,3,3,greenhouse complex intact
+C0152,2,1,small open patch within ruined buildings
+C0724,0,1,trees by road next to vegetated NDVI patch mixed
+C0049,1,1,orchard Jan 2025 weak NDVI 2025
+C0033,1,1,bulldozed bare soil with tracks
+C0296,2,1,debris scatter grey spots 2025
+C0264,1,2,greenhouses Jan 2025 gone tan in S2 2025 former greenhouse
+C0565,1,2,dark field edge near military tracks
+C0464,1,2,bare plot near orchard and houses
+C0412,1,2,grass with tracks Jan 2025 brown 2025
+C0670,1,1,dense crop 2022 bare with tracks now light NDVI patches nearby
+C0548,1,2,green field Jan 2025 NDVI low 2025
+C0114,1,2,bare ground with tracks
+C0376,1,1,orchard plot Jan 2025 NDVI low 2025
+C0139,1,2,grass Jan 2025 brown 2025 slight red tint
+C0677,0,2,dark vegetation by wadi NDVI retained 2025
+C0140,1,1,greenhouse row Jan 2025 brown in S2 2025 former greenhouse
+C0494,1,1,sand with sparse small shelters nearby
+C0422,1,2,green field Jan 2025 NDVI low 2025
+C0384,2,1,track and earthworks near debris
+C0712,1,1,field edge next to road berm
+C0393,2,1,village houses with gardens mixed
+C0072,2,2,on new track cut through orchard
+C0142,1,1,greenhouse Jan 2025 dark brown in S2 2025 former greenhouse
+C0177,1,1,orchard with tracks NDVI low 2025
+C0311,2,1,rubble structures grey 2025
+C0733,0,1,sparse young orchard NDVI low both years tree dots visible
+C0165,2,2,bulldozed ruins and tracks
+C0151,2,1,ruined structure among grass grey specks 2025
+C0166,2,1,bulldozed tracks junction
+C0411,1,2,green crop Jan 2025 brown 2025
+C0085,1,1,bare field inside village
+C0328,2,2,dense tents and shelters
+C0375,1,1,bare field near buildings NDVI very low
+C0186,1,2,dark bare ground with tracks
+C0432,1,2,dark bare ground between tracks
+C0501,1,1,orchard near houses Jan 2025 NDVI low 2025
+C0687,2,2,ruined structure and debris along road
+C0004,1,2,grass Jan 2025 tan 2025 fallow pre-war
+C0564,2,2,small structure beside bulldozed berm
+C0238,3,2,greenhouse block in hi-res grey 2025
+C0639,3,1,edge of greenhouse rows still visible 2025 mixed with bare field
+C0267,2,1,small open patch within ruins
+C0553,0,1,boundary of vegetation and sand red false colour nearby
+C0606,2,2,dense buildings
+C0688,2,1,buildings with small garden mixed
+C0032,2,2,bulldozed earthworks near ruins
+C0330,2,1,bulldozed tracks crossing dark ground
+C0674,1,2,sparse grass with tracks brown 2025
+C0625,2,1,on berm and track line
+C0248,2,2,bulldozed ruins
+C0694,1,2,dark bare field
+C0381,1,2,bare field edge near orchard
+C0051,1,1,dark ground with tracks near ruins
+C0787,1,2,dark bare field
+C0352,1,1,dark ground near track ruins nearby
+C0695,1,2,bare grey ground between military roads
+C0410,1,2,dark bare ground with tracks
+C0528,1,1,small field plots brown 2025 grey speck
+C0338,2,2,urban ruins
+C0645,2,2,bulldozed sand earthworks
+C0067,2,1,structure and bulldozed patch in former orchard
+C0541,2,1,edge of facility compound grey 2025
+C0302,2,2,rubble and ruins
+C0451,2,1,bulldozed sand with tracks
+C0643,2,2,earthworks and trenches

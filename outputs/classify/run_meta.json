@@ -1,0 +1,28 @@
+{
+ "chosen": {
+  "4": {
+   "model": "RF",
+   "features": "S2+S1",
+   "noise": "conf"
+  },
+  "3": {
+   "model": "RF",
+   "features": "S2+S1",
+   "noise": "conf"
+  }
+ },
+ "recommended": "3c",
+ "leak_m": 50,
+ "gh_radius_m": 15,
+ "gh_status": [
+  2,
+  3,
+  6
+ ],
+ "gh_points_all": 8872,
+ "gh_points_used": 4294,
+ "n_train_4c": 794,
+ "n_train_3c": 760,
+ "n_dropped_leak": 6,
+ "footprint_ha": 15075.46
+}

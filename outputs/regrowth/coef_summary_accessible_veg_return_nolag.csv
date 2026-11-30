@@ -1,0 +1,20 @@
+feature,mean,std,positive_folds,folds,sign_stable
+amp1,-0.15,0.033,0,5,True
+d_bsi,-0.387,0.214,0,5,True
+d_ndbi,0.221,0.195,4,5,False
+d_vh,0.035,0.065,4,5,False
+d_vv,-0.266,0.041,0,5,True
+dist_road,0.033,0.055,4,5,False
+dist_to_line,-0.375,0.107,0,5,True
+exp_mean,0.355,0.105,5,5,True
+exp_summer,-0.405,0.148,0,5,True
+fao_dmg,0.075,0.057,5,5,True
+fit_rmse,-0.066,0.051,0,5,True
+gov_Gaza,0.281,0.062,5,5,True
+gov_Khan Younis,0.541,0.089,5,5,True
+gov_North Gaza,-0.298,0.084,0,5,True
+gov_Rafah,-0.103,0.124,0,5,True
+log_dist_bldg,-0.25,0.082,0,5,True
+n_bldg200,-0.291,0.065,0,5,True
+tree,-0.205,0.108,0,5,True
+z_autumn2024,0.517,0.079,5,5,True

@@ -1,0 +1,101 @@
+point_id,student,claude_A,claude_B,map,note_student,note_A
+A0001,1,1,1,1,"fallow, not damaged",2022 green field now weedy bare; 2025 low NDVI
+A0002,1,1,1,1,"fallow, not damaged",bare tan field; fallow
+A0003,2,2,2,2,,rubble and bulldozed ground
+A0004,2,2,2,2,,damaged buildings at point
+A0005,1,1,1,1,"fallow, not damaged",dark bare field low NDVI
+A0006,2,1,1,2,,2025 tan bare among roads; houses close by
+A0007,1,1,1,1,"I feel like its farmland (Lots of farmland is demarcared by squares, but its pretty arid and dry)",bare tan field in 2025 and hi-res
+A0008,2,1,1,1,,field edge by houses; 2025 brown low NDVI
+A0009,2,2,2,1,,edge of rubble heap from destroyed building
+A0010,2,2,2,2,,dense urban buildings
+A0011,2,2,2,2,,destroyed buildings and rubble in hi-res
+A0012,1,1,1,1,"fallow, not damaged",bare plot near houses; 2025 tan
+A0013,1,2,2,1,not sure,coastal scrub beside damaged structure
+A0014,2,1,1,3,,bulldozed strip and bare ground; rubble nearby
+A0015,2,2,1,2,,rubble and bulldozed ground
+A0016,2,2,2,2,,houses and tents with trees; some red pixels nearby
+A0017,1,1,1,1,,grass field now brown low NDVI
+A0018,1,1,2,1,,bare ground next to green field; earthworks nearby
+A0019,2,1,1,1,,greenhouse strip gone in 2025; bare pad former greenhouse
+A0020,1,2,1,2,,dark linear trench or ravine at point
+A0021,1,1,1,2,,dark field strip near rubble; 2025 brown low NDVI
+A0022,1,1,1,1,,dark bare fields with tracks
+A0023,1,1,1,2,,2022 crop field now brown low NDVI
+A0024,1,2,1,2,,grey rubble texture near damaged buildings
+A0025,2,2,2,2,,urban rubble and damaged buildings
+A0026,1,2,2,2,stuff near it is hella green tho ,dense houses and shelters
+A0027,1,1,1,1,,dark bare field
+A0028,1,2,2,1,,crossing of bulldozed tracks through dark field
+A0029,0,0,0,0,,orchard edge; 2025 NDVI moderate with red fields adjacent
+A0030,2,2,2,2,Road (super bright compared to nearby),road and houses at point
+A0031,1,1,1,1,,grass field now brown low NDVI
+A0032,0,0,0,1,,intact orchard rows; 2025 NDVI moderate with red in false colour
+A0033,1,1,1,1,,bare weedy ground; 2025 brown low NDVI
+A0034,1,1,1,1,,bare ground with tracks
+A0035,1,1,1,2,,field near small building; 2025 brown low NDVI
+A0036,2,2,2,2,,houses with small orchard plots
+A0037,1,2,2,2,,dense urban buildings
+A0038,1,2,2,2,,rubble and earthworks
+A0039,0,2,1,1,not sure,rubble and track at point
+A0040,2,2,2,2,i think this might be some dirt between 4 buildings,debris patch among damaged houses
+A0041,1,1,1,1,,2022 crop now grass with tracks; low NDVI
+A0042,1,1,1,1,,bare field by sparse orchard; 2025 tan
+A0043,1,1,1,1,,bare ground
+A0044,1,1,1,1,,bare sandy ground with tracks
+A0045,2,1,1,1,,dark bare field; 2025 low NDVI
+A0046,2,1,1,1,,grass field now brown low NDVI
+A0047,1,1,1,1,,dark bare field with tracks
+A0048,2,2,2,2,,rubble and bulldozed ground
+A0049,1,2,2,1,near hella buildings,house at point beside small field
+A0050,0,1,0,1,this is next to like a thing of farmland idk ,bare field at edge of red vegetated plot in 2025
+A0051,2,2,2,2,,damaged buildings and rubble near point
+A0052,2,1,1,2,,bare sandy bulldozed ground; earthworks nearby could be 2
+A0053,0,0,1,0,,orchard edge with red pixel adjacent in 2025 false colour; bare field next door
+A0054,1,1,1,1,,dark scrub with tracks near rubble
+A0055,1,2,2,2,lotta buildings around,urban rubble and earthworks
+A0056,1,1,1,1,,dark scrub beside vegetated wadi line
+A0057,2,2,2,2,,damaged buildings near orchard remnants
+A0058,1,1,1,1,,weedy ground; 2025 tan low NDVI
+A0059,1,2,1,2,,damaged building at point
+A0060,2,1,0,0,not sure if this is 1 or 2,brown ground beside dark linear feature; orchard in Jan 2025 likely gone
+A0061,2,2,2,2,,rubble and damaged buildings
+A0062,1,1,1,2,,green plot in Jan 2025 among houses; 2025 brown low NDVI
+A0063,2,2,2,2,,tents and houses among trees
+A0064,1,2,2,2,around hella 2s,rubble and bulldozed earthworks
+A0065,1,1,1,1,right  next to / in osme private land,bare field beside greenhouse
+A0066,1,1,1,1,,bare soil sparse trees; 2025 tan low NDVI
+A0067,2,2,2,1,road,canal road and earthworks
+A0068,1,2,2,2,,road junction at point
+A0069,2,2,2,2,,damaged buildings and earthworks at point
+A0070,1,1,1,1,,green field in Jan 2025 now bare low NDVI
+A0071,0,0,0,0,,orchard with red in 2025 false colour and high NDVI
+A0072,1,1,1,1,,grass field; 2025 brown low NDVI
+A0073,1,2,1,2,,bulldozed earthworks and tracks
+A0074,1,2,2,2,around a lot of 2s so idk,house beside dark field; 2025 grey-tan
+A0075,2,0,1,2,,orchard in hi-res; 2025 NDVI moderate at point
+A0076,1,1,1,1,,2022 dense crop; 2025 brown low NDVI though grassy in Jan 2025
+A0077,1,1,1,1,,bare field edge; 2025 tan
+A0078,1,2,2,1,could be 0,bright road junction and earthworks
+A0079,2,2,2,0,,dense houses; greenhouses nearby not at point
+A0080,1,1,1,1,,2022 crops now grass; 2025 brown low NDVI
+A0081,2,1,1,1,,trees by houses in Jan 2025 but 2025 S2 tan low NDVI
+A0082,1,1,1,1,around a few 2s,2022 crop now weedy ground with tracks; low NDVI
+A0083,1,2,2,1,,rubble and bulldozed ground
+A0084,2,0,0,0,not sure i thnk this is a dense urban region so i think its 2 but it could be an empty plot of land,dense orchard; 2025 NDVI moderate and red in false colour
+A0085,1,1,1,1,,field green in Jan 2025 now tan low NDVI
+A0086,1,1,1,1,,grass field with tracks; 2025 low NDVI
+A0087,1,1,1,1,near so many 2s,green field in Jan 2025 now tan low NDVI
+A0088,1,1,2,1,,field edge next to houses; 2025 bright tan bare
+A0089,1,1,1,1,,next to greenhouses but 2025 S2 brown at point; could be 3
+A0090,2,2,2,2,,buildings by main road
+A0091,1,2,2,2,,road junction amid rubble and sand pads
+A0092,2,2,2,2,,houses between greenhouses
+A0093,1,2,1,1,,track junction with debris
+A0094,1,1,1,1,,2022 orchard now sparse with tracks; low NDVI
+A0095,2,2,2,2,,rubble of destroyed buildings
+A0096,2,2,2,0,,houses beside bare field; red patch nearby
+A0097,1,1,1,1,,orchard in Jan 2025 hi-res but 2025 S2 brown and low NDVI
+A0098,1,2,2,1,,rubble and earthworks
+A0099,1,1,1,1,,green field in Jan 2025; 2025 dark brown weak NDVI
+A0100,1,1,1,1,,2022 fields now brown low NDVI

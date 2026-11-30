@@ -1,0 +1,5 @@
+,map intact,map cleared/bare,map rubble/structures,map greenhouse
+ref intact,16,2,1,0
+ref cleared/bare,5,143,18,0
+ref rubble/structures,4,18,89,2
+ref greenhouse,1,0,1,0

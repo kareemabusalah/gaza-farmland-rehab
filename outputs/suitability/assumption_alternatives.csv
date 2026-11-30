@@ -1,0 +1,8 @@
+scenario,ranked ha,top decile ha,baseline top decile kept %,robust core kept ha,Spearman vs baseline,North Gaza,Gaza,Deir Al-Balah,Khan Younis,Rafah,accessible (proxy) ha
+"baseline (weighted sum, 300 m, annual crops)",8373.61,837.36,100.0,403.64,1.0,217.69,200.76,288.79,110.53,19.59,335.44
+1a limiting factor: min of the four criteria,8373.61,837.31,44.498,262.56,0.543,54.4,116.46,484.77,164.65,17.03,465.83
+"1b limiting factor: min(condition, weighted rest)",8373.61,837.36,70.88,379.9,0.834,157.19,163.21,394.3,110.12,12.54,419.2
+2  exclude the whole 1 km band,6010.88,600.75,71.743,349.59,1.0,87.92,140.48,265.82,89.6,16.93,304.67
+3a replant: cleared-orchard blocks set aside,5875.69,587.0,52.004,231.03,1.0,96.05,103.71,230.68,128.43,28.13,245.46
+3b replant: productivity credit cut by lost-orchard share,8373.61,837.16,55.232,275.01,0.83,154.64,183.63,266.99,182.22,49.68,296.24
+all three alternatives (1b + 2 + 3a),3911.75,390.98,34.647,197.55,0.853,6.24,27.0,246.37,99.89,11.48,251.81

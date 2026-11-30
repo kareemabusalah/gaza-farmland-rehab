@@ -1,0 +1,51 @@
+Area sample, two independent passes: n=300
+overall agreement 0.890, Cohen kappa 0.800
+
+confusion (rows = pass A, cols = pass B):
+label_claude   0    1    2  3
+label_claude                 
+0             15    2    3  0
+1              2  149    8  0
+2              1   17  101  0
+3              0    0    0  2
+
+both confidence >= 2: n=170, agreement 0.994
+either confidence 1:  n=130, agreement 0.754
+
+candidates mentioning 'greenhouse' in the note, label by labeller file:
+label_claude  0   1  2   3
+src                       
+cand_1.csv    1   7  1  10
+cand_2.csv    3   3  5  13
+cand_3.csv    1   7  2   6
+cand_4.csv    2  11  5   5
+
+Student labels: n=100 (A0001 to A0100), class counts {0: 6, 1: 60, 2: 34}
+  Claude A on the same points {0: 6, 1: 51, 2: 43}, map {0: 7, 1: 54, 2: 38, 3: 1}
+
+student vs Claude pass A: agreement 0.680, kappa 0.412; without the 8 points noted unsure: 0.728
+rows = student, cols = Claude pass A
+label_claude  0   1   2
+label                  
+0             4   1   1
+1             0  41  19
+2             2   9  23
+
+student vs Claude pass B: agreement 0.700, kappa 0.435; without the 8 points noted unsure: 0.739
+rows = student, cols = Claude pass B
+label_claude  0   1   2
+label                  
+0             4   2   0
+1             0  44  16
+2             2  10  22
+
+student vs map (condition.tif): agreement 0.690, kappa 0.429; without the 8 points noted unsure: 0.717
+rows = student, cols = map (condition.tif)
+col_0  0   1   2  3
+label              
+0      3   3   0  0
+1      0  44  16  0
+2      4   7  22  1
+
+where Claude A = B (n=87): student agrees on 0.736; where A != B (n=13): student sides with A 4, with B 6, with neither 3
+student class-1 points noted fallow / farmland: 5 of 60

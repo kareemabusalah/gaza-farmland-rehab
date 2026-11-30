@@ -1,0 +1,36 @@
+model,fold,n_test,auc,bal_acc,population
+logistic,0,129,0.8056758056758057,0.7521645021645021,accessible_veg_return
+random forest,0,129,0.7703222703222703,0.7521645021645021,accessible_veg_return
+baseline: dist_perim only,0,129,0.4736652236652236,0.4502164502164502,accessible_veg_return
+baseline: pre-war productivity only,0,129,0.6517556517556518,0.6233766233766234,accessible_veg_return
+baseline: damage severity only,0,129,0.660894660894661,0.5966810966810967,accessible_veg_return
+baseline: governorate only,0,129,0.7038239538239538,0.6554834054834054,accessible_veg_return
+baseline: majority class,0,129,0.5,0.5,accessible_veg_return
+logistic,1,129,0.8389830508474577,0.7469733656174334,accessible_veg_return
+random forest,1,129,0.8036319612590799,0.7041162227602906,accessible_veg_return
+baseline: dist_perim only,1,129,0.4900726392251816,0.48062953995157387,accessible_veg_return
+baseline: pre-war productivity only,1,129,0.6779661016949152,0.6384987893462469,accessible_veg_return
+baseline: damage severity only,1,129,0.6644067796610169,0.5916464891041162,accessible_veg_return
+baseline: governorate only,1,129,0.7806295399515739,0.6607748184019371,accessible_veg_return
+baseline: majority class,1,129,0.5,0.5,accessible_veg_return
+logistic,2,128,0.6590964590964591,0.6333333333333333,accessible_veg_return
+random forest,2,128,0.6703296703296703,0.6251526251526252,accessible_veg_return
+baseline: dist_perim only,2,128,0.5131868131868131,0.5249084249084249,accessible_veg_return
+baseline: pre-war productivity only,2,128,0.534065934065934,0.49096459096459094,accessible_veg_return
+baseline: damage severity only,2,128,0.6366300366300366,0.5807081807081808,accessible_veg_return
+baseline: governorate only,2,128,0.5652014652014652,0.48705738705738705,accessible_veg_return
+baseline: majority class,2,128,0.5,0.5,accessible_veg_return
+logistic,3,128,0.8576923076923075,0.7846153846153847,accessible_veg_return
+random forest,3,128,0.8823076923076922,0.7630769230769231,accessible_veg_return
+baseline: dist_perim only,3,128,0.6387179487179487,0.6048717948717949,accessible_veg_return
+baseline: pre-war productivity only,3,128,0.6707692307692308,0.6212820512820513,accessible_veg_return
+baseline: damage severity only,3,128,0.6546153846153846,0.6105128205128205,accessible_veg_return
+baseline: governorate only,3,128,0.7214102564102565,0.6543589743589744,accessible_veg_return
+baseline: majority class,3,128,0.5,0.5,accessible_veg_return
+logistic,4,128,0.8683760683760684,0.7432234432234432,accessible_veg_return
+random forest,4,128,0.8415140415140415,0.7432234432234432,accessible_veg_return
+baseline: dist_perim only,4,128,0.5208791208791209,0.5532356532356533,accessible_veg_return
+baseline: pre-war productivity only,4,128,0.642979242979243,0.6008547008547009,accessible_veg_return
+baseline: damage severity only,4,128,0.747008547008547,0.6921855921855922,accessible_veg_return
+baseline: governorate only,4,128,0.6958485958485959,0.6605616605616605,accessible_veg_return
+baseline: majority class,4,128,0.5,0.5,accessible_veg_return

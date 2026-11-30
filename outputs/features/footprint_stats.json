@@ -1,0 +1,56 @@
+{
+ "layer": "Cropland_Damage_NDVI_Gaza_DA_2017_2025_20250728",
+ "stats": [
+  {
+   "name": "s2_post",
+   "footprint_px": 1507546,
+   "median_n": 14.0,
+   "p10_n": 13.0,
+   "min_n": 10,
+   "px_n0": 0,
+   "px_n_lt3": 0,
+   "px_any_band_nodata": 0,
+   "pct_gap": 0.0
+  },
+  {
+   "name": "s2_pre",
+   "footprint_px": 1507546,
+   "median_n": 9.0,
+   "p10_n": 7.0,
+   "min_n": 4,
+   "px_n0": 0,
+   "px_n_lt3": 0,
+   "px_any_band_nodata": 0,
+   "pct_gap": 0.0
+  },
+  {
+   "name": "s1_2022",
+   "footprint_px": 1507546,
+   "median_n": 8.0,
+   "p10_n": 8.0,
+   "min_n": 8,
+   "px_n0": 0,
+   "px_n_lt3": 0,
+   "px_any_band_nodata": 0,
+   "pct_gap": 0.0
+  },
+  {
+   "name": "s1_2025",
+   "footprint_px": 1507546,
+   "median_n": 16.0,
+   "p10_n": 16.0,
+   "min_n": 16,
+   "px_n0": 0,
+   "px_n_lt3": 0,
+   "px_any_band_nodata": 0,
+   "pct_gap": 0.0
+  }
+ ],
+ "angle_check": {
+  "mean_diff_deg": -0.12114385896019093,
+  "p95_abs_diff_deg": 0.13,
+  "max_abs_diff_deg": 0.15,
+  "mean_2022": 44.81307670877041,
+  "mean_2025": 44.69193284981022
+ }
+}

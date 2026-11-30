@@ -1,0 +1,146 @@
+candidates 800, dropped 6 within 50 m of an area-sample point -> 794 for training
+training class counts (4c): {0: 63, 1: 424, 2: 273, 3: 34} confidence: {1: 296, 2: 442, 3: 56}
+FAO greenhouse rule vs Claude class-3 labels on candidates:
+    statuses  radius_m  flagged  flagged_and_label3  label3  precision  recall
+[1, 2, 3, 6]        10       62                  14      34       0.23    0.41
+[1, 2, 3, 6]        15      135                  30      34       0.22    0.88
+[1, 2, 3, 6]        25      147                  30      34       0.20    0.88
+[1, 2, 3, 6]        40      166                  31      34       0.19    0.91
+   [2, 3, 6]        10       23                  11      34       0.48    0.32
+   [2, 3, 6]        15       49                  25      34       0.51    0.74
+   [2, 3, 6]        25       56                  25      34       0.45    0.74
+   [2, 3, 6]        40       66                  27      34       0.41    0.79
+labels of candidates within 15 m of a FAO greenhouse point, by FAO status (1 destroyed):
+label_claude  0   1   2   3
+gh_class                   
+1             4  35  42   5
+2             0   0   0   3
+3             1   3   3   4
+6             1   9   7  18
+cv 4c RF S2         equal f1_clean 0.637 oa_clean 0.741
+cv 4c RF S2         conf  f1_clean 0.635 oa_clean 0.759
+cv 4c RF S2         drop1 f1_clean 0.612 oa_clean 0.763
+cv 4c RF S2+S1      equal f1_clean 0.665 oa_clean 0.775
+cv 4c RF S2+S1      conf  f1_clean 0.687 oa_clean 0.793
+cv 4c RF S2+S1      drop1 f1_clean 0.677 oa_clean 0.797
+cv 4c RF S2+S1+spr  equal f1_clean 0.628 oa_clean 0.787
+cv 4c RF S2+S1+spr  conf  f1_clean 0.685 oa_clean 0.803
+cv 4c RF S2+S1+spr  drop1 f1_clean 0.688 oa_clean 0.799
+cv 4c RF emb        equal f1_clean 0.786 oa_clean 0.851
+cv 4c RF emb        conf  f1_clean 0.790 oa_clean 0.847
+cv 4c RF emb        drop1 f1_clean 0.692 oa_clean 0.831
+cv 4c RF S2+S1+emb  equal f1_clean 0.762 oa_clean 0.855
+cv 4c RF S2+S1+emb  conf  f1_clean 0.784 oa_clean 0.851
+cv 4c RF S2+S1+emb  drop1 f1_clean 0.727 oa_clean 0.839
+cv 4c GB S2         equal f1_clean 0.608 oa_clean 0.757
+cv 4c GB S2         conf  f1_clean 0.634 oa_clean 0.763
+cv 4c GB S2         drop1 f1_clean 0.607 oa_clean 0.755
+cv 4c GB S2+S1      equal f1_clean 0.600 oa_clean 0.777
+cv 4c GB S2+S1      conf  f1_clean 0.650 oa_clean 0.789
+cv 4c GB S2+S1      drop1 f1_clean 0.609 oa_clean 0.773
+cv 4c GB S2+S1+spr  equal f1_clean 0.644 oa_clean 0.797
+cv 4c GB S2+S1+spr  conf  f1_clean 0.679 oa_clean 0.799
+cv 4c GB S2+S1+spr  drop1 f1_clean 0.628 oa_clean 0.789
+cv 4c GB emb        equal f1_clean 0.745 oa_clean 0.845
+cv 4c GB emb        conf  f1_clean 0.766 oa_clean 0.843
+cv 4c GB emb        drop1 f1_clean 0.728 oa_clean 0.833
+cv 4c GB S2+S1+emb  equal f1_clean 0.740 oa_clean 0.845
+cv 4c GB S2+S1+emb  conf  f1_clean 0.764 oa_clean 0.859
+cv 4c GB S2+S1+emb  drop1 f1_clean 0.741 oa_clean 0.843
+cv 3c RF S2         equal f1_clean 0.754 oa_clean 0.773
+cv 3c RF S2         conf  f1_clean 0.762 oa_clean 0.775
+cv 3c RF S2         drop1 f1_clean 0.754 oa_clean 0.763
+cv 3c RF S2+S1      equal f1_clean 0.800 oa_clean 0.829
+cv 3c RF S2+S1      conf  f1_clean 0.795 oa_clean 0.821
+cv 3c RF S2+S1      drop1 f1_clean 0.790 oa_clean 0.810
+cv 3c RF S2+S1+spr  equal f1_clean 0.803 oa_clean 0.833
+cv 3c RF S2+S1+spr  conf  f1_clean 0.806 oa_clean 0.831
+cv 3c RF S2+S1+spr  drop1 f1_clean 0.805 oa_clean 0.825
+cv 3c RF emb        equal f1_clean 0.834 oa_clean 0.864
+cv 3c RF emb        conf  f1_clean 0.845 oa_clean 0.864
+cv 3c RF emb        drop1 f1_clean 0.816 oa_clean 0.854
+cv 3c RF S2+S1+emb  equal f1_clean 0.838 oa_clean 0.866
+cv 3c RF S2+S1+emb  conf  f1_clean 0.836 oa_clean 0.862
+cv 3c RF S2+S1+emb  drop1 f1_clean 0.848 oa_clean 0.866
+cv 3c GB S2         equal f1_clean 0.744 oa_clean 0.763
+cv 3c GB S2         conf  f1_clean 0.746 oa_clean 0.767
+cv 3c GB S2         drop1 f1_clean 0.748 oa_clean 0.767
+cv 3c GB S2+S1      equal f1_clean 0.792 oa_clean 0.808
+cv 3c GB S2+S1      conf  f1_clean 0.803 oa_clean 0.814
+cv 3c GB S2+S1      drop1 f1_clean 0.787 oa_clean 0.804
+cv 3c GB S2+S1+spr  equal f1_clean 0.800 oa_clean 0.819
+cv 3c GB S2+S1+spr  conf  f1_clean 0.788 oa_clean 0.814
+cv 3c GB S2+S1+spr  drop1 f1_clean 0.791 oa_clean 0.810
+cv 3c GB emb        equal f1_clean 0.809 oa_clean 0.862
+cv 3c GB emb        conf  f1_clean 0.800 oa_clean 0.854
+cv 3c GB emb        drop1 f1_clean 0.800 oa_clean 0.845
+cv 3c GB S2+S1+emb  equal f1_clean 0.837 oa_clean 0.860
+cv 3c GB S2+S1+emb  conf  f1_clean 0.823 oa_clean 0.866
+cv 3c GB S2+S1+emb  drop1 f1_clean 0.846 oa_clean 0.860
+mean block-CV macro-F1, mappable configs: by model {'GB': 0.703, 'RF': 0.721} by noise scheme {'conf': 0.722, 'drop1': 0.708, 'equal': 0.706}
+chosen 4-class config: {'model': 'RF', 'features': 'S2+S1', 'noise': 'conf'}
+chosen 3-class config: {'model': 'RF', 'features': 'S2+S1+spr', 'noise': 'conf'}
+area-sample test, chosen configs:
+ ncls model  features noise       ref   n    oa  kappa  f1_macro  f1_intact  f1_cleared/bare  f1_rubble/structures  f1_greenhouse
+    4    RF     S2+S1  conf consensus 267 0.850  0.727     0.611      0.722            0.890                 0.831            0.0
+    4    RF     S2+S1  conf         A 300 0.813  0.668     0.586      0.696            0.857                 0.789            0.0
+    4    RF     S2+S1  conf         B 300 0.807  0.652     0.578      0.682            0.852                 0.778            0.0
+    4    RF     S2+S1  conf  resolved 300 0.827  0.689     0.596      0.711            0.869                 0.802            0.0
+    4    RF     S2+S1  conf   student  99 0.646  0.359     0.430      0.429            0.750                 0.543            0.0
+    3    RF S2+S1+spr  conf consensus 267 0.865  0.752     0.627      0.765            0.901                 0.841            0.0
+    3    RF S2+S1+spr  conf         A 300 0.833  0.701     0.602      0.727            0.874                 0.807            0.0
+    3    RF S2+S1+spr  conf         B 300 0.813  0.660     0.587      0.714            0.856                 0.778            0.0
+    3    RF S2+S1+spr  conf  resolved 300 0.847  0.722     0.612      0.744            0.886                 0.820            0.0
+    3    RF S2+S1+spr  conf   student  99 0.687  0.425     0.460      0.462            0.768                 0.611            0.0
+confusion, 3-class+FAO vs consensus:
+                       map intact  map cleared/bare  map rubble/structures  map greenhouse
+ref intact                     13                 2                      0               0
+ref cleared/bare                1               136                     11               1
+ref rubble/structures           4                15                     82               0
+ref greenhouse                  1                 0                      1               0
+confusion, 4-class vs consensus:
+                       map intact  map cleared/bare  map rubble/structures  map greenhouse
+ref intact                     13                 2                      0               0
+ref cleared/bare                4               133                     12               0
+ref rubble/structures           3                15                     81               2
+ref greenhouse                  1                 0                      1               0
+student labels: n=99, Claude pass A vs student agreement 0.677, kappa 0.408
+4c map, ha per class: {'intact': 1288, 'cleared/bare': 7946, 'rubble/structures': 5763, 'greenhouse': 77} mean max-prob 66%
+3c map, ha per class: {'intact': 1253, 'cleared/bare': 8136, 'rubble/structures': 5654, 'greenhouse': 33} mean max-prob 70%
+Olofsson areas, 3-class map, resolved reference labels:
+       region               cls  n_sample  n_ref  n_map  map_ha  adj_ha  ci95_ha   ua   pa        flag
+        Strip            intact       300     19     24 1252.61  984.97   294.82 0.67 0.85            
+        Strip      cleared/bare       300    166    166 8136.25 8172.03   564.49 0.89 0.88            
+        Strip rubble/structures       300    113    109 5653.87 5814.39   584.52 0.83 0.81            
+        Strip        greenhouse       300      2      1   32.73  104.06   144.22 0.00 0.00 n too small
+   North Gaza            intact        56      1      1   98.46   98.46     0.00 1.00 1.00 n too small
+   North Gaza      cleared/bare        56     41     39 1982.38 2143.35   268.93 0.95 0.88            
+   North Gaza rubble/structures        56     14     16 1050.54  889.57   268.93 0.75 0.89            
+   North Gaza        greenhouse        56      0      0    1.77    0.00     0.00  NaN  NaN n too small
+         Gaza            intact        55      1      2   73.75   36.88    72.28 0.50 1.00 n too small
+         Gaza      cleared/bare        55     28     25 1873.99 1814.73   385.14 0.76 0.78            
+         Gaza rubble/structures        55     26     28 1214.89 1311.02   391.87 0.68 0.63            
+         Gaza        greenhouse        55      0      0    0.00    0.00     0.00  NaN  NaN n too small
+Deir Al-Balah            intact        62     13     18  673.63  492.19   172.99 0.67 0.91            
+Deir Al-Balah      cleared/bare        62     18     20  862.04  738.31   203.77 0.75 0.88            
+Deir Al-Balah rubble/structures        62     29     23 1047.73 1278.73   238.71 0.91 0.75            
+Deir Al-Balah        greenhouse        62      2      1    8.80   82.98   115.55 0.00 0.00 n too small
+  Khan Younis            intact        77      3      2  359.04  283.50   380.38 0.50 0.63 n too small
+  Khan Younis      cleared/bare        77     41     44 2116.65 2111.52   419.66 0.89 0.89            
+  Khan Younis rubble/structures        77     33     31 1732.11 1812.78   237.21 0.94 0.89            
+  Khan Younis        greenhouse        77      0      0   14.93    0.00     0.00  NaN  NaN n too small
+        Rafah            intact        50      1      1   47.73   47.73     0.00 1.00 1.00 n too small
+        Rafah      cleared/bare        50     38     38 1301.19 1322.28   127.53 0.97 0.96            
+        Rafah rubble/structures        50     11     11  608.60  587.51   127.53 0.91 0.94            
+        Rafah        greenhouse        50      0      0    7.23    0.00     0.00  NaN  NaN n too small
+Strip error-adjusted ha by reference pass:
+ref                          A       B  resolved  student
+ncls cls                                                 
+3    cleared/bare       7823.0  8287.0    8172.0   8982.0
+     greenhouse          104.0   104.0     104.0      0.0
+     intact             1037.0   930.0     985.0    997.0
+     rubble/structures  6111.0  5754.0    5814.0   5096.0
+4    cleared/bare       7821.0  8285.0    8171.0   9019.0
+     greenhouse          102.0   102.0     102.0      0.0
+     intact              996.0   890.0     943.0    933.0
+     rubble/structures  6155.0  5799.0    5859.0   5124.0

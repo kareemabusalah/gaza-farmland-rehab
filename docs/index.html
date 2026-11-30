@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where to rehabilitate Gaza's farmland</title>
+<meta name="description" content="Satellite mapping of war damage to Gaza's cropland, and where early rehabilitation makes most sense.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTWZSo=" crossorigin=""></script>
+<style>
+  :root {
+    color-scheme: light;
+    --surface: #ffffff; --surface-2: #f4f3ef; --line: #e2e0d9;
+    --text: #191919; --text-2: #666666;
+    --open: #257de0; --orchard: #f47230; --bar: #257de0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --surface: #191919; --surface-2: #232321; --line: #3a3936;
+      --text: #efefef; --text-2: #9c9c9c;
+      --open: #338ced; --orchard: #e76624; --bar: #338ced;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 22px; margin: 48px 0 8px; }
+  .lede { color: var(--text-2); max-width: 680px; margin: 0; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 32px 0; }
+  .stat { background: var(--surface-2); border-radius: 10px; padding: 16px 18px; }
+  .stat b { display: block; font-size: 32px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--text-2); font-size: 14px; }
+  #map { height: 560px; border-radius: 10px; border: 1px solid var(--line); }
+  .legend { display: flex; gap: 20px; flex-wrap: wrap; font-size: 14px; color: var(--text-2); margin: 10px 0 0; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+  .scen { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; }
+  .scen button { font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+    border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+  .scen button[aria-pressed="true"] { background: var(--text); color: var(--surface); border-color: var(--text); }
+  .scen button:focus-visible { outline: 2px solid var(--open); outline-offset: 2px; }
+  .grid2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+  .bars { display: grid; gap: 10px; }
+  .row { display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 10px; font-size: 14px; }
+  .track { position: relative; height: 18px; }
+  .fill { height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; transition: width .35s ease; }
+  .tick { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text-2); }
+  .val { font-variant-numeric: tabular-nums; text-align: right; }
+  .kept { font-size: 15px; color: var(--text-2); margin: 16px 0 0; }
+  .kept b { color: var(--text); }
+  .note { font-size: 15px; color: var(--text-2); }
+  ul.points { padding-left: 20px; } ul.points li { margin: 6px 0; }
+  a { color: var(--open); }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-2); }
+  .leaflet-popup-content { font: 14px/1.45 system-ui, sans-serif; }
+  .leaflet-popup-content b { font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Where to rehabilitate Gaza's farmland</h1>
+  <p class="lede">I used free Sentinel and Landsat imagery to map how much of Gaza's cropland the war destroyed, what that land looks like now, and which damaged fields make the best start for early food production.</p>
+
+  <div class="stats">
+    <div class="stat"><b>69%</b><span>of the cropland footprint (10,434 ha) below its pre-war vegetation level, autumn 2025</span></div>
+    <div class="stat"><b>837 ha</b><span>of workable damaged land in the top tenth for rehabilitation</span></div>
+    <div class="stat"><b>404 ha</b><span>that stay in the top tenth under every weighting I tested</span></div>
+    <div class="stat"><b>48%</b><span>of the top tier was orchard before the war</span></div>
+  </div>
+
+  <h2>223 priority sites</h2>
+  <p class="note">These are the 404 ha robust core, grouped into sites. Click a site for its size, access and a link to the location on Google Maps.</p>
+  <div id="map" role="region" aria-label="Map of priority rehabilitation sites"></div>
+  <div class="legend">
+    <span><i class="sw" style="background:var(--open)"></i>Under 25% cleared orchard</span>
+    <span><i class="sw" style="background:var(--orchard)"></i>25% or more cleared orchard</span>
+    <span id="fadeNote" hidden>Sites fade by their cleared-orchard share</span>
+  </div>
+
+  <h2>The orchard question</h2>
+  <p class="note">I scored cleared orchards as land for annual crops, because olive trees take 5 to 7 years to bear. Pick a different assumption and watch the top tier move between governorates.</p>
+  <div class="scen" role="group" aria-label="Ranking assumption"></div>
+  <div class="grid2">
+    <div>
+      <div class="bars" id="bars" aria-live="polite"></div>
+      <p class="legend"><span><i class="sw" style="background:var(--bar)"></i>Top-tier ha in this scenario</span><span><i class="sw" style="background:var(--text-2);width:3px"></i>Baseline</span></p>
+      <p class="kept" id="kept"></p>
+    </div>
+    <p class="note" id="scenText"></p>
+  </div>
+
+  <h2>What the satellites say about politics</h2>
+  <ul class="points">
+    <li><b>Access changes what "green" means.</b> During the ceasefire, vegetation returned on 72% of damaged cropland farmers probably couldn't reach, against 37% where they could. Weeds take over abandoned fields; farmers who return plough them.</li>
+    <li><b>Military lines draw the map.</b> Only about 40% of the top tier lies on the accessible side of a proxy for the June 2026 access line. North Gaza's best land has 5 accessible hectares.</li>
+    <li><b>The definition decides the headline.</b> My index flags 69% of cropland, FAO-UNOSAT 86%, Yin et al. 91.7%. Quote a damage figure and you should quote its definition with it.</li>
+    <li><b>The food is real.</b> If the 404 ha core grew open irrigated vegetables at pre-war yields, it would produce about 6,700 tonnes a year.</li>
+    <li><b>Satellites miss the decisive facts.</b> Unexploded ordnance, contamination, water and land tenure don't show at 10 m. Every site here needs an ordnance survey before anyone works it.</li>
+  </ul>
+
+  <h2>Use it</h2>
+  <p class="note">Code, method notes and result tables: <a href="https://github.com/kareemabusalah/gaza-farmland-rehab">github.com/kareemabusalah/gaza-farmland-rehab</a>. The site list with coordinates is <a href="https://github.com/kareemabusalah/gaza-farmland-rehab/blob/main/outputs/final/priority_sites.csv">priority_sites.csv</a>; the polygons on this map are <a href="sites.geojson">sites.geojson</a>.</p>
+
+  <footer>ECS 211 final project, Fall 2026. Decision support only, not validated on the ground. Data: Copernicus Sentinel (ESA), USGS Landsat, ESA WorldCover, FAO-UNOSAT, UNOSAT, OCHA, © OpenStreetMap contributors. Imagery basemap © Esri.</footer>
+</main>
+
+<script>
+const GOVS = ["North Gaza", "Gaza", "Deir Al-Balah", "Khan Younis", "Rafah"];
+// top-decile ha by governorate, from outputs/suitability/assumption_alternatives.txt
+const SCEN = {
+  baseline: { label: "Baseline", ha: [218, 201, 289, 111, 20], kept: 100, core: 404, fade: false,
+    text: "Weighted sum of four criteria, the 300 m border band excluded, cleared orchards scored as land for annual crops. This is the ranking I adopted, because the goal is early food production." },
+  replant: { label: "Replant orchards", ha: [96, 104, 231, 128, 28], kept: 52, core: 231, fade: true,
+    text: "Cleared orchards set aside for replanting instead of annual crops. Almost half the top tier changes. North Gaza loses more than half its top-tier land, and Khan Younis and Rafah gain." },
+  limiting: { label: "Limiting factor", ha: [157, 163, 394, 110, 13], kept: 71, core: 380, fade: false,
+    text: "A block scores no higher than its weakest criterion (land condition against the weighted rest), so a good road can't make up for poor land." },
+  band1km: { label: "1 km border band", ha: [88, 140, 266, 90, 17], kept: 72, core: 350, fade: false,
+    text: "Exclude the whole 1 km band along the border instead of 300 m. North Gaza loses most, because so much of its best land lies near the border." },
+  all: { label: "All three", ha: [6, 27, 246, 100, 11], kept: 35, core: 198, fade: true,
+    text: "Replanting, limiting factor and the 1 km band together. North Gaza drops to 6 ha. Deir al-Balah ranks first in every scenario." }
+};
+const MAX = 400;
+
+const scenBox = document.querySelector(".scen");
+const barsBox = document.getElementById("bars");
+GOVS.forEach((g, i) => {
+  barsBox.insertAdjacentHTML("beforeend",
+    `<div class="row"><span>${g}</span><div class="track"><div class="fill"></div><i class="tick" style="left:${SCEN.baseline.ha[i] / MAX * 100}%"></i></div><span class="val"></span></div>`);
+});
+
+let sitesLayer;
+function opacityFor(f, fade) {
+  return fade ? 0.75 * (1 - f.properties.cleared_orchard_pct / 100) + 0.05 : 0.75;
+}
+function pick(key) {
+  const s = SCEN[key];
+  scenBox.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === key));
+  barsBox.querySelectorAll(".row").forEach((row, i) => {
+    const v = s.ha[i], base = SCEN.baseline.ha[i];
+    row.querySelector(".fill").style.width = (v / MAX * 100) + "%";
+    row.querySelector(".val").textContent = v + " ha";
+    row.title = `${GOVS[i]}: ${v} ha (baseline ${base} ha)`;
+  });
+  document.getElementById("kept").innerHTML =
+    `<b>${s.kept}%</b> of the baseline top tier survives · robust core <b>${s.core} ha</b> of 404`;
+  document.getElementById("scenText").textContent = s.text;
+  document.getElementById("fadeNote").hidden = !s.fade;
+  if (sitesLayer) sitesLayer.eachLayer(l => l.setStyle({ fillOpacity: opacityFor(l.feature, s.fade) }));
+}
+Object.entries(SCEN).forEach(([k, s]) => {
+  scenBox.insertAdjacentHTML("beforeend", `<button type="button" data-k="${k}">${s.label}</button>`);
+});
+scenBox.addEventListener("click", e => { if (e.target.dataset.k) pick(e.target.dataset.k); });
+
+const map = L.map("map", { scrollWheelZoom: false }).setView([31.42, 34.37], 11);
+L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+  maxZoom: 18, attribution: "Imagery © Esri, Maxar, Earthstar Geographics"
+}).addTo(map);
+
+const css = getComputedStyle(document.documentElement);
+const color = f => f.properties.cleared_orchard_pct >= 25 ? css.getPropertyValue("--orchard") : css.getPropertyValue("--open");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+Promise.all([fetch("governorates.geojson").then(r => r.json()), fetch("sites.geojson").then(r => r.json())])
+  .then(([gov, sites]) => {
+    L.geoJSON(gov, { style: { color: "#ffffff", weight: 1, opacity: 0.7, fill: false }, interactive: false }).addTo(map);
+    sitesLayer = L.geoJSON(sites, {
+      style: f => ({ color: "#ffffff", weight: 1, fillColor: color(f), fillOpacity: 0.75 }),
+      onEachFeature: (f, l) => {
+        const p = f.properties;
+        l.bindPopup(
+          `<b>Site ${p.site}</b> · ${esc(p.governorate)}<br>` +
+          `${p.core_ha.toFixed(1)} ha (${p.strict_core_ha.toFixed(1)} ha strict core)<br>` +
+          `${Math.round(p.cleared_orchard_pct)}% cleared orchard · ${Math.round(p.accessible_pct)}% accessible (proxy)<br>` +
+          `${p.place_km.toFixed(1)} km ${esc(p.direction_from_place)} of ${esc(p.nearest_place)}<br>` +
+          `<a href="https://www.google.com/maps/@${p.lat},${p.lon},16z/data=!3m1!1e3" target="_blank" rel="noopener">Open in Google Maps</a>`);
+      }
+    }).addTo(map);
+    map.fitBounds(sitesLayer.getBounds(), { padding: [20, 20] });
+    pick(document.querySelector(".scen button[aria-pressed='true']")?.dataset.k || "baseline");
+  });
+pick("baseline");
+</script>
+</body>
+</html>

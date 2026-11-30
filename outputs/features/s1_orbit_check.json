@@ -1,0 +1,80 @@
+{
+ "chosen_orbit": 160,
+ "orbits": {
+  "160": {
+   "s1_2022": {
+    "scenes": 8,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 44.73,
+    "pass": {
+     "ASCENDING": 8
+    },
+    "platform": {
+     "A": 8
+    }
+   },
+   "s1_2025": {
+    "scenes": 16,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 44.61,
+    "pass": {
+     "ASCENDING": 16
+    },
+    "platform": {
+     "A": 7,
+     "C": 9
+    }
+   }
+  },
+  "87": {
+   "s1_2022": {
+    "scenes": 7,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 33.05,
+    "pass": {
+     "ASCENDING": 7
+    },
+    "platform": {
+     "A": 7
+    }
+   },
+   "s1_2025": {
+    "scenes": 16,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 33.02,
+    "pass": {
+     "ASCENDING": 16
+    },
+    "platform": {
+     "A": 8,
+     "C": 8
+    }
+   }
+  },
+  "94": {
+   "s1_2022": {
+    "scenes": 7,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 35.33,
+    "pass": {
+     "DESCENDING": 7
+    },
+    "platform": {
+     "A": 7
+    }
+   },
+   "s1_2025": {
+    "scenes": 15,
+    "coverage_frac": 1,
+    "mean_incidence_deg": 35.53,
+    "pass": {
+     "DESCENDING": 15
+    },
+    "platform": {
+     "A": 7,
+     "C": 8
+    }
+   }
+  }
+ }
+}

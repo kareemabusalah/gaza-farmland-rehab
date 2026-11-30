@@ -1,0 +1,7 @@
+governorate,accessible (proxy),not accessible (proxy),total_ha,blocks,mean_score
+North Gaza,4.59,215.88,220.47,232.0,0.765
+Gaza,54.3,149.43,203.73,226.0,0.765
+Deir Al-Balah,209.27,80.22,289.49,423.0,0.789
+Khan Younis,63.26,42.38,105.64,157.0,0.778
+Rafah,0.0,19.59,19.59,26.0,0.763
+Strip,331.42,507.5,838.92,1064.0,0.776

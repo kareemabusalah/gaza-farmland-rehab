@@ -1,0 +1,7 @@
+set,scheme,predictors,n,rec_by_H,AUC_oof,AUC_lo95,AUC_hi95,Brier,Brier_baseline,Brier_skill,Cox_C_oof
+C2014,block5,pre_ndvi10+depth10+log2_size+dist_border_km,144,21,0.419,0.305,0.553,0.1335,0.1261,-0.058,0.603
+C2014,logo,pre_ndvi10+depth10+log2_size+dist_border_km,144,21,0.464,0.341,0.595,0.1318,0.1291,-0.021,0.587
+C2014,block5,depth10,144,21,0.514,0.396,0.638,0.1263,0.1261,-0.001,0.582
+C2014,block5,pre_ndvi10,144,21,0.565,0.448,0.69,0.1253,0.1261,0.007,0.635
+placebo,block5,pre_ndvi10+depth10+log2_size+dist_border_km,132,38,0.632,0.531,0.73,0.2005,0.2082,0.037,0.604
+placebo,block5,depth10,132,38,0.496,0.384,0.605,0.2069,0.2082,0.006,0.548

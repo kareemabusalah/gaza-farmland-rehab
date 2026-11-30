@@ -1,0 +1,301 @@
+point_id,label_claude,confidence,note
+A0168,1,2,bare bulldozed soil in 2025 and hi-res; low NDVI
+A0185,1,2,bare tan soil with tyre tracks; field gone
+A0024,2,2,grey rubble texture near damaged buildings
+A0010,2,3,dense urban buildings
+A0122,2,3,built-up area with buildings and roads
+A0287,2,1,urban edge with trees in hi-res but 2025 NDVI low; mixed
+A0019,1,2,greenhouse strip gone in 2025; bare pad former greenhouse
+A0088,1,1,field edge next to houses; 2025 bright tan bare
+A0011,2,2,destroyed buildings and rubble in hi-res
+A0007,1,2,bare tan field in 2025 and hi-res
+A0106,1,2,bare soil with tracks in 2025; buildings nearby not at point
+A0052,1,1,bare sandy bulldozed ground; earthworks nearby could be 2
+A0149,2,2,destroyed buildings and rubble in hi-res
+A0006,1,1,2025 tan bare among roads; houses close by
+A0025,2,2,urban rubble and damaged buildings
+A0091,2,2,road junction amid rubble and sand pads
+A0230,1,2,bare field with tracks between rubble patches
+A0124,1,1,2025 bare tan low NDVI; young orchard rows in Jan 2025 hi-res
+A0066,1,2,bare soil sparse trees; 2025 tan low NDVI
+A0197,1,1,dark brown patch with moderate NDVI but no red in false colour
+A0207,0,1,dense orchard in hi-res; 2025 false colour faint red; NDVI reduced
+A0128,2,2,rubble and bulldozed earthworks at point
+A0104,1,2,bare ploughed field with tracks
+A0285,1,1,green field in Jan 2025 hi-res but 2025 S2 brown low NDVI
+A0176,2,1,bulldozed sand ridges; could be bare soil
+A0184,2,1,built-up edge near trees; mixed pixel
+A0157,1,2,2022 orchard gone; 2025 brown low NDVI
+A0222,2,1,bulldozed tracks and damaged building nearby
+A0023,1,2,2022 crop field now brown low NDVI
+A0275,2,3,dense urban buildings
+A0284,1,2,dark bare field; 2025 low NDVI
+A0097,1,1,orchard in Jan 2025 hi-res but 2025 S2 brown and low NDVI
+A0227,2,1,houses and orchard in hi-res; 2025 tan with grey blocks
+A0199,1,2,bare soil with bulldozer tracks
+A0144,1,2,dark weedy bare fields; 2025 NDVI low
+A0139,1,2,weedy field in hi-res; 2025 tan low NDVI
+A0201,1,2,bare tan ground with tracks near greenhouses
+A0085,1,2,field green in Jan 2025 now tan low NDVI
+A0002,1,3,bare tan field; fallow
+A0160,2,2,built-up area houses
+A0298,2,2,destroyed buildings and rubble
+A0195,2,2,rubble and damaged buildings
+A0044,1,2,bare sandy ground with tracks
+A0014,1,1,bulldozed strip and bare ground; rubble nearby
+A0081,1,1,trees by houses in Jan 2025 but 2025 S2 tan low NDVI
+A0226,2,2,damaged building and rubble at point
+A0033,1,2,bare weedy ground; 2025 brown low NDVI
+A0131,1,2,bulldozed sandy ground with tracks
+A0154,2,2,building compound at point
+A0219,1,2,2022 orchard cleared; weedy ground; 2025 low NDVI
+A0136,1,2,2022 crop now ploughed bare soil
+A0022,1,2,dark bare fields with tracks
+A0008,1,1,field edge by houses; 2025 brown low NDVI
+A0190,0,1,small NDVI high spot at point in 2025; could be lone tree or weeds
+A0060,1,1,brown ground beside dark linear feature; orchard in Jan 2025 likely gone
+A0193,1,2,bare fields with tracks
+A0100,1,2,2022 fields now brown low NDVI
+A0146,1,2,bare soil with many vehicle tracks
+A0111,1,2,dark bare soil; 2025 low NDVI
+A0079,2,2,dense houses; greenhouses nearby not at point
+A0112,1,1,weedy open ground amid rubble; 2025 low NDVI
+A0167,0,1,dense orchard in hi-res; 2025 NDVI moderate but no strong red
+A0189,1,3,bare field
+A0223,1,1,trees by houses in hi-res; 2025 brown low NDVI
+A0055,2,2,urban rubble and earthworks
+A0032,0,2,intact orchard rows; 2025 NDVI moderate with red in false colour
+A0212,2,1,track among destroyed buildings
+A0132,0,2,green strip in 2025 NDVI and red in false colour at point
+A0268,2,1,damaged building at point; green field nearby
+A0294,2,2,houses at point
+A0245,1,2,2022 orchard now dark scrub and tracks; low NDVI
+A0250,1,1,track at orchard edge; 2025 tan low NDVI
+A0213,2,1,rubble and houses mixed with small field
+A0082,1,2,2022 crop now weedy ground with tracks; low NDVI
+A0248,1,2,bare field with track
+A0238,1,1,track and bare ground near orchard; 2025 tan
+A0209,2,2,dense urban damaged buildings
+A0030,2,2,road and houses at point
+A0015,2,2,rubble and bulldozed ground
+A0137,2,2,rubble near damaged building
+A0001,1,2,2022 green field now weedy bare; 2025 low NDVI
+A0164,1,2,2022 orchard now grass; 2025 low NDVI
+A0084,0,2,dense orchard; 2025 NDVI moderate and red in false colour
+A0153,1,2,dark scrub or burnt ground; 2025 low NDVI
+A0224,0,1,tree line strip with moderate 2025 NDVI; tracks and rubble nearby
+A0134,2,1,houses and trees mixed; built-up dominant
+A0075,0,1,orchard in hi-res; 2025 NDVI moderate at point
+A0009,2,1,edge of rubble heap from destroyed building
+A0258,2,1,sand earthworks and debris
+A0251,1,2,fields now tan with low NDVI
+A0067,2,2,canal road and earthworks
+A0037,2,3,dense urban buildings
+A0173,1,2,bare ground with tracks and low berms
+A0070,1,2,green field in Jan 2025 now bare low NDVI
+A0049,2,1,house at point beside small field
+A0121,1,1,dark brown burnt or bare ground; NDVI only slightly raised
+A0114,1,2,grass field in Jan 2025 now brown low NDVI
+A0142,2,2,tents and houses
+A0089,1,1,next to greenhouses but 2025 S2 brown at point; could be 3
+A0020,2,1,dark linear trench or ravine at point
+A0151,2,2,dense tents and houses
+A0242,2,1,tracks and debris amid scrub
+A0045,1,2,dark bare field; 2025 low NDVI
+A0162,1,2,weedy field near greenhouses; 2025 brown low NDVI
+A0064,2,2,rubble and bulldozed earthworks
+A0108,1,2,2022 green field now brown low NDVI
+A0239,2,1,bare and rubble patches among damaged houses
+A0109,1,3,bare sand
+A0172,2,1,bulldozed tracks and earthworks near former tanks
+A0005,1,2,dark bare field low NDVI
+A0068,2,2,road junction at point
+A0028,2,1,crossing of bulldozed tracks through dark field
+A0021,1,1,dark field strip near rubble; 2025 brown low NDVI
+A0198,2,1,bulldozed earthworks and tracks near road
+A0279,2,2,dense houses and shelters
+A0278,1,1,track and bare ground near orchard; 2025 brown
+A0053,0,1,orchard edge with red pixel adjacent in 2025 false colour; bare field next door
+A0240,0,3,strong red in 2025 false colour and high NDVI
+A0246,2,2,damaged houses and rubble
+A0295,1,2,2022 green field now bare low NDVI
+A0192,1,2,bare brown field amid rubble
+A0074,2,1,house beside dark field; 2025 grey-tan
+A0210,2,2,houses at point
+A0265,1,1,green strip in Jan 2025 near damaged houses; 2025 low NDVI
+A0179,1,1,grass field in Jan 2025; 2025 dark brown with weak NDVI
+A0297,1,2,bare ground with bulldozer tracks
+A0191,1,2,bare ground with tracks and scrub
+A0231,2,2,rubble and destroyed buildings
+A0300,2,1,walled plot among buildings
+A0048,2,2,rubble and bulldozed ground
+A0087,1,2,green field in Jan 2025 now tan low NDVI
+A0150,1,2,dark field in hi-res; 2025 brown low NDVI
+A0041,1,2,2022 crop now grass with tracks; low NDVI
+A0148,1,2,grass with tracks; 2025 low NDVI
+A0071,0,3,orchard with red in 2025 false colour and high NDVI
+A0293,2,1,bulldozed earth ridges near rubble
+A0208,1,2,grass field now brown low NDVI
+A0118,2,1,houses and small fields; 2025 grey low NDVI
+A0166,1,2,tan field low NDVI in 2022 and 2025; fallow not damaged
+A0182,1,2,bare ground with tracks
+A0098,2,2,rubble and earthworks
+A0276,1,2,bare sand with dense bulldozer tracks
+A0062,1,1,green plot in Jan 2025 among houses; 2025 brown low NDVI
+A0225,2,1,houses and shelters; red pixel nearby not at point
+A0158,2,2,damaged houses and rubble
+A0259,2,3,dense urban buildings
+A0147,2,3,dense urban buildings
+A0107,2,2,buildings at point
+A0262,0,1,trees in hi-res with moderate 2025 NDVI; houses around
+A0233,2,2,rubble of destroyed buildings
+A0234,2,1,track junction by damaged buildings
+A0080,1,2,2022 crops now grass; 2025 brown low NDVI
+A0116,2,2,urban buildings
+A0261,1,1,young orchard in Jan 2025; 2025 brown with low NDVI
+A0232,1,1,scrub by road; 2025 brown low NDVI
+A0017,1,2,grass field now brown low NDVI
+A0181,1,2,bare ground with tracks
+A0027,1,2,dark bare field
+A0221,1,1,orchard in Jan 2025 but 2025 S2 brown low NDVI
+A0120,1,2,bulldozed bare ground with tracks
+A0127,2,2,new bright road junction at point in 2025
+A0126,3,1,greenhouse in Jan 2025 hi-res; 2025 S2 less bright so maybe stripped
+A0058,1,2,weedy ground; 2025 tan low NDVI
+A0125,2,1,cratered bulldozed sand near coast
+A0039,2,1,rubble and track at point
+A0163,2,1,houses and small plots mixed
+A0296,1,2,bare ground with tracks
+A0183,1,1,orchard in Jan 2025 but 2025 tan low NDVI
+A0241,1,2,2022 orchard now scrub and tracks
+A0218,1,1,sparse orchard in hi-res; 2025 tan low NDVI
+A0069,2,2,damaged buildings and earthworks at point
+A0035,1,1,field near small building; 2025 brown low NDVI
+A0161,1,1,bulldozed sandy ground with berms nearby
+A0236,1,2,bare ground with bulldozer tracks
+A0171,0,2,tree-lined wadi; red in 2025 false colour and higher NDVI
+A0229,2,1,rubble and tracks; green patches nearby
+A0186,2,1,buildings and yards at point
+A0031,1,2,grass field now brown low NDVI
+A0135,1,2,grass with tracks; 2025 low NDVI
+A0095,2,3,rubble of destroyed buildings
+A0038,2,2,rubble and earthworks
+A0211,1,2,weedy field in hi-res; 2025 brown low NDVI
+A0255,2,3,rubble of destroyed buildings
+A0194,1,1,dark scrub with tracks near damaged houses
+A0205,1,2,bare and grassy field; 2025 low NDVI
+A0110,1,2,2022 orchard strips now bulldozed bare
+A0202,1,2,bare ground near greenhouses and track
+A0072,1,2,grass field; 2025 brown low NDVI
+A0177,1,1,sparse orchard in Jan 2025; 2025 brown low NDVI
+A0102,2,1,bulldozed tracks and earthworks
+A0113,1,1,dark scrub by tracks; 2025 NDVI weak
+A0152,2,2,houses and damaged building
+A0086,1,2,grass field with tracks; 2025 low NDVI
+A0288,3,1,2022 grey greenhouse at point; 2025 low NDVI; tree in hi-res
+A0156,1,2,grass field; 2025 brown low NDVI
+A0281,0,2,orchard with red in 2025 false colour
+A0196,2,1,bulldozed ground with debris
+A0263,2,1,low 2025 NDVI pixel by building; vegetation around
+A0018,1,1,bare ground next to green field; earthworks nearby
+A0274,1,1,trees in Jan 2025 but 2025 brown low NDVI
+A0029,0,1,orchard edge; 2025 NDVI moderate with red fields adjacent
+A0204,0,2,red in 2025 false colour and green NDVI despite earthworks in Jan 2025
+A0141,2,1,houses and greenhouse near point; 2025 grey
+A0283,2,2,destroyed buildings and rubble
+A0237,1,2,bare ground with bulldozer tracks
+A0145,1,2,bare field
+A0036,2,1,houses with small orchard plots
+A0280,1,2,2022 crop patch now bare grey
+A0266,2,2,dense houses
+A0220,1,2,bare ground with dark scrub
+A0076,1,2,2022 dense crop; 2025 brown low NDVI though grassy in Jan 2025
+A0140,1,2,grass field now brown low NDVI
+A0051,2,1,damaged buildings and rubble near point
+A0143,1,2,bare field
+A0235,1,1,disturbed ground with earthworks; 2025 brown
+A0056,1,1,dark scrub beside vegetated wadi line
+A0174,1,2,bare sand with tracks
+A0090,2,2,buildings by main road
+A0101,1,2,bare ground
+A0253,1,2,2022 orchard now dark scrub with tracks
+A0046,1,2,grass field now brown low NDVI
+A0216,1,1,track by orchard in hi-res; 2025 low NDVI
+A0159,1,1,2022 dense crop; 2025 dark soil with weak NDVI regrowth
+A0094,1,2,2022 orchard now sparse with tracks; low NDVI
+A0129,1,1,orchard in Jan 2025 but 2025 grey-brown low NDVI
+A0299,2,2,bulldozed road at point
+A0252,2,1,rubble near damaged building; some red nearby
+A0249,2,1,bright sand pile or earthwork beside point
+A0270,2,2,rubble and earthworks among houses
+A0277,1,1,weedy ground by damaged buildings; 2025 very low NDVI
+A0061,2,2,rubble and damaged buildings
+A0115,1,3,2022 orchard now bare sand
+A0272,2,3,dense urban buildings
+A0243,0,2,orchard with red in 2025 false colour
+A0065,1,2,bare field beside greenhouse
+A0269,2,1,open court surrounded by tents and shelters
+A0093,2,1,track junction with debris
+A0178,1,1,tree line in hi-res but 2025 NDVI low
+A0260,1,2,bare field near walls
+A0016,2,1,houses and tents with trees; some red pixels nearby
+A0040,2,1,debris patch among damaged houses
+A0138,1,2,bare open ground
+A0290,2,1,bulldozed ground beside damaged building
+A0291,1,2,grass field now brown low NDVI
+A0123,1,2,bare ground with bulldozer tracks
+A0057,2,1,damaged buildings near orchard remnants
+A0264,1,2,dark field now brown low NDVI
+A0092,2,1,houses between greenhouses
+A0004,2,2,damaged buildings at point
+A0083,2,2,rubble and bulldozed ground
+A0228,1,1,dark scrub with sparse trees; 2025 NDVI modest; greenhouse strips nearby in 2022
+A0254,1,1,dark scrub and bare ground near rubble
+A0214,1,2,grass field; 2025 brown low NDVI
+A0063,2,2,tents and houses among trees
+A0200,2,2,rubble of destroyed buildings
+A0187,2,2,houses and rubble
+A0180,2,2,rubble and earthworks
+A0292,1,1,edge of scrub plot and walled bare compound; 2025 NDVI pale strip adjacent
+A0215,1,1,dark field with red patch just beside point in 2025
+A0096,2,1,houses beside bare field; red patch nearby
+A0271,1,2,bare field low NDVI in 2022 too; fallow not damaged
+A0105,1,1,dark scrub with tracks near rubble
+A0217,2,1,house at field corner; 2025 grey-tan
+A0034,1,2,bare ground with tracks
+A0042,1,2,bare field by sparse orchard; 2025 tan
+A0289,1,2,bulldozed sandy ground
+A0026,2,2,dense houses and shelters
+A0282,1,2,grass and scrub; 2025 tan low NDVI
+A0117,2,2,damaged buildings and rubble
+A0257,1,2,grass field now brown low NDVI
+A0273,2,1,bulldozed track and trench
+A0119,2,2,rubble of destroyed buildings
+A0078,2,2,bright road junction and earthworks
+A0050,1,1,bare field at edge of red vegetated plot in 2025
+A0244,1,2,dry weedy field; 2025 brown low NDVI
+A0133,2,2,canal bank and road earthworks
+A0130,1,1,bare plot between houses and greenhouse
+A0012,1,1,bare plot near houses; 2025 tan
+A0013,2,1,coastal scrub beside damaged structure
+A0286,0,2,orchard with moderate 2025 NDVI
+A0169,0,1,trees around houses in hi-res; 2025 NDVI moderate
+A0267,1,1,bulldozed bare ground beside canal
+A0059,2,1,damaged building at point
+A0155,2,2,buildings at point
+A0165,1,2,green field in Jan 2025 now brown low NDVI
+A0047,1,2,dark bare field with tracks
+A0054,1,1,dark scrub with tracks near rubble
+A0099,1,1,green field in Jan 2025; 2025 dark brown weak NDVI
+A0003,2,2,rubble and bulldozed ground
+A0043,1,3,bare ground
+A0077,1,2,bare field edge; 2025 tan
+A0203,1,1,bare plot with sparse trees; 2025 tan-grey
+A0073,2,2,bulldozed earthworks and tracks
+A0170,0,1,orchard in hi-res; 2025 NDVI moderate
+A0175,2,3,dense tents and shelters
+A0247,1,2,bare sand with earthworks nearby
+A0206,2,1,cemetery with many small structures; low 2025 NDVI
+A0188,2,2,houses at point
+A0103,1,2,grass field now brown low NDVI
+A0256,2,1,bulldozed earthwork beside track

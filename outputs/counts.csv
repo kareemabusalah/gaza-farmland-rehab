@@ -1,0 +1,51 @@
+section,item,value
+id_check,COPERNICUS/S2_SR_HARMONIZED,"exists=yes; n=1532; 2015-08-20..2026-11-10; bands=B1,B2,B3,B4,B5,B6,B7,B8,B8A,B9,B11,B12,AOT,WVP,SCL,TCI_R,TCI_G,TCI_B,MSK_CLDPRB,MSK_SNWPRB,QA10,QA20,QA60,MSK_CLASSI_OPAQUE,MSK_CLASSI_CIRRUS,MSK_CLASSI_SNOW_ICE"
+id_check,GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED,"exists=yes; n=1699; 2015-08-20..2026-11-05; bands=cs,cs_cdf"
+id_check,COPERNICUS/S1_GRD,"exists=yes; n=1799; 2014-10-04..2026-11-09; bands=VV,VH,angle"
+id_check,LANDSAT/LC08/C02/T1_L2,"exists=yes; n=912; 2013-04-03..2026-10-19; bands=SR_B1,SR_B2,SR_B3,SR_B4,SR_B5,SR_B6,SR_B7,SR_QA_AEROSOL,ST_B10,ST_ATRAN,ST_CDIST,ST_DRAD,ST_EMIS,ST_EMSD,ST_QA,ST_TRAD,ST_URAD,QA_PIXEL,QA_RADSAT"
+id_check,LANDSAT/LC09/C02/T1_L2,"exists=yes; n=327; 2021-11-20..2026-10-27; bands=SR_B1,SR_B2,SR_B3,SR_B4,SR_B5,SR_B6,SR_B7,SR_QA_AEROSOL,ST_B10,ST_ATRAN,ST_CDIST,ST_DRAD,ST_EMIS,ST_EMSD,ST_QA,ST_TRAD,ST_URAD,QA_PIXEL,QA_RADSAT"
+id_check,NASA/HLS/HLSL30/v002,"exists=yes; n=1647; 2013-04-22..2026-11-05; bands=B1,B2,B3,B4,B5,B6,B7,B9,B10,B11,Fmask,SZA,SAA,VZA,VAA"
+id_check,NASA/HLS/HLSS30/v002,"exists=yes; n=11774; 2015-11-28..2026-11-02; bands=B1,B2,B3,B4,B5,B6,B7,B8,B8A,B9,B10,B11,B12,Fmask,SZA,SAA,VZA,VAA"
+id_check,GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL,"exists=yes; n=9; 2017-01-01..2025-01-01; bands=A00,A01,A02,A03,A04,A05,A06,A07,A08,A09,A10,A11,A12,A13,A14,A15,A16,A17,A18,A19,A20,A21,A22,A23,A24,A25,A26,A27,A28,A29,A30,A31,A32,A33,A34,A35,A36,A37,A38,A39,A40,A41,A42,A43,A44,A45,A46,A47,A48,A49,A50,A51,A52,A53,A54,A55,A56,A57,A58,A59,A60,A61,A62,A63"
+id_check,ESA/WorldCover/v200,exists=yes; n=1; 2021-01-01..2021-01-01; bands=Map
+id_check,WorldPop/GP/100m/pop,exists=yes; n=105; 2000-01-01..2020-01-01; bands=population
+s2,tiles,1315
+s2,distinct_dates,659
+s2_per_year,2017,tiles=97; dates=54; dates_clear>=80%=50
+s2_per_year,2018,tiles=143; dates=71; dates_clear>=80%=51
+s2_per_year,2019,tiles=145; dates=72; dates_clear>=80%=53
+s2_per_year,2020,tiles=148; dates=74; dates_clear>=80%=52
+s2_per_year,2021,tiles=148; dates=73; dates_clear>=80%=50
+s2_per_year,2022,tiles=142; dates=71; dates_clear>=80%=52
+s2_per_year,2023,tiles=144; dates=72; dates_clear>=80%=54
+s2_per_year,2024,tiles=146; dates=71; dates_clear>=80%=56
+s2_per_year,2025,tiles=202; dates=101; dates_clear>=80%=80
+s2_per_year,total,tiles=1315; dates=659; dates_clear>=80%=498
+s1,total_scenes,429
+s1,total_distinct_dates,428
+s1_by_direction,ASCENDING,scenes=285; dates=284
+s1_by_direction,DESCENDING,scenes=144; dates=144
+s1_by_orbit,ASCENDING rel_orbit 87,scenes=143; dates=143
+s1_by_orbit,ASCENDING rel_orbit 160,scenes=142; dates=141
+s1_by_orbit,DESCENDING rel_orbit 94,scenes=144; dates=144
+landsat_L8,2013,scenes=45; dates=31; scenes_cc<20=33; dates_cc<20=23
+landsat_L8,2014,scenes=69; dates=46; scenes_cc<20=52; dates_cc<20=37
+landsat_L8,2015,scenes=64; dates=43; scenes_cc<20=43; dates_cc<20=30
+landsat_L8,2016,scenes=68; dates=46; scenes_cc<20=49; dates_cc<20=34
+landsat_L8,2017,scenes=68; dates=45; scenes_cc<20=50; dates_cc<20=33
+landsat_L8,2018,scenes=67; dates=44; scenes_cc<20=51; dates_cc<20=35
+landsat_L8,2019,scenes=69; dates=46; scenes_cc<20=50; dates_cc<20=35
+landsat_L8,2020,scenes=68; dates=45; scenes_cc<20=50; dates_cc<20=35
+landsat_L8,2021,scenes=67; dates=45; scenes_cc<20=46; dates_cc<20=34
+landsat_L8,2022,scenes=68; dates=46; scenes_cc<20=52; dates_cc<20=34
+landsat_L8,2023,scenes=68; dates=46; scenes_cc<20=50; dates_cc<20=34
+landsat_L8,2024,scenes=68; dates=45; scenes_cc<20=60; dates_cc<20=41
+landsat_L8,2025,scenes=68; dates=45; scenes_cc<20=54; dates_cc<20=36
+landsat_L8,total,scenes=857; dates=573; scenes_cc<20=640; dates_cc<20=441
+landsat_L9,2021,scenes=5; dates=3; scenes_cc<20=2; dates_cc<20=2
+landsat_L9,2022,scenes=67; dates=45; scenes_cc<20=51; dates_cc<20=34
+landsat_L9,2023,scenes=69; dates=46; scenes_cc<20=48; dates_cc<20=32
+landsat_L9,2024,scenes=67; dates=45; scenes_cc<20=57; dates_cc<20=40
+landsat_L9,2025,scenes=67; dates=45; scenes_cc<20=51; dates_cc<20=35
+landsat_L9,total,scenes=275; dates=184; scenes_cc<20=209; dates_cc<20=143
+landsat,first_L8_date_over_Gaza,2013-04-03

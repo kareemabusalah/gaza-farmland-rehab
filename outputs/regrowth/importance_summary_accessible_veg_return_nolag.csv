@@ -1,0 +1,39 @@
+model,feature,mean,std,min,max
+logistic,amp1,0.0036,0.0079,-0.0098,0.0105
+logistic,d_bsi,0.0174,0.0169,0.0018,0.0441
+logistic,d_ndbi,0.0073,0.0079,-0.0,0.0206
+logistic,d_vh,-0.0018,0.0027,-0.0064,0.001
+logistic,d_vv,0.0135,0.0142,-0.005,0.0328
+logistic,dist_road,-0.0017,0.0042,-0.009,0.0017
+logistic,dist_to_line,0.0225,0.0108,0.0045,0.0335
+logistic,exp_mean,0.0098,0.0145,-0.0031,0.0269
+logistic,exp_summer,0.0319,0.0336,0.0058,0.0901
+logistic,fao_dmg,-0.0018,0.0015,-0.0035,-0.0
+logistic,fit_rmse,-0.0019,0.0049,-0.0101,0.0026
+logistic,gov_Gaza,0.0114,0.0098,-0.0029,0.0211
+logistic,gov_Khan Younis,0.0609,0.0475,-0.0172,0.1051
+logistic,gov_North Gaza,0.0156,0.009,0.005,0.0233
+logistic,gov_Rafah,-0.0019,0.006,-0.0124,0.0028
+logistic,log_dist_bldg,0.0075,0.0106,-0.0084,0.0166
+logistic,n_bldg200,0.0081,0.0096,-0.0036,0.0202
+logistic,tree,0.0013,0.008,-0.012,0.0095
+logistic,z_autumn2024,0.04,0.0102,0.0242,0.0504
+random forest,amp1,-0.002,0.0129,-0.0237,0.0085
+random forest,d_bsi,0.0015,0.0079,-0.0094,0.0125
+random forest,d_ndbi,0.0035,0.0045,-0.0022,0.009
+random forest,d_vh,-0.0011,0.0039,-0.0062,0.0043
+random forest,d_vv,-0.0,0.0039,-0.0054,0.0036
+random forest,dist_road,0.0079,0.0074,-0.0005,0.0176
+random forest,dist_to_line,0.0128,0.0067,0.0058,0.0201
+random forest,exp_mean,0.0067,0.005,-0.0001,0.0136
+random forest,exp_summer,0.0105,0.0074,-0.001,0.0177
+random forest,fao_dmg,-0.0,0.0022,-0.003,0.0025
+random forest,fit_rmse,-0.0012,0.004,-0.0082,0.0013
+random forest,gov_Gaza,0.0006,0.0013,-0.0007,0.0025
+random forest,gov_Khan Younis,0.0384,0.0298,-0.0131,0.0599
+random forest,gov_North Gaza,0.0069,0.002,0.0048,0.01
+random forest,gov_Rafah,0.0,0.0,0.0,0.0
+random forest,log_dist_bldg,-0.0022,0.0044,-0.0084,0.0028
+random forest,n_bldg200,0.0191,0.0071,0.0115,0.0279
+random forest,tree,-0.001,0.0058,-0.0092,0.0061
+random forest,z_autumn2024,0.0155,0.0125,0.0032,0.0365

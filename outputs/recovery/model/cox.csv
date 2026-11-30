@@ -1,0 +1,22 @@
+covariate,HR,lo95,hi95,p,model,n,events
+pre_ndvi10,0.592,0.344,1.021,0.059,"2014, full follow-up (8 seasons)",144,74
+depth10,0.919,0.393,2.152,0.846,"2014, full follow-up (8 seasons)",144,74
+log2_size,0.914,0.75,1.115,0.375,"2014, full follow-up (8 seasons)",144,74
+dist_border_km,0.835,0.601,1.162,0.286,"2014, full follow-up (8 seasons)",144,74
+pre_ndvi10,0.691,0.236,2.024,0.5,"2014, first 2 seasons",144,21
+depth10,0.599,0.105,3.437,0.566,"2014, first 2 seasons",144,21
+log2_size,0.922,0.624,1.362,0.683,"2014, first 2 seasons",144,21
+dist_border_km,1.005,0.622,1.626,0.982,"2014, first 2 seasons",144,21
+pre_ndvi10,0.524,0.339,0.809,0.004,"placebo 2019+2020, first 2 seasons",132,38
+depth10,1.329,0.616,2.868,0.468,"placebo 2019+2020, first 2 seasons",132,38
+log2_size,1.015,0.686,1.504,0.939,"placebo 2019+2020, first 2 seasons",132,38
+dist_border_km,0.766,0.557,1.053,0.101,"placebo 2019+2020, first 2 seasons",132,38
+p2020,1.218,0.726,2.041,0.455,"placebo 2019+2020, first 2 seasons",132,38
+conflict,0.454,0.267,0.772,0.004,"pooled, first 2 seasons, unadjusted",276,59
+conflict,0.34,0.187,0.618,0.0,"pooled, first 2 seasons, adjusted",276,59
+pre_ndvi10,0.578,0.381,0.876,0.01,"pooled, first 2 seasons, adjusted",276,59
+depth10,1.055,0.482,2.31,0.893,"pooled, first 2 seasons, adjusted",276,59
+log2_size,0.937,0.712,1.234,0.645,"pooled, first 2 seasons, adjusted",276,59
+dist_border_km,0.81,0.628,1.046,0.106,"pooled, first 2 seasons, adjusted",276,59
+dist_road_km,1.095,0.908,1.321,0.342,2014 univariate dist_road_km,144,74
+unosat_frac,1.424,0.752,2.694,0.278,2014 univariate unosat_frac,144,74

@@ -1,0 +1,96 @@
+C2014 patches: 144 px: 2551
+P2019jul patches: 47 px: 443
+P2020jul patches: 85 px: 896
+patches per case: {'C2014': 144, 'P2020jul': 85, 'P2019jul': 47}
+patch px (median) per case: {'C2014': 8.0, 'P2019jul': 7.0, 'P2020jul': 8.0}
+UNOSAT-touching patches (>=10% of px): {'C2014': 104, 'P2019jul': 14, 'P2020jul': 21}
+
+predictor medians by case:
+          pre_ndvi10  depth10  log2_size  dist_border_km  dist_road_km  unosat_frac
+case                                                                               
+C2014          4.103    2.191      3.000           1.374         1.228        0.896
+P2019jul       4.798    2.183      2.807           1.740         1.103        0.000
+P2020jul       4.674    2.268      3.000           1.463         1.483        0.000
+logrank [case] p=0.0141
+logrank [2014: distance to border] p=0.00248
+logrank [2014: UNOSAT 2014 damage polygon] p=0.507
+
+KM share unrecovered by year:
+panel    group   n  year  share_unrecovered  lo95  hi95
+ case    C2014 144   0.0              1.000 1.000 1.000
+ case    C2014 144   1.0              0.944 0.892 0.972
+ case    C2014 144   2.0              0.854 0.785 0.902
+ case    C2014 144   3.0              0.771 0.693 0.831
+ case    C2014 144   4.0              0.708 0.627 0.775
+ case    C2014 144   5.0              0.625 0.541 0.698
+ case    C2014 144   6.0              0.597 0.512 0.672
+ case    C2014 144   7.0              0.542 0.457 0.619
+ case    C2014 144   8.0              0.486 0.402 0.565
+ case P2019jul  47   0.0              1.000 1.000 1.000
+ case P2019jul  47   1.0              0.936 0.815 0.979
+ case P2019jul  47   2.0              0.745 0.594 0.846
+ case P2019jul  47   3.0              0.702 0.550 0.811
+ case P2020jul  85   0.0              1.000 1.000 1.000
+ case P2020jul  85   1.0              0.753 0.647 0.831
+ case P2020jul  85   2.0              0.694 0.584 0.780
+
+recovered by year 2 (da >= -0.05): {'C2014': {'sum': 21, 'count': 144, 'mean': 0.146}, 'P2019jul': {'sum': 12, 'count': 47, 'mean': 0.255}, 'P2020jul': {'sum': 26, 'count': 85, 'mean': 0.306}}
+sensitivity, recovered by year 2 (z >= -1): {'C2014': 0.215, 'P2019jul': 0.255, 'P2020jul': 0.341}
+2014 recovered by 5 years (da): 0.375
+
+Cox [2014, full follow-up (8 seasons)] n=144 events=74 (cluster-robust by 1 km block)
+                   HR   lo95   hi95      p
+covariate                                 
+pre_ndvi10      0.592  0.344  1.021  0.059
+depth10         0.919  0.393  2.152  0.846
+log2_size       0.914  0.750  1.115  0.375
+dist_border_km  0.835  0.601  1.162  0.286
+
+Cox [2014, first 2 seasons] n=144 events=21 (cluster-robust by 1 km block)
+                   HR   lo95   hi95      p
+covariate                                 
+pre_ndvi10      0.691  0.236  2.024  0.500
+depth10         0.599  0.105  3.437  0.566
+log2_size       0.922  0.624  1.362  0.683
+dist_border_km  1.005  0.622  1.626  0.982
+
+Cox [placebo 2019+2020, first 2 seasons] n=132 events=38 (cluster-robust by 1 km block)
+                   HR   lo95   hi95      p
+covariate                                 
+pre_ndvi10      0.524  0.339  0.809  0.004
+depth10         1.329  0.616  2.868  0.468
+log2_size       1.015  0.686  1.504  0.939
+dist_border_km  0.766  0.557  1.053  0.101
+p2020           1.218  0.726  2.041  0.455
+
+Cox [pooled, first 2 seasons, unadjusted] n=276 events=59 (cluster-robust by 1 km block)
+              HR   lo95   hi95      p
+covariate                            
+conflict   0.454  0.267  0.772  0.004
+
+Cox [pooled, first 2 seasons, adjusted] n=276 events=59 (cluster-robust by 1 km block)
+                   HR   lo95   hi95      p
+covariate                                 
+conflict        0.340  0.187  0.618  0.000
+pre_ndvi10      0.578  0.381  0.876  0.010
+depth10         1.055  0.482  2.310  0.893
+log2_size       0.937  0.712  1.234  0.645
+dist_border_km  0.810  0.628  1.046  0.106
+
+Cox [2014 univariate dist_road_km] n=144 events=74 (cluster-robust by 1 km block)
+                 HR   lo95   hi95      p
+covariate                               
+dist_road_km  1.095  0.908  1.321  0.342
+
+Cox [2014 univariate unosat_frac] n=144 events=74 (cluster-robust by 1 km block)
+                HR   lo95   hi95      p
+covariate                              
+unosat_frac  1.424  0.752  2.694  0.278
+
+CV (recovered by year 2 logistic; Cox C-index on full follow-up):
+{'set': 'C2014', 'scheme': 'block5', 'predictors': 'pre_ndvi10+depth10+log2_size+dist_border_km', 'n': 144, 'rec_by_H': 21, 'AUC_oof': 0.419, 'AUC_lo95': np.float64(0.305), 'AUC_hi95': np.float64(0.553), 'Brier': np.float64(0.1335), 'Brier_baseline': np.float64(0.1261), 'Brier_skill': np.float64(-0.058), 'Cox_C_oof': np.float64(0.603)}
+{'set': 'C2014', 'scheme': 'logo', 'predictors': 'pre_ndvi10+depth10+log2_size+dist_border_km', 'n': 144, 'rec_by_H': 21, 'AUC_oof': 0.464, 'AUC_lo95': np.float64(0.341), 'AUC_hi95': np.float64(0.595), 'Brier': np.float64(0.1318), 'Brier_baseline': np.float64(0.1291), 'Brier_skill': np.float64(-0.021), 'Cox_C_oof': np.float64(0.587)}
+{'set': 'C2014', 'scheme': 'block5', 'predictors': 'depth10', 'n': 144, 'rec_by_H': 21, 'AUC_oof': 0.514, 'AUC_lo95': np.float64(0.396), 'AUC_hi95': np.float64(0.638), 'Brier': np.float64(0.1263), 'Brier_baseline': np.float64(0.1261), 'Brier_skill': np.float64(-0.001), 'Cox_C_oof': np.float64(0.582)}
+{'set': 'C2014', 'scheme': 'block5', 'predictors': 'pre_ndvi10', 'n': 144, 'rec_by_H': 21, 'AUC_oof': 0.565, 'AUC_lo95': np.float64(0.448), 'AUC_hi95': np.float64(0.69), 'Brier': np.float64(0.1253), 'Brier_baseline': np.float64(0.1261), 'Brier_skill': np.float64(0.007), 'Cox_C_oof': np.float64(0.635)}
+{'set': 'placebo', 'scheme': 'block5', 'predictors': 'pre_ndvi10+depth10+log2_size+dist_border_km', 'n': 132, 'rec_by_H': 38, 'AUC_oof': 0.632, 'AUC_lo95': np.float64(0.531), 'AUC_hi95': np.float64(0.73), 'Brier': np.float64(0.2005), 'Brier_baseline': np.float64(0.2082), 'Brier_skill': np.float64(0.037), 'Cox_C_oof': np.float64(0.604)}
+{'set': 'placebo', 'scheme': 'block5', 'predictors': 'depth10', 'n': 132, 'rec_by_H': 38, 'AUC_oof': 0.496, 'AUC_lo95': np.float64(0.384), 'AUC_hi95': np.float64(0.605), 'Brier': np.float64(0.2069), 'Brier_baseline': np.float64(0.2082), 'Brier_skill': np.float64(0.006), 'Cox_C_oof': np.float64(0.548)}

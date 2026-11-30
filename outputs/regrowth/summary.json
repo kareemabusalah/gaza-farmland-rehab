@@ -1,0 +1,295 @@
+{
+ "holdout": {
+  "win23": 0.8316430020283976,
+  "sum22": 0.7203237410071942,
+  "sum23": 0.6978319783197832,
+  "n_win23": 2958,
+  "false_alarm_spring2022_n": 112,
+  "false_alarm_spring2022_return_win23": 0.41964285714285715
+ },
+ "summer_green_threshold": 0.2379626507697841,
+ "floor": 0.12,
+ "threshold_step1": -1.3148171381884959,
+ "models": {
+  "accessible_veg_return": {
+   "n": 642,
+   "base_rate": 0.4672897196261682,
+   "blocks": 119,
+   "skill": [
+    {
+     "model": "baseline: damage severity only",
+     "auc_mean": 0.673,
+     "auc_sd": 0.043,
+     "auc_min": 0.637,
+     "auc_max": 0.747,
+     "bal_acc_mean": 0.614,
+     "folds": 5
+    },
+    {
+     "model": "baseline: dist_perim only",
+     "auc_mean": 0.527,
+     "auc_sd": 0.065,
+     "auc_min": 0.474,
+     "auc_max": 0.639,
+     "bal_acc_mean": 0.523,
+     "folds": 5
+    },
+    {
+     "model": "baseline: governorate only",
+     "auc_mean": 0.693,
+     "auc_sd": 0.079,
+     "auc_min": 0.565,
+     "auc_max": 0.781,
+     "bal_acc_mean": 0.624,
+     "folds": 5
+    },
+    {
+     "model": "baseline: majority class",
+     "auc_mean": 0.5,
+     "auc_sd": 0.0,
+     "auc_min": 0.5,
+     "auc_max": 0.5,
+     "bal_acc_mean": 0.5,
+     "folds": 5
+    },
+    {
+     "model": "baseline: pre-war productivity only",
+     "auc_mean": 0.636,
+     "auc_sd": 0.058,
+     "auc_min": 0.534,
+     "auc_max": 0.678,
+     "bal_acc_mean": 0.595,
+     "folds": 5
+    },
+    {
+     "model": "logistic",
+     "auc_mean": 0.806,
+     "auc_sd": 0.085,
+     "auc_min": 0.659,
+     "auc_max": 0.868,
+     "bal_acc_mean": 0.732,
+     "folds": 5
+    },
+    {
+     "model": "random forest",
+     "auc_mean": 0.794,
+     "auc_sd": 0.081,
+     "auc_min": 0.67,
+     "auc_max": 0.882,
+     "bal_acc_mean": 0.718,
+     "folds": 5
+    }
+   ]
+  },
+  "accessible_summer_return": {
+   "n": 571,
+   "base_rate": 0.09281961471103327,
+   "blocks": 115,
+   "skill": [
+    {
+     "model": "baseline: damage severity only",
+     "auc_mean": 0.797,
+     "auc_sd": 0.043,
+     "auc_min": 0.724,
+     "auc_max": 0.833,
+     "bal_acc_mean": 0.725,
+     "folds": 5
+    },
+    {
+     "model": "baseline: dist_perim only",
+     "auc_mean": 0.577,
+     "auc_sd": 0.149,
+     "auc_min": 0.425,
+     "auc_max": 0.823,
+     "bal_acc_mean": 0.521,
+     "folds": 5
+    },
+    {
+     "model": "baseline: governorate only",
+     "auc_mean": 0.585,
+     "auc_sd": 0.1,
+     "auc_min": 0.499,
+     "auc_max": 0.738,
+     "bal_acc_mean": 0.611,
+     "folds": 5
+    },
+    {
+     "model": "baseline: majority class",
+     "auc_mean": 0.5,
+     "auc_sd": 0.0,
+     "auc_min": 0.5,
+     "auc_max": 0.5,
+     "bal_acc_mean": 0.5,
+     "folds": 5
+    },
+    {
+     "model": "baseline: pre-war productivity only",
+     "auc_mean": 0.62,
+     "auc_sd": 0.131,
+     "auc_min": 0.458,
+     "auc_max": 0.771,
+     "bal_acc_mean": 0.579,
+     "folds": 5
+    },
+    {
+     "model": "logistic",
+     "auc_mean": 0.75,
+     "auc_sd": 0.045,
+     "auc_min": 0.698,
+     "auc_max": 0.814,
+     "bal_acc_mean": 0.686,
+     "folds": 5
+    },
+    {
+     "model": "random forest",
+     "auc_mean": 0.795,
+     "auc_sd": 0.082,
+     "auc_min": 0.655,
+     "auc_max": 0.866,
+     "bal_acc_mean": 0.677,
+     "folds": 5
+    }
+   ]
+  },
+  "accessible_veg_return_nolag": {
+   "n": 642,
+   "base_rate": 0.4672897196261682,
+   "blocks": 119,
+   "skill": [
+    {
+     "model": "baseline: damage severity only",
+     "auc_mean": 0.673,
+     "auc_sd": 0.043,
+     "auc_min": 0.637,
+     "auc_max": 0.747,
+     "bal_acc_mean": 0.614,
+     "folds": 5
+    },
+    {
+     "model": "baseline: dist_perim only",
+     "auc_mean": 0.527,
+     "auc_sd": 0.065,
+     "auc_min": 0.474,
+     "auc_max": 0.639,
+     "bal_acc_mean": 0.523,
+     "folds": 5
+    },
+    {
+     "model": "baseline: governorate only",
+     "auc_mean": 0.693,
+     "auc_sd": 0.079,
+     "auc_min": 0.565,
+     "auc_max": 0.781,
+     "bal_acc_mean": 0.624,
+     "folds": 5
+    },
+    {
+     "model": "baseline: majority class",
+     "auc_mean": 0.5,
+     "auc_sd": 0.0,
+     "auc_min": 0.5,
+     "auc_max": 0.5,
+     "bal_acc_mean": 0.5,
+     "folds": 5
+    },
+    {
+     "model": "baseline: pre-war productivity only",
+     "auc_mean": 0.636,
+     "auc_sd": 0.058,
+     "auc_min": 0.534,
+     "auc_max": 0.678,
+     "bal_acc_mean": 0.595,
+     "folds": 5
+    },
+    {
+     "model": "logistic",
+     "auc_mean": 0.733,
+     "auc_sd": 0.089,
+     "auc_min": 0.581,
+     "auc_max": 0.794,
+     "bal_acc_mean": 0.655,
+     "folds": 5
+    },
+    {
+     "model": "random forest",
+     "auc_mean": 0.741,
+     "auc_sd": 0.082,
+     "auc_min": 0.607,
+     "auc_max": 0.811,
+     "bal_acc_mean": 0.683,
+     "folds": 5
+    }
+   ]
+  },
+  "all_strata_veg_return": {
+   "n": 2080,
+   "base_rate": 0.6086538461538461,
+   "blocks": 337,
+   "skill": [
+    {
+     "model": "baseline: damage severity only",
+     "auc_mean": 0.719,
+     "auc_sd": 0.019,
+     "auc_min": 0.696,
+     "auc_max": 0.739,
+     "bal_acc_mean": 0.649,
+     "folds": 5
+    },
+    {
+     "model": "baseline: dist_perim only",
+     "auc_mean": 0.623,
+     "auc_sd": 0.055,
+     "auc_min": 0.558,
+     "auc_max": 0.703,
+     "bal_acc_mean": 0.588,
+     "folds": 5
+    },
+    {
+     "model": "baseline: governorate only",
+     "auc_mean": 0.6,
+     "auc_sd": 0.02,
+     "auc_min": 0.584,
+     "auc_max": 0.631,
+     "bal_acc_mean": 0.563,
+     "folds": 5
+    },
+    {
+     "model": "baseline: majority class",
+     "auc_mean": 0.5,
+     "auc_sd": 0.0,
+     "auc_min": 0.5,
+     "auc_max": 0.5,
+     "bal_acc_mean": 0.5,
+     "folds": 5
+    },
+    {
+     "model": "baseline: pre-war productivity only",
+     "auc_mean": 0.667,
+     "auc_sd": 0.034,
+     "auc_min": 0.613,
+     "auc_max": 0.707,
+     "bal_acc_mean": 0.624,
+     "folds": 5
+    },
+    {
+     "model": "logistic",
+     "auc_mean": 0.811,
+     "auc_sd": 0.04,
+     "auc_min": 0.754,
+     "auc_max": 0.866,
+     "bal_acc_mean": 0.728,
+     "folds": 5
+    },
+    {
+     "model": "random forest",
+     "auc_mean": 0.813,
+     "auc_sd": 0.024,
+     "auc_min": 0.78,
+     "auc_max": 0.844,
+     "bal_acc_mean": 0.735,
+     "folds": 5
+    }
+   ]
+  }
+ }
+}

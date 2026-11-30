@@ -1,0 +1,53 @@
+{
+ "threshold": -1.3148171381884959,
+ "false_alarm_target": 0.05,
+ "heteroscedasticity": {
+  "median_spring_spread": 0.08049777863087662,
+  "median_autumn_spread": 0.0686325946531941,
+  "median_all_months_iqr_spread": 0.06891733497305758,
+  "median_sd": 0.09121619912821535,
+  "median_ratio_spring_over_autumn": 1.1173189142523792,
+  "share_ratio_gt_1.5_or_lt_0.67": 0.4003333333333333,
+  "median_sd_over_iqr_spread": 1.2480354507024507
+ },
+ "holdout_rmse_quantiles": [
+  0.0617,
+  0.1052,
+  0.2179
+ ],
+ "holdout_bias_quantiles": [
+  -0.0887,
+  -0.0174,
+  0.0139,
+  0.0437,
+  0.0994
+ ],
+ "fit_rmse_median_2017_2021": 0.08824016553578312,
+ "n_fit_obs_quantiles": [
+  365.0,
+  375.0,
+  389.0
+ ],
+ "window_obs_median": {
+  "spring2024": 16.0,
+  "autumn2024": 10.0,
+  "spring2025": 20.0,
+  "autumn2025": 14.0
+ },
+ "window_share_below_min_obs": {
+  "spring2024": 0.0,
+  "autumn2024": 0.0,
+  "spring2025": 0.0,
+  "autumn2025": 0.0
+ },
+ "picks": {
+  "field crop A": 1763,
+  "field crop B": 1905,
+  "orchard A": 1652,
+  "orchard B": 1593,
+  "rotating / unstable field": 855,
+  "greenhouse-like A": 1224,
+  "greenhouse-like B (unconfirmed)": 1318,
+  "control (Israel field)": 3737
+ }
+}

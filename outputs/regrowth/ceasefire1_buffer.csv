@@ -1,0 +1,4 @@
+cf1_access,n,R08_cf1_2025,R08_sp24,median_R_cf1,median_R_sp24
+inside buffer,379,0.516,0.587,0.821,0.918
+outside buffer,1689,0.463,0.455,0.76,0.754
+uncertain,229,0.419,0.572,0.721,0.861

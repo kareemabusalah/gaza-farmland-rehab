@@ -1,0 +1,11 @@
+ranked blocks: proxy 19195 (11999 ha), classifier 12082 (8374 ha), in both 11967
+top decile: proxy 1199 ha, classifier 837 ha, overlap 647 ha (53.9% of proxy top decile)
+Spearman of score on blocks ranked in both: 0.842
+Spearman of condition criterion: 0.453
+top decile ha by governorate (proxy -> classifier):
+  North Gaza: 281 -> 218
+  Gaza: 219 -> 201
+  Deir Al-Balah: 526 -> 289
+  Khan Younis: 141 -> 111
+  Rafah: 32 -> 20
+strata ha (proxy -> classifier): outside footprint / too small: 1165 -> 1165, ranked: 11999 -> 8374, clearance first: 717 -> 4383, greenhouse (rebuild): 41 -> 0, excluded: OCHA 300 m band: 740 -> 740, not damaged: 413 -> 413
