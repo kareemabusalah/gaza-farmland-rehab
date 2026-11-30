@@ -4,7 +4,7 @@ I mapped war damage to Gaza Strip cropland with free Sentinel-2, Sentinel-1 and 
 
 ![Rehabilitation ranking of damaged cropland, autumn 2025](outputs/final/fig2_ranking.png)
 
-**[Explore the 223 priority sites on an interactive map](docs/priority_sites_points.geojson)**. GitHub draws the file as a map; click a marker for the site's size, orchard share and access. Orange markers are 25% or more cleared orchard.
+**[Explore the 223 priority sites on an interactive map](docs/priority_sites_points.geojson)**. GitHub draws the file as a map; click a marker for the site's size, orchard share and access.
 
 For the full story page with the orchard toggle, clone the repo and run `python -m http.server -d docs`, then open http://localhost:8000.
 
