@@ -1,0 +1,4688 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37309,
+     31.41369
+    ]
+   },
+   "properties": {
+    "site": 1,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 13.57,
+    "strict_core_ha": 13.13,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 37,
+    "near": "0.34 km SW of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37996,
+     31.4133
+    ]
+   },
+   "properties": {
+    "site": 2,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 19.08,
+    "strict_core_ha": 12.43,
+    "cleared_orchard_pct": 35,
+    "accessible_pct_proxy": 0,
+    "near": "0.39 km SE of al-Musaddar",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.33807,
+     31.39263
+    ]
+   },
+   "properties": {
+    "site": 3,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 14.83,
+    "strict_core_ha": 11.1,
+    "cleared_orchard_pct": 18,
+    "accessible_pct_proxy": 100,
+    "near": "0.82 km S of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.2799,
+     31.35034
+    ]
+   },
+   "properties": {
+    "site": 4,
+    "governorate": "Khan Younis",
+    "area_ha": 8.44,
+    "strict_core_ha": 8.44,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.81 km W of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38461,
+     31.45601
+    ]
+   },
+   "properties": {
+    "site": 5,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 12.14,
+    "strict_core_ha": 8.08,
+    "cleared_orchard_pct": 33,
+    "accessible_pct_proxy": 100,
+    "near": "1.11 km NW of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39176,
+     31.42489
+    ]
+   },
+   "properties": {
+    "site": 6,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 5.29,
+    "strict_core_ha": 5.29,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.56 km NE of Al Maghazi Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37749,
+     31.42858
+    ]
+   },
+   "properties": {
+    "site": 7,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.26,
+    "strict_core_ha": 3.26,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.03 km NW of al-Maghazi",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3684,
+     31.42737
+    ]
+   },
+   "properties": {
+    "site": 8,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.19,
+    "strict_core_ha": 3.19,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.3 km E of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36259,
+     31.41519
+    ]
+   },
+   "properties": {
+    "site": 9,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.13,
+    "strict_core_ha": 3.13,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.22 km E of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35806,
+     31.41154
+    ]
+   },
+   "properties": {
+    "site": 10,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.66,
+    "strict_core_ha": 3.04,
+    "cleared_orchard_pct": 17,
+    "accessible_pct_proxy": 100,
+    "near": "1.06 km SE of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38554,
+     31.45084
+    ]
+   },
+   "properties": {
+    "site": 11,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.97,
+    "strict_core_ha": 2.97,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.74 km W of Nuseirat",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3235,
+     31.38068
+    ]
+   },
+   "properties": {
+    "site": 12,
+    "governorate": "Khan Younis",
+    "area_ha": 2.96,
+    "strict_core_ha": 2.96,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.64 km NE of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37359,
+     31.41786
+    ]
+   },
+   "properties": {
+    "site": 13,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.7,
+    "strict_core_ha": 2.89,
+    "cleared_orchard_pct": 22,
+    "accessible_pct_proxy": 100,
+    "near": "0.41 km NW of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37397,
+     31.43971
+    ]
+   },
+   "properties": {
+    "site": 14,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 4.59,
+    "strict_core_ha": 2.81,
+    "cleared_orchard_pct": 39,
+    "accessible_pct_proxy": 100,
+    "near": "1.53 km NE of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.29901,
+     31.3662
+    ]
+   },
+   "properties": {
+    "site": 15,
+    "governorate": "Khan Younis",
+    "area_ha": 2.77,
+    "strict_core_ha": 2.77,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.98 km NE of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.33024,
+     31.39396
+    ]
+   },
+   "properties": {
+    "site": 16,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.59,
+    "strict_core_ha": 2.76,
+    "cleared_orchard_pct": 23,
+    "accessible_pct_proxy": 100,
+    "near": "1.01 km SW of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35462,
+     31.41487
+    ]
+   },
+   "properties": {
+    "site": 17,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.18,
+    "strict_core_ha": 2.18,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.57 km SE of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3614,
+     31.39563
+    ]
+   },
+   "properties": {
+    "site": 18,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.16,
+    "strict_core_ha": 2.16,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.4 km N of Wadi a-Salqa",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3663,
+     31.43591
+    ]
+   },
+   "properties": {
+    "site": 19,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.5,
+    "strict_core_ha": 2.13,
+    "cleared_orchard_pct": 39,
+    "accessible_pct_proxy": 100,
+    "near": "0.88 km N of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3694,
+     31.40753
+    ]
+   },
+   "properties": {
+    "site": 20,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.1,
+    "strict_core_ha": 2.1,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.06 km SW of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32608,
+     31.38913
+    ]
+   },
+   "properties": {
+    "site": 21,
+    "governorate": "Khan Younis",
+    "area_ha": 1.99,
+    "strict_core_ha": 1.99,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.5 km NW of al-Qarara",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3595,
+     31.39793
+    ]
+   },
+   "properties": {
+    "site": 22,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.88,
+    "strict_core_ha": 1.88,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.7 km N of Wadi a-Salqa",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.25216,
+     31.33531
+    ]
+   },
+   "properties": {
+    "site": 23,
+    "governorate": "Rafah",
+    "area_ha": 2.65,
+    "strict_core_ha": 1.66,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "2.35 km S of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.31273,
+     31.38197
+    ]
+   },
+   "properties": {
+    "site": 24,
+    "governorate": "Khan Younis",
+    "area_ha": 2.23,
+    "strict_core_ha": 1.65,
+    "cleared_orchard_pct": 26,
+    "accessible_pct_proxy": 100,
+    "near": "0.89 km NW of Hamad Town",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32455,
+     31.40397
+    ]
+   },
+   "properties": {
+    "site": 25,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.22,
+    "strict_core_ha": 1.64,
+    "cleared_orchard_pct": 30,
+    "accessible_pct_proxy": 100,
+    "near": "1.36 km W of Am Dhair",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37152,
+     31.42838
+    ]
+   },
+   "properties": {
+    "site": 26,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.33,
+    "strict_core_ha": 1.6,
+    "cleared_orchard_pct": 52,
+    "accessible_pct_proxy": 100,
+    "near": "0.59 km E of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34335,
+     31.40123
+    ]
+   },
+   "properties": {
+    "site": 27,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.56,
+    "strict_core_ha": 1.56,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.51 km E of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30938,
+     31.38305
+    ]
+   },
+   "properties": {
+    "site": 28,
+    "governorate": "Khan Younis",
+    "area_ha": 1.48,
+    "strict_core_ha": 1.48,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.21 km NW of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36276,
+     31.44025
+    ]
+   },
+   "properties": {
+    "site": 29,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.47,
+    "strict_core_ha": 1.47,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.38 km N of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40304,
+     31.45519
+    ]
+   },
+   "properties": {
+    "site": 30,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.35,
+    "strict_core_ha": 1.4,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.16 km NE of Nuseirat",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37846,
+     31.45514
+    ]
+   },
+   "properties": {
+    "site": 31,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.03,
+    "strict_core_ha": 1.35,
+    "cleared_orchard_pct": 34,
+    "accessible_pct_proxy": 100,
+    "near": "1.54 km NW of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35806,
+     31.41586
+    ]
+   },
+   "properties": {
+    "site": 32,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.31,
+    "strict_core_ha": 1.31,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.79 km E of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37536,
+     31.44634
+    ]
+   },
+   "properties": {
+    "site": 33,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 3.52,
+    "strict_core_ha": 1.3,
+    "cleared_orchard_pct": 63,
+    "accessible_pct_proxy": 100,
+    "near": "1.71 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40191,
+     31.44925
+    ]
+   },
+   "properties": {
+    "site": 34,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.89,
+    "strict_core_ha": 1.29,
+    "cleared_orchard_pct": 55,
+    "accessible_pct_proxy": 100,
+    "near": "0.8 km E of Nuseirat Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.31583,
+     31.3827
+    ]
+   },
+   "properties": {
+    "site": 35,
+    "governorate": "Khan Younis",
+    "area_ha": 2.16,
+    "strict_core_ha": 1.27,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.79 km NW of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38965,
+     31.41733
+    ]
+   },
+   "properties": {
+    "site": 36,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.1,
+    "strict_core_ha": 1.1,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.67 km SE of Al Maghazi Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37976,
+     31.45182
+    ]
+   },
+   "properties": {
+    "site": 37,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.09,
+    "strict_core_ha": 1.09,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.3 km W of Nuseirat",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40996,
+     31.46637
+    ]
+   },
+   "properties": {
+    "site": 38,
+    "governorate": "Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 1.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "2.23 km W of Netzarim Junction",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.28439,
+     31.36575
+    ]
+   },
+   "properties": {
+    "site": 39,
+    "governorate": "Khan Younis",
+    "area_ha": 1.0,
+    "strict_core_ha": 1.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.7 km N of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.43094,
+     31.46255
+    ]
+   },
+   "properties": {
+    "site": 40,
+    "governorate": "Gaza",
+    "area_ha": 4.75,
+    "strict_core_ha": 0.99,
+    "cleared_orchard_pct": 59,
+    "accessible_pct_proxy": 0,
+    "near": "1.02 km S of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38266,
+     31.4238
+    ]
+   },
+   "properties": {
+    "site": 41,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.87,
+    "strict_core_ha": 0.97,
+    "cleared_orchard_pct": 48,
+    "accessible_pct_proxy": 0,
+    "near": "0.3 km NW of al-Maghazi",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.49599,
+     31.50221
+    ]
+   },
+   "properties": {
+    "site": 42,
+    "governorate": "Gaza",
+    "area_ha": 4.74,
+    "strict_core_ha": 0.96,
+    "cleared_orchard_pct": 41,
+    "accessible_pct_proxy": 0,
+    "near": "0.56 km NW of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.50841,
+     31.56719
+    ]
+   },
+   "properties": {
+    "site": 43,
+    "governorate": "North Gaza",
+    "area_ha": 0.96,
+    "strict_core_ha": 0.96,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.51 km NE of Ibad Ar-Rahman",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.29392,
+     31.37029
+    ]
+   },
+   "properties": {
+    "site": 44,
+    "governorate": "Khan Younis",
+    "area_ha": 2.43,
+    "strict_core_ha": 0.95,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "2.22 km N of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39573,
+     31.42954
+    ]
+   },
+   "properties": {
+    "site": 45,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.95,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.17 km NE of Al Maghazi Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38712,
+     31.4161
+    ]
+   },
+   "properties": {
+    "site": 46,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.95,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.66 km S of al-Maghazi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37116,
+     31.40364
+    ]
+   },
+   "properties": {
+    "site": 47,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.95,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.35 km S of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.25986,
+     31.33983
+    ]
+   },
+   "properties": {
+    "site": 48,
+    "governorate": "Khan Younis",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.95,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.69 km S of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36792,
+     31.39827
+    ]
+   },
+   "properties": {
+    "site": 49,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.94,
+    "strict_core_ha": 0.94,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.68 km N of Wadi a-Salqa",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3302,
+     31.33371
+    ]
+   },
+   "properties": {
+    "site": 50,
+    "governorate": "Khan Younis",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.93,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.41 km SE of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42072,
+     31.45098
+    ]
+   },
+   "properties": {
+    "site": 51,
+    "governorate": "Gaza",
+    "area_ha": 5.84,
+    "strict_core_ha": 0.92,
+    "cleared_orchard_pct": 51,
+    "accessible_pct_proxy": 0,
+    "near": "1.95 km NE of Bureij",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32907,
+     31.32831
+    ]
+   },
+   "properties": {
+    "site": 52,
+    "governorate": "Khan Younis",
+    "area_ha": 0.92,
+    "strict_core_ha": 0.92,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.61 km SE of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41192,
+     31.48196
+    ]
+   },
+   "properties": {
+    "site": 53,
+    "governorate": "Gaza",
+    "area_ha": 2.69,
+    "strict_core_ha": 0.91,
+    "cleared_orchard_pct": 66,
+    "accessible_pct_proxy": 100,
+    "near": "2.28 km NW of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39308,
+     31.42957
+    ]
+   },
+   "properties": {
+    "site": 54,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.74,
+    "strict_core_ha": 0.91,
+    "cleared_orchard_pct": 48,
+    "accessible_pct_proxy": 0,
+    "near": "0.99 km NE of Al Maghazi Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32177,
+     31.40687
+    ]
+   },
+   "properties": {
+    "site": 55,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.9,
+    "strict_core_ha": 0.9,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.73 km NW of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36581,
+     31.39739
+    ]
+   },
+   "properties": {
+    "site": 56,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.9,
+    "strict_core_ha": 0.9,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.56 km N of Wadi a-Salqa",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39076,
+     31.41469
+    ]
+   },
+   "properties": {
+    "site": 57,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.7,
+    "strict_core_ha": 0.88,
+    "cleared_orchard_pct": 48,
+    "accessible_pct_proxy": 0,
+    "near": "0.97 km SE of al-Maghazi",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.24931,
+     31.33632
+    ]
+   },
+   "properties": {
+    "site": 58,
+    "governorate": "Rafah",
+    "area_ha": 0.88,
+    "strict_core_ha": 0.88,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "2.36 km SW of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.28262,
+     31.35765
+    ]
+   },
+   "properties": {
+    "site": 59,
+    "governorate": "Khan Younis",
+    "area_ha": 0.86,
+    "strict_core_ha": 0.86,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.93 km NW of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32695,
+     31.4014
+    ]
+   },
+   "properties": {
+    "site": 60,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.84,
+    "strict_core_ha": 0.84,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.08 km W of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3716,
+     31.43431
+    ]
+   },
+   "properties": {
+    "site": 61,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.83,
+    "strict_core_ha": 0.83,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.92 km NE of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32369,
+     31.39422
+    ]
+   },
+   "properties": {
+    "site": 62,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.83,
+    "strict_core_ha": 0.83,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.52 km SW of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36753,
+     31.44389
+    ]
+   },
+   "properties": {
+    "site": 63,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.43,
+    "strict_core_ha": 0.82,
+    "cleared_orchard_pct": 43,
+    "accessible_pct_proxy": 100,
+    "near": "1.77 km N of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37977,
+     31.44685
+    ]
+   },
+   "properties": {
+    "site": 64,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.39,
+    "strict_core_ha": 0.82,
+    "cleared_orchard_pct": 41,
+    "accessible_pct_proxy": 100,
+    "near": "1.29 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36952,
+     31.43614
+    ]
+   },
+   "properties": {
+    "site": 65,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.82,
+    "strict_core_ha": 0.82,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.98 km NE of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30145,
+     31.38272
+    ]
+   },
+   "properties": {
+    "site": 66,
+    "governorate": "Khan Younis",
+    "area_ha": 0.82,
+    "strict_core_ha": 0.82,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.84 km W of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32775,
+     31.38335
+    ]
+   },
+   "properties": {
+    "site": 67,
+    "governorate": "Khan Younis",
+    "area_ha": 0.81,
+    "strict_core_ha": 0.81,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.93 km NW of al-Qarara",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30713,
+     31.38124
+    ]
+   },
+   "properties": {
+    "site": 68,
+    "governorate": "Khan Younis",
+    "area_ha": 0.81,
+    "strict_core_ha": 0.81,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.28 km NW of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38494,
+     31.44499
+    ]
+   },
+   "properties": {
+    "site": 69,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.8,
+    "strict_core_ha": 0.8,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.89 km SW of Nuseirat Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39381,
+     31.44219
+    ]
+   },
+   "properties": {
+    "site": 70,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.8,
+    "strict_core_ha": 0.8,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.67 km S of Nuseirat Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35464,
+     31.4257
+    ]
+   },
+   "properties": {
+    "site": 71,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.65,
+    "strict_core_ha": 0.79,
+    "cleared_orchard_pct": 52,
+    "accessible_pct_proxy": 100,
+    "near": "0.92 km NE of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36612,
+     31.41903
+    ]
+   },
+   "properties": {
+    "site": 72,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.78,
+    "strict_core_ha": 0.78,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.0 km S of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37878,
+     31.4216
+    ]
+   },
+   "properties": {
+    "site": 73,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.76,
+    "strict_core_ha": 0.76,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.57 km W of al-Maghazi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39798,
+     31.43944
+    ]
+   },
+   "properties": {
+    "site": 74,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.75,
+    "strict_core_ha": 0.75,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.55 km W of Bureij Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38163,
+     31.43646
+    ]
+   },
+   "properties": {
+    "site": 75,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.47,
+    "strict_core_ha": 0.74,
+    "cleared_orchard_pct": 50,
+    "accessible_pct_proxy": 100,
+    "near": "1.59 km N of Al Maghazi Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38015,
+     31.44324
+    ]
+   },
+   "properties": {
+    "site": 76,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.74,
+    "strict_core_ha": 0.74,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.39 km SW of Nuseirat Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38339,
+     31.41885
+    ]
+   },
+   "properties": {
+    "site": 77,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.7,
+    "strict_core_ha": 0.72,
+    "cleared_orchard_pct": 58,
+    "accessible_pct_proxy": 0,
+    "near": "0.34 km S of al-Maghazi",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.29617,
+     31.38097
+    ]
+   },
+   "properties": {
+    "site": 78,
+    "governorate": "Khan Younis",
+    "area_ha": 0.72,
+    "strict_core_ha": 0.72,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "2.26 km W of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.28226,
+     31.36397
+    ]
+   },
+   "properties": {
+    "site": 79,
+    "governorate": "Khan Younis",
+    "area_ha": 0.72,
+    "strict_core_ha": 0.72,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.57 km N of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.24937,
+     31.34083
+    ]
+   },
+   "properties": {
+    "site": 80,
+    "governorate": "Rafah",
+    "area_ha": 0.72,
+    "strict_core_ha": 0.72,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.93 km SW of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32815,
+     31.38577
+    ]
+   },
+   "properties": {
+    "site": 81,
+    "governorate": "Khan Younis",
+    "area_ha": 2.28,
+    "strict_core_ha": 0.71,
+    "cleared_orchard_pct": 69,
+    "accessible_pct_proxy": 0,
+    "near": "1.09 km NW of al-Qarara",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37664,
+     31.41892
+    ]
+   },
+   "properties": {
+    "site": 82,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.71,
+    "strict_core_ha": 0.71,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.44 km N of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36287,
+     31.41275
+    ]
+   },
+   "properties": {
+    "site": 83,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.71,
+    "strict_core_ha": 0.71,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.31 km W of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.29599,
+     31.36834
+    ]
+   },
+   "properties": {
+    "site": 84,
+    "governorate": "Khan Younis",
+    "area_ha": 0.69,
+    "strict_core_ha": 0.69,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "2.07 km N of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.26305,
+     31.3425
+    ]
+   },
+   "properties": {
+    "site": 85,
+    "governorate": "Khan Younis",
+    "area_ha": 0.68,
+    "strict_core_ha": 0.68,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.4 km S of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38529,
+     31.43507
+    ]
+   },
+   "properties": {
+    "site": 86,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.67,
+    "strict_core_ha": 0.67,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.37 km N of Al Maghazi Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35132,
+     31.41378
+    ]
+   },
+   "properties": {
+    "site": 87,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.67,
+    "strict_core_ha": 0.67,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.52 km S of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3056,
+     31.37907
+    ]
+   },
+   "properties": {
+    "site": 88,
+    "governorate": "Khan Younis",
+    "area_ha": 0.66,
+    "strict_core_ha": 0.66,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.34 km W of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38018,
+     31.44505
+    ]
+   },
+   "properties": {
+    "site": 89,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.64,
+    "strict_core_ha": 0.64,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.31 km W of Nuseirat",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34707,
+     31.41112
+    ]
+   },
+   "properties": {
+    "site": 90,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.64,
+    "strict_core_ha": 0.64,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.86 km S of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32772,
+     31.38155
+    ]
+   },
+   "properties": {
+    "site": 91,
+    "governorate": "Khan Younis",
+    "area_ha": 0.64,
+    "strict_core_ha": 0.64,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.83 km NW of al-Qarara",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39817,
+     31.45207
+    ]
+   },
+   "properties": {
+    "site": 92,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.63,
+    "strict_core_ha": 0.63,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.59 km NE of Nuseirat",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.25578,
+     31.34889
+    ]
+   },
+   "properties": {
+    "site": 93,
+    "governorate": "Khan Younis",
+    "area_ha": 0.63,
+    "strict_core_ha": 0.63,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.85 km SW of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39015,
+     31.43993
+    ]
+   },
+   "properties": {
+    "site": 94,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.29,
+    "strict_core_ha": 0.58,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.98 km S of Nuseirat Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36966,
+     31.44562
+    ]
+   },
+   "properties": {
+    "site": 95,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.19,
+    "strict_core_ha": 0.58,
+    "cleared_orchard_pct": 51,
+    "accessible_pct_proxy": 100,
+    "near": "1.99 km N of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35618,
+     31.40859
+    ]
+   },
+   "properties": {
+    "site": 96,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.82,
+    "strict_core_ha": 0.57,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.22 km SE of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37329,
+     31.40543
+    ]
+   },
+   "properties": {
+    "site": 97,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.56,
+    "strict_core_ha": 0.56,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.1 km S of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51871,
+     31.55263
+    ]
+   },
+   "properties": {
+    "site": 98,
+    "governorate": "North Gaza",
+    "area_ha": 0.54,
+    "strict_core_ha": 0.54,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.33 km NE of Jabalia",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37269,
+     31.43701
+    ]
+   },
+   "properties": {
+    "site": 99,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.54,
+    "strict_core_ha": 0.54,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.22 km NE of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36839,
+     31.43074
+    ]
+   },
+   "properties": {
+    "site": 100,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.54,
+    "strict_core_ha": 0.54,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.42 km NE of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37013,
+     31.40546
+    ]
+   },
+   "properties": {
+    "site": 101,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.54,
+    "strict_core_ha": 0.54,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.21 km SW of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.25038,
+     31.33812
+    ]
+   },
+   "properties": {
+    "site": 102,
+    "governorate": "Rafah",
+    "area_ha": 0.54,
+    "strict_core_ha": 0.54,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "2.14 km SW of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.23414,
+     31.30219
+    ]
+   },
+   "properties": {
+    "site": 103,
+    "governorate": "Rafah",
+    "area_ha": 0.53,
+    "strict_core_ha": 0.53,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "6.4 km SW of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39698,
+     31.44306
+    ]
+   },
+   "properties": {
+    "site": 104,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.5,
+    "strict_core_ha": 0.5,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.61 km W of Bureij",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.31827,
+     31.38255
+    ]
+   },
+   "properties": {
+    "site": 105,
+    "governorate": "Khan Younis",
+    "area_ha": 0.5,
+    "strict_core_ha": 0.5,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.71 km N of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36816,
+     31.4145
+    ]
+   },
+   "properties": {
+    "site": 106,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.49,
+    "strict_core_ha": 0.49,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.78 km W of al-Musaddar",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.28862,
+     31.36751
+    ]
+   },
+   "properties": {
+    "site": 107,
+    "governorate": "Khan Younis",
+    "area_ha": 0.48,
+    "strict_core_ha": 0.48,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.85 km N of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34199,
+     31.4238
+    ]
+   },
+   "properties": {
+    "site": 108,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.46,
+    "strict_core_ha": 0.46,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.21 km SE of Deir al-Balah Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.2754,
+     31.36133
+    ]
+   },
+   "properties": {
+    "site": 109,
+    "governorate": "Khan Younis",
+    "area_ha": 0.87,
+    "strict_core_ha": 0.44,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.53 km NE of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39034,
+     31.42058
+    ]
+   },
+   "properties": {
+    "site": 110,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.42,
+    "strict_core_ha": 0.42,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.44 km SE of Al Maghazi Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.52156,
+     31.53365
+    ]
+   },
+   "properties": {
+    "site": 111,
+    "governorate": "North Gaza",
+    "area_ha": 0.39,
+    "strict_core_ha": 0.39,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "3.7 km E of Jabalia",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37803,
+     31.44236
+    ]
+   },
+   "properties": {
+    "site": 112,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.39,
+    "strict_core_ha": 0.39,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.61 km SW of Nuseirat Refugee Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.26518,
+     31.34429
+    ]
+   },
+   "properties": {
+    "site": 113,
+    "governorate": "Khan Younis",
+    "area_ha": 0.36,
+    "strict_core_ha": 0.36,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.26 km S of Al-Mawasi",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35993,
+     31.42722
+    ]
+   },
+   "properties": {
+    "site": 114,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.33,
+    "strict_core_ha": 0.33,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.52 km W of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35984,
+     31.42091
+    ]
+   },
+   "properties": {
+    "site": 115,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.32,
+    "strict_core_ha": 0.32,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.95 km SW of Az-Zawayda",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3522,
+     31.40204
+    ]
+   },
+   "properties": {
+    "site": 116,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.32,
+    "strict_core_ha": 0.32,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.35 km E of Am Dhair",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35338,
+     31.41105
+    ]
+   },
+   "properties": {
+    "site": 117,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.3,
+    "strict_core_ha": 0.3,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "0.86 km S of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32363,
+     31.38971
+    ]
+   },
+   "properties": {
+    "site": 118,
+    "governorate": "Khan Younis",
+    "area_ha": 0.27,
+    "strict_core_ha": 0.27,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.55 km N of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51657,
+     31.55085
+    ]
+   },
+   "properties": {
+    "site": 119,
+    "governorate": "North Gaza",
+    "area_ha": 0.26,
+    "strict_core_ha": 0.26,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.04 km NE of Jabalia",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.49267,
+     31.58297
+    ]
+   },
+   "properties": {
+    "site": 120,
+    "governorate": "North Gaza",
+    "area_ha": 9.57,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 80,
+    "accessible_pct_proxy": 0,
+    "near": "5.12 km N of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.44794,
+     31.47312
+    ]
+   },
+   "properties": {
+    "site": 121,
+    "governorate": "Gaza",
+    "area_ha": 7.27,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.46 km E of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54314,
+     31.54951
+    ]
+   },
+   "properties": {
+    "site": 122,
+    "governorate": "North Gaza",
+    "area_ha": 6.01,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.16 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.44525,
+     31.46832
+    ]
+   },
+   "properties": {
+    "site": 123,
+    "governorate": "Gaza",
+    "area_ha": 5.65,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.22 km N of Juhor a-Dik",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.53664,
+     31.55332
+    ]
+   },
+   "properties": {
+    "site": 124,
+    "governorate": "North Gaza",
+    "area_ha": 4.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 80,
+    "accessible_pct_proxy": 0,
+    "near": "5.79 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54816,
+     31.54975
+    ]
+   },
+   "properties": {
+    "site": 125,
+    "governorate": "North Gaza",
+    "area_ha": 4.92,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.62 km E of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.44397,
+     31.46038
+    ]
+   },
+   "properties": {
+    "site": 126,
+    "governorate": "Gaza",
+    "area_ha": 4.89,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "0.35 km NE of Juhor a-Dik",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51538,
+     31.57455
+    ]
+   },
+   "properties": {
+    "site": 127,
+    "governorate": "North Gaza",
+    "area_ha": 3.92,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "5.55 km NE of Ibad Ar-Rahman",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.50393,
+     31.50026
+    ]
+   },
+   "properties": {
+    "site": 128,
+    "governorate": "Gaza",
+    "area_ha": 3.9,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "0.45 km NE of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42631,
+     31.45354
+    ]
+   },
+   "properties": {
+    "site": 129,
+    "governorate": "Gaza",
+    "area_ha": 3.89,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.58 km W of Juhor a-Dik",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.49946,
+     31.50144
+    ]
+   },
+   "properties": {
+    "site": 130,
+    "governorate": "Gaza",
+    "area_ha": 3.89,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 25,
+    "accessible_pct_proxy": 0,
+    "near": "0.34 km N of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42586,
+     31.4727
+    ]
+   },
+   "properties": {
+    "site": 131,
+    "governorate": "Gaza",
+    "area_ha": 3.7,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.66 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42105,
+     31.47214
+    ]
+   },
+   "properties": {
+    "site": 132,
+    "governorate": "Gaza",
+    "area_ha": 3.44,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.1 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51117,
+     31.56445
+    ]
+   },
+   "properties": {
+    "site": 133,
+    "governorate": "North Gaza",
+    "area_ha": 2.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.52 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.50891,
+     31.51066
+    ]
+   },
+   "properties": {
+    "site": 134,
+    "governorate": "North Gaza",
+    "area_ha": 2.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.62 km NE of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.43047,
+     31.45411
+    ]
+   },
+   "properties": {
+    "site": 135,
+    "governorate": "Gaza",
+    "area_ha": 2.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.19 km W of Juhor a-Dik",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42217,
+     31.46294
+    ]
+   },
+   "properties": {
+    "site": 136,
+    "governorate": "Gaza",
+    "area_ha": 2.86,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.39 km SW of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40067,
+     31.45236
+    ]
+   },
+   "properties": {
+    "site": 137,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 2.64,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.81 km NE of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55698,
+     31.54225
+    ]
+   },
+   "properties": {
+    "site": 138,
+    "governorate": "North Gaza",
+    "area_ha": 1.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 50,
+    "accessible_pct_proxy": 0,
+    "near": "7.18 km E of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55946,
+     31.53274
+    ]
+   },
+   "properties": {
+    "site": 139,
+    "governorate": "North Gaza",
+    "area_ha": 1.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "6.83 km NE of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51135,
+     31.52024
+    ]
+   },
+   "properties": {
+    "site": 140,
+    "governorate": "North Gaza",
+    "area_ha": 1.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "2.67 km NE of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54448,
+     31.5185
+    ]
+   },
+   "properties": {
+    "site": 141,
+    "governorate": "North Gaza",
+    "area_ha": 1.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "4.8 km NE of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.47812,
+     31.4841
+    ]
+   },
+   "properties": {
+    "site": 142,
+    "governorate": "Gaza",
+    "area_ha": 1.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.24 km SE of At Turukman",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42877,
+     31.45758
+    ]
+   },
+   "properties": {
+    "site": 143,
+    "governorate": "Gaza",
+    "area_ha": 1.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.28 km W of Juhor a-Dik",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.39292,
+     31.41831
+    ]
+   },
+   "properties": {
+    "site": 144,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "0.79 km SE of Al Maghazi Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41418,
+     31.46676
+    ]
+   },
+   "properties": {
+    "site": 145,
+    "governorate": "Gaza",
+    "area_ha": 1.92,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.84 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.5006,
+     31.57089
+    ]
+   },
+   "properties": {
+    "site": 146,
+    "governorate": "North Gaza",
+    "area_ha": 1.87,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.31 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42474,
+     31.46933
+    ]
+   },
+   "properties": {
+    "site": 147,
+    "governorate": "Gaza",
+    "area_ha": 1.82,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.79 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.27802,
+     31.36084
+    ]
+   },
+   "properties": {
+    "site": 148,
+    "governorate": "Khan Younis",
+    "area_ha": 1.79,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.49 km NW of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40982,
+     31.45685
+    ]
+   },
+   "properties": {
+    "site": 149,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.78,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.78 km N of Bureij",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35276,
+     31.39933
+    ]
+   },
+   "properties": {
+    "site": 150,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.43,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.39 km E of Am Dhair",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38036,
+     31.45733
+    ]
+   },
+   "properties": {
+    "site": 151,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 1.35,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.52 km NW of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.50526,
+     31.56813
+    ]
+   },
+   "properties": {
+    "site": 152,
+    "governorate": "North Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.37 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54074,
+     31.54696
+    ]
+   },
+   "properties": {
+    "site": 153,
+    "governorate": "North Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "5.85 km E of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51843,
+     31.5355
+    ]
+   },
+   "properties": {
+    "site": 154,
+    "governorate": "North Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "3.44 km E of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.56266,
+     31.53496
+    ]
+   },
+   "properties": {
+    "site": 155,
+    "governorate": "North Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "7.22 km NE of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55416,
+     31.53056
+    ]
+   },
+   "properties": {
+    "site": 156,
+    "governorate": "North Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.28 km NE of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42687,
+     31.4707
+    ]
+   },
+   "properties": {
+    "site": 157,
+    "governorate": "Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.56 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40678,
+     31.4646
+    ]
+   },
+   "properties": {
+    "site": 158,
+    "governorate": "Gaza",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "2.16 km NE of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32109,
+     31.28328
+    ]
+   },
+   "properties": {
+    "site": 159,
+    "governorate": "Khan Younis",
+    "area_ha": 1.0,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "8.11 km SE of Khan Yunis Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51363,
+     31.56442
+    ]
+   },
+   "properties": {
+    "site": 160,
+    "governorate": "North Gaza",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.71 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54188,
+     31.55236
+    ]
+   },
+   "properties": {
+    "site": 161,
+    "governorate": "North Gaza",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.18 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54504,
+     31.55232
+    ]
+   },
+   "properties": {
+    "site": 162,
+    "governorate": "North Gaza",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.45 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.53016,
+     31.54438
+    ]
+   },
+   "properties": {
+    "site": 163,
+    "governorate": "North Gaza",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.81 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.4097,
+     31.44923
+    ]
+   },
+   "properties": {
+    "site": 164,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.02 km NE of Bureij",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40545,
+     31.44657
+    ]
+   },
+   "properties": {
+    "site": 165,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.56 km N of Bureij",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42206,
+     31.43106
+    ]
+   },
+   "properties": {
+    "site": 166,
+    "governorate": "Gaza",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.93 km SE of Bureij Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.28009,
+     31.35858
+    ]
+   },
+   "properties": {
+    "site": 167,
+    "governorate": "Khan Younis",
+    "area_ha": 0.99,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.17 km NW of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.49176,
+     31.58001
+    ]
+   },
+   "properties": {
+    "site": 168,
+    "governorate": "North Gaza",
+    "area_ha": 0.98,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.79 km N of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55412,
+     31.52785
+    ]
+   },
+   "properties": {
+    "site": 169,
+    "governorate": "North Gaza",
+    "area_ha": 0.98,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "6.11 km NE of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.52134,
+     31.52013
+    ]
+   },
+   "properties": {
+    "site": 170,
+    "governorate": "North Gaza",
+    "area_ha": 0.98,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "3.17 km NE of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41735,
+     31.46809
+    ]
+   },
+   "properties": {
+    "site": 171,
+    "governorate": "Gaza",
+    "area_ha": 0.98,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.51 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41122,
+     31.47989
+    ]
+   },
+   "properties": {
+    "site": 172,
+    "governorate": "Gaza",
+    "area_ha": 0.97,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "2.23 km NW of Netzarim Junction",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42894,
+     31.46887
+    ]
+   },
+   "properties": {
+    "site": 173,
+    "governorate": "Gaza",
+    "area_ha": 0.97,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "0.47 km SW of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3962,
+     31.46111
+    ]
+   },
+   "properties": {
+    "site": 174,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.97,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.36 km N of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51903,
+     31.57248
+    ]
+   },
+   "properties": {
+    "site": 175,
+    "governorate": "North Gaza",
+    "area_ha": 0.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "5.66 km NE of Ibad Ar-Rahman",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.50953,
+     31.57169
+    ]
+   },
+   "properties": {
+    "site": 176,
+    "governorate": "North Gaza",
+    "area_ha": 0.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.94 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.54087,
+     31.55507
+    ]
+   },
+   "properties": {
+    "site": 177,
+    "governorate": "North Gaza",
+    "area_ha": 0.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "6.24 km NE of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40065,
+     31.4773
+    ]
+   },
+   "properties": {
+    "site": 178,
+    "governorate": "Gaza",
+    "area_ha": 0.96,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "3.1 km W of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.43415,
+     31.4652
+    ]
+   },
+   "properties": {
+    "site": 179,
+    "governorate": "Gaza",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "0.73 km S of Netzarim Junction",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41711,
+     31.45186
+    ]
+   },
+   "properties": {
+    "site": 180,
+    "governorate": "Gaza",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.72 km NE of Bureij",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32492,
+     31.40684
+    ]
+   },
+   "properties": {
+    "site": 181,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.95,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.47 km NW of Am Dhair",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.52264,
+     31.53545
+    ]
+   },
+   "properties": {
+    "site": 182,
+    "governorate": "North Gaza",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "3.83 km E of Jabalia",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.48925,
+     31.48893
+    ]
+   },
+   "properties": {
+    "site": 183,
+    "governorate": "Gaza",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.45 km SW of East al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.41092,
+     31.46005
+    ]
+   },
+   "properties": {
+    "site": 184,
+    "governorate": "Gaza",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "2.08 km NE of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.43273,
+     31.44086
+    ]
+   },
+   "properties": {
+    "site": 185,
+    "governorate": "Gaza",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "2.07 km SW of Juhor a-Dik",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.32262,
+     31.31755
+    ]
+   },
+   "properties": {
+    "site": 186,
+    "governorate": "Khan Younis",
+    "area_ha": 0.93,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.92 km SE of Khan Yunis Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.45531,
+     31.47218
+    ]
+   },
+   "properties": {
+    "site": 187,
+    "governorate": "Gaza",
+    "area_ha": 0.92,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "2.02 km SE of Az Zaitoun",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3408,
+     31.41389
+    ]
+   },
+   "properties": {
+    "site": 188,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.92,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.03 km SW of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51268,
+     31.57075
+    ]
+   },
+   "properties": {
+    "site": 189,
+    "governorate": "North Gaza",
+    "area_ha": 0.91,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "5.08 km NE of Ibad Ar-Rahman",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.48722,
+     31.49346
+    ]
+   },
+   "properties": {
+    "site": 190,
+    "governorate": "Gaza",
+    "area_ha": 0.9,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.15 km SE of Al-Jadida",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.4306,
+     31.43908
+    ]
+   },
+   "properties": {
+    "site": 191,
+    "governorate": "Gaza",
+    "area_ha": 0.89,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "2.34 km SW of Juhor a-Dik",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37335,
+     31.40994
+    ]
+   },
+   "properties": {
+    "site": 192,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.88,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "0.63 km SW of al-Musaddar",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36364,
+     31.3929
+    ]
+   },
+   "properties": {
+    "site": 193,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.88,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.06 km N of Wadi a-Salqa",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30354,
+     31.3818
+    ]
+   },
+   "properties": {
+    "site": 194,
+    "governorate": "Khan Younis",
+    "area_ha": 0.87,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.62 km W of Hamad Town",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.55023,
+     31.54774
+    ]
+   },
+   "properties": {
+    "site": 195,
+    "governorate": "North Gaza",
+    "area_ha": 0.85,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "6.73 km E of Jabalia",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3605,
+     31.39383
+    ]
+   },
+   "properties": {
+    "site": 196,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.85,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.24 km N of Wadi a-Salqa",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.33872,
+     31.41571
+    ]
+   },
+   "properties": {
+    "site": 197,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.84,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.01 km S of Deir al-Balah Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30043,
+     31.30875
+    ]
+   },
+   "properties": {
+    "site": 198,
+    "governorate": "Khan Younis",
+    "area_ha": 0.81,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "4.8 km S of Khan Yunis Camp",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36528,
+     31.43348
+    ]
+   },
+   "properties": {
+    "site": 199,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.79,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.6 km N of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.31695,
+     31.38857
+    ]
+   },
+   "properties": {
+    "site": 200,
+    "governorate": "Khan Younis",
+    "area_ha": 0.78,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.39 km N of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3116,
+     31.28067
+    ]
+   },
+   "properties": {
+    "site": 201,
+    "governorate": "Rafah",
+    "area_ha": 0.78,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "8.08 km S of Khan Yunis Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51166,
+     31.50761
+    ]
+   },
+   "properties": {
+    "site": 202,
+    "governorate": "North Gaza",
+    "area_ha": 0.75,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.53 km NE of East al-Jadida",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3606,
+     31.40105
+    ]
+   },
+   "properties": {
+    "site": 203,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.73,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "2.0 km N of Wadi a-Salqa",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37085,
+     31.45507
+    ]
+   },
+   "properties": {
+    "site": 204,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.72,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "2.21 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.33662,
+     31.41574
+    ]
+   },
+   "properties": {
+    "site": 205,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.71,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.06 km S of Deir al-Balah Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.37918,
+     31.44866
+    ]
+   },
+   "properties": {
+    "site": 206,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.69,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.32 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34292,
+     31.41477
+    ]
+   },
+   "properties": {
+    "site": 207,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.69,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.8 km SW of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34275,
+     31.40304
+    ]
+   },
+   "properties": {
+    "site": 208,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.69,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.55 km NE of Am Dhair",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.52213,
+     31.56883
+    ]
+   },
+   "properties": {
+    "site": 209,
+    "governorate": "North Gaza",
+    "area_ha": 0.67,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "5.65 km NE of Ibad Ar-Rahman",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.51357,
+     31.56081
+    ]
+   },
+   "properties": {
+    "site": 210,
+    "governorate": "North Gaza",
+    "area_ha": 0.65,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "4.49 km NE of Ibad Ar-Rahman",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.4137,
+     31.43476
+    ]
+   },
+   "properties": {
+    "site": 211,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.65,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 0,
+    "near": "1.03 km E of Bureij Refugee Camp",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.42126,
+     31.4482
+    ]
+   },
+   "properties": {
+    "site": 212,
+    "governorate": "Gaza",
+    "area_ha": 0.63,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.85 km NE of Bureij",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.40334,
+     31.4457
+    ]
+   },
+   "properties": {
+    "site": 213,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.63,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.43 km N of Bureij",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38131,
+     31.45045
+    ]
+   },
+   "properties": {
+    "site": 214,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.62,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.13 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35017,
+     31.40747
+    ]
+   },
+   "properties": {
+    "site": 215,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.62,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.21 km S of Deir el-Balah",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3627,
+     31.40103
+    ]
+   },
+   "properties": {
+    "site": 216,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.59,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 0,
+    "near": "1.97 km N of Wadi a-Salqa",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.38441,
+     31.4468
+    ]
+   },
+   "properties": {
+    "site": 217,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.52,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.86 km W of Nuseirat",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.30037,
+     31.38093
+    ]
+   },
+   "properties": {
+    "site": 218,
+    "governorate": "Khan Younis",
+    "area_ha": 0.51,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.87 km W of Hamad Town",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.31942,
+     31.38975
+    ]
+   },
+   "properties": {
+    "site": 219,
+    "governorate": "Khan Younis",
+    "area_ha": 0.49,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 0,
+    "accessible_pct_proxy": 100,
+    "near": "1.5 km N of Hamad Town",
+    "marker-color": "#257de0",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.36407,
+     31.42266
+    ]
+   },
+   "properties": {
+    "site": 220,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.46,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.61 km S of Az-Zawayda",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34404,
+     31.42017
+    ]
+   },
+   "properties": {
+    "site": 221,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.44,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.62 km W of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.34077,
+     31.41208
+    ]
+   },
+   "properties": {
+    "site": 222,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.39,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "1.14 km SW of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.35551,
+     31.41283
+    ]
+   },
+   "properties": {
+    "site": 223,
+    "governorate": "Deir Al-Balah",
+    "area_ha": 0.35,
+    "strict_core_ha": 0.0,
+    "cleared_orchard_pct": 100,
+    "accessible_pct_proxy": 100,
+    "near": "0.79 km SE of Deir el-Balah",
+    "marker-color": "#f47230",
+    "marker-size": "small"
+   }
+  }
+ ]
+}

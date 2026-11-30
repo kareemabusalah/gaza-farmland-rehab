@@ -4,7 +4,7 @@ I mapped war damage to Gaza Strip cropland with free Sentinel-2, Sentinel-1 and 
 
 ![Rehabilitation ranking of damaged cropland, autumn 2025](outputs/final/fig2_ranking.png)
 
-**[Explore the 223 priority sites on an interactive map](docs/sites.geojson)**. GitHub draws the file as a map; click a site for its size, orchard share and access.
+**[Explore the 223 priority sites on an interactive map](docs/priority_sites_points.geojson)**. GitHub draws the file as a map; click a marker for the site's size, orchard share and access. Orange markers are 25% or more cleared orchard.
 
 For the full story page with the orchard toggle, clone the repo and run `python -m http.server -d docs`, then open http://localhost:8000.
 
@@ -17,6 +17,20 @@ For the full story page with the orchard toggle, clone the repo and run `python 
 - Of 8,374 ha of damaged land you could farm without clearance, **837 ha ranks in the top tenth** and **404 ha stays there under every weighting.**
 - **Orchards covered 402 ha (48%) of that top tier.** Your choice between replanting trees and switching to annual crops moves the map more than any other assumption.
 - Past recovery doesn't predict future recovery here. Regrowth during the ceasefire tracks weeds and rain, and farmers had little to do with it.
+
+## Methods and skills
+
+| Area | What I did | Result |
+|---|---|---|
+| **Time-series anomaly detection** | Fit a per-pixel harmonic regression to Sentinel-2 NDVI (2017 to 2023, 659 dates) and scored post-war seasons against a robust pre-war spread. Calibrated the threshold on a held-out pre-war season. | 69% of cropland flagged for autumn 2025; 86 to 91% overlap with FAO-UNOSAT |
+| **Supervised classification** | Random forest vs gradient boosting on Sentinel-2 optical + Sentinel-1 SAR features, label confidence as sample weight | 3-class macro-F1 0.80; SAR adds 0.03 to 0.05 |
+| **Honest validation** | Spatial block cross-validation (no neighbour leakage), a separate random area sample, Olofsson (2014) error-adjusted areas with 95% CIs | 86% agreement (kappa 0.75); 69% against my own blind labels, reported up front |
+| **AI-assisted labelling** | An LLM labelled 1,100 points blind from image chips; two independent passes plus 100 hand labels measured its reliability | Inter-pass kappa 0.80; human-vs-model gap traced to one class boundary |
+| **Survival analysis and causal checks** | Kaplan-Meier curves and Cox hazard ratios for 2014 recovery against placebo (non-conflict) years; control fields across the border | Hazard ratio 0.45; recovery model AUC 0.42, so I dropped prediction |
+| **Multi-criteria decision analysis** | Weighted suitability in 1 ha blocks, ±50% weight perturbation, three alternative assumptions | Spearman 0.96 to 0.99; 404 ha robust core |
+| **Geospatial engineering** | Google Earth Engine, rasterio, geopandas, PyQGIS; one shared 10 m UTM grid for every layer; OSM and HDX ingestion | 22 reproducible scripts, numbered in run order |
+
+**Stack:** Python, Google Earth Engine, scikit-learn, lifelines, rasterio, geopandas, shapely, QGIS, Leaflet.
 
 ## The orchard question
 
